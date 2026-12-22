@@ -67,7 +67,7 @@ There is no separate bundle download or storage credential step. The repository 
 | `knowledgebase/` | Canonical versioned knowledge base, catalogs, evidence, and release pointers |
 | `AGENTS.md`, `llms.txt` | Agent instructions and compact navigation |
 | `docs/` | Onboarding, retrieval, architecture, inventory, rights, release process |
-| `manifest/` | Root-level current release pointer and mirror manifest |
+| `manifest/` | Root-level current release pointer and compatibility pointer |
 | `tools/` | Local retrieval and integrity verification |
 | `scripts/` | Local setup and validation |
 
