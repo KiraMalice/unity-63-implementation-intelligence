@@ -41,8 +41,8 @@ Do not load the whole corpus into context. Use: **package index → one package 
 
 For an exact SHA-256-verified download from R2:
 
-    python tools/download_bundle.py --manifest https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/manifest.json --dest evidence
-    python tools/verify_bundle.py --manifest https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/manifest.json --dest evidence
+    python tools/download_bundle.py --manifest manifest/bundle-manifest.json --dest evidence
+    python tools/verify_bundle.py --manifest manifest/bundle-manifest.json --dest evidence
 
 The checked-in GitHub mirror has path aliases and byte-size differences from the R2 manifest. It is a reading mirror, not a verified byte-identical archival copy. See [docs/LLM_USAGE.md](docs/LLM_USAGE.md).
 
@@ -60,7 +60,7 @@ The checked-in GitHub mirror has path aliases and byte-size differences from the
 | AGENTS.md, llms.txt | Agent instructions and compact navigation |
 | 01_R2_PUBLIC/ | Versioned GitHub mirror of R2 releases and evidence |
 | docs/ | Onboarding, retrieval, architecture, inventory, rights |
-| manifest/ | Legacy v1.0 metadata and current release pointer |
+| manifest/ | Current 1.1.0 release manifest, checksums, and version pointer |
 | tools/ | Local search, download, verification |
 | scripts/ | Setup, publishing, remote verification |
 

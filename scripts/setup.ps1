@@ -2,7 +2,7 @@
 # Downloads and verifies the current evidence bundle using Python standard-library tools.
 param(
     [string]$Dest = "$PSScriptRoot\..\evidence",
-    [string]$Manifest = "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/manifest.json"
+    [string]$Manifest = "$PSScriptRoot\..\manifest\bundle-manifest.json"
 )
 $ErrorActionPreference = "Stop"
 $repo = (Resolve-Path "$PSScriptRoot\..").Path
