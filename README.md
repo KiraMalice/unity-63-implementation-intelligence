@@ -2,7 +2,7 @@
 
 The **GitHub repository is now the canonical machine-readable knowledge base** for Unity Editor **6000.3.28f1**. The corpus is checked in under `knowledgebase/`; no external object-storage endpoint is needed to read it.
 
-< 1.1.0 is the current release: **1,065 evidence files · 92 package catalogues · 55,085,547 bytes**.
+**Release 1.1.0 is current: 1,065 evidence files · 92 package catalogues · 55,085,547 bytes.**
 
 ## Start here
 
