@@ -1,0 +1,7 @@
+{
+ "run_id": "final-impl-intel-20261222-034528",
+ "timestamp": "2026-12-22T04:19:31Z",
+ "decompilers_discovered": [],
+ "decision": "No decompiler invoked. Zero assemblies on the allowlist: no baseline row establishes affirmative permission to decompile for this project's purposes (Phase 2B.1 rules 6-7; Unity ToS 17.3.1 narrow exception and 17.2(dd)/(ee) AI/knowledgebase restrictions reviewed at task creation 2026-12-22).",
+ "note": "Technical capability of any installed decompiler is irrelevant without permission; no system-wide software changes made."
+}

@@ -1,0 +1,3270 @@
+{
+ "run_id": "final-impl-intel-20261222-034528",
+ "timestamp": "2026-12-22T04:16:18Z",
+ "edges": [
+  {
+   "from_scope": "com.unity.2d.sprite@1.0.0#cache",
+   "from_assembly": "Unity.2D.Sprite.Editor",
+   "to": "GUID:343deaaf83e0cee4ca978e7df0b80d21",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.2d.sprite@5b922524bd83\\Editor\\Unity.2D.Sprite.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.2d.sprite@1.0.0#cache",
+   "from_assembly": "Unity.2D.Sprite.Editor",
+   "to": "GUID:2bafac87e7f4b9b418d9448d219b01ab",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.2d.sprite@5b922524bd83\\Editor\\Unity.2D.Sprite.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.2d.sprite@1.0.0#cache",
+   "from_assembly": "Unity.2D.Sprite.Package.EditorTests",
+   "to": "Unity.2D.Sprite.Editor",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.2d.sprite@5b922524bd83\\Tests\\Editor\\Unity.2D.Sprite.Package.EditorTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Editor",
+   "to": "Unity.AI.Assistant.Bridge.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Unity.AI.Assistant.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Editor",
+   "to": "Unity.AI.Assistant.Agent.Dynamic.Extension.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Unity.AI.Assistant.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Editor",
+   "to": "Unity.AI.Toolkit.Accounts",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Unity.AI.Assistant.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Editor",
+   "to": "Unity.AI.Toolkit.Async",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Unity.AI.Assistant.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Editor",
+   "to": "Unity.AI.Toolkit.Chat",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Unity.AI.Assistant.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Editor",
+   "to": "Unity.AI.Toolkit.Asset",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Unity.AI.Assistant.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Editor",
+   "to": "Unity.AI.Assistant.Runtime",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Unity.AI.Assistant.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Editor",
+   "to": "Unity.AI.Tracing",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Unity.AI.Assistant.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.API.Editor",
+   "to": "Unity.AI.Assistant.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Api\\Unity.AI.Assistant.API.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.API.Editor",
+   "to": "Unity.AI.Assistant.UI.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Api\\Unity.AI.Assistant.API.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.API.Editor",
+   "to": "Unity.AI.Assistant.Bridge.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Api\\Unity.AI.Assistant.API.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.API.Editor",
+   "to": "Unity.AI.Assistant.Runtime",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Api\\Unity.AI.Assistant.API.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.AssetGenerators.Editor",
+   "to": "GUID:54873ba724a78469988c8aafb2abf4e2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\AssetGenerators\\Unity.AI.Assistant.AssetGenerators.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.AssetGenerators.Editor",
+   "to": "GUID:aa454c0a07d2f4c6d8e03da09405270b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\AssetGenerators\\Unity.AI.Assistant.AssetGenerators.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.AssetGenerators.Editor",
+   "to": "GUID:e3051e6249837eb4aa4eeeb16fa62de2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\AssetGenerators\\Unity.AI.Assistant.AssetGenerators.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.AssetGenerators.Editor",
+   "to": "GUID:1395b03e142ba0a44a7e77b3d90f334b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\AssetGenerators\\Unity.AI.Assistant.AssetGenerators.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.AssetGenerators.Editor",
+   "to": "Unity.AI.Toolkit.Async",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\AssetGenerators\\Unity.AI.Assistant.AssetGenerators.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Integrations.Profiler.Editor",
+   "to": "Unity.AI.Assistant.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Integrations\\Profiler\\Unity.AI.Assistant.Integrations.Profiler.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Integrations.Profiler.Editor",
+   "to": "Unity.AI.Assistant.API.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Integrations\\Profiler\\Unity.AI.Assistant.Integrations.Profiler.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Integrations.Profiler.Editor",
+   "to": "Unity.AI.Assistant.Runtime",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Integrations\\Profiler\\Unity.AI.Assistant.Integrations.Profiler.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Integrations.Profiler.Editor",
+   "to": "Unity.AI.Assistant.Bridge.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Integrations\\Profiler\\Unity.AI.Assistant.Integrations.Profiler.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Integrations.Profiler.Editor",
+   "to": "Unity.AI.Assistant.Tools.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Integrations\\Profiler\\Unity.AI.Assistant.Integrations.Profiler.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Integrations.Sample.Editor",
+   "to": "Unity.AI.Assistant.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Integrations\\Sample\\Unity.AI.Assistant.Integrations.Sample.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Integrations.Sample.Editor",
+   "to": "Unity.AI.Assistant.API.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Integrations\\Sample\\Unity.AI.Assistant.Integrations.Sample.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Integrations.Sample.Editor",
+   "to": "Unity.AI.Assistant.Bridge.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Integrations\\Sample\\Unity.AI.Assistant.Integrations.Sample.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Integrations.Sample.Editor",
+   "to": "Unity.AI.Assistant.Runtime",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Assistant\\Integrations\\Sample\\Unity.AI.Assistant.Integrations.Sample.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.UI.Editor",
+   "to": "Unity.AI.Assistant.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\UI\\Unity.AI.Assistant.UI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.UI.Editor",
+   "to": "Unity.AI.Assistant.Bridge.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\UI\\Unity.AI.Assistant.UI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.UI.Editor",
+   "to": "Unity.AI.Assistant.Agent.Dynamic.Extension.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\UI\\Unity.AI.Assistant.UI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.UI.Editor",
+   "to": "Unity.AI.Toolkit.Accounts",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\UI\\Unity.AI.Assistant.UI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.UI.Editor",
+   "to": "Unity.AI.Assistant.Runtime",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\UI\\Unity.AI.Assistant.UI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.UI.Editor",
+   "to": "Unity.AI.Assistant.Tools.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\UI\\Unity.AI.Assistant.UI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.UI.Editor",
+   "to": "Unity.AI.Assistant.Annotations.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\UI\\Unity.AI.Assistant.UI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.UI.Editor",
+   "to": "Unity.AI.Tracing",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\UI\\Unity.AI.Assistant.UI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.UI.Editor",
+   "to": "Unity.AI.Toolkit.Async",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\UI\\Unity.AI.Assistant.UI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Search.Editor",
+   "to": "Unity.AI.Toolkit.Async",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Unity.AI.Search.Editor\\Unity.AI.Search.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Search.Editor",
+   "to": "Unity.Mathematics",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Unity.AI.Search.Editor\\Unity.AI.Search.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Search.Editor",
+   "to": "HFDownloader",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Unity.AI.Search.Editor\\Unity.AI.Search.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Search.Editor",
+   "to": "Unity.AI.Assistant.Runtime",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Unity.AI.Search.Editor\\Unity.AI.Search.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Search.Editor",
+   "to": "Unity.AI.Assistant.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Unity.AI.Search.Editor\\Unity.AI.Search.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Search.Editor",
+   "to": "Unity.AI.Toolkit.Utility",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Unity.AI.Search.Editor\\Unity.AI.Search.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Search.Editor",
+   "to": "Unity.InferenceEngine",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Editor\\Unity.AI.Search.Editor\\Unity.AI.Search.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:7797e0188c0e48d680b1acd6f59a8f63",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:a38a99c5efe5445079abf3f3fbc951da",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:b134e7bb2da2842348549e2fca4773e5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:f5475d913b2d4f92905afa1f35f6f9e4",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:014b346a84d6445cad431c8b47c25633",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:71ed23a05af4c0548a5a7d2fe2588745",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:44bd0c6211084984a742675e77a87c50",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:1377f0e8e7a89684e8178ed49f898449",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:6992518de2b392c4bbeada3ba0bc0db1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:869cb80e36ef2c24ea3b6347dabee597",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:f1fa13fbbfc54ae6a2b3347716b2928e",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:14a6491feb19afe40819e117acbaedfd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Animate",
+   "to": "GUID:54873ba724a78469988c8aafb2abf4e2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Animate\\Unity.AI.Animate.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Tools.Editor",
+   "to": "Unity.AI.Assistant.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Assistant.Tools\\Unity.AI.Assistant.Tools.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Tools.Editor",
+   "to": "Unity.AI.Assistant.Runtime",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Assistant.Tools\\Unity.AI.Assistant.Tools.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Tools.Editor",
+   "to": "Unity.AI.Assistant.Agent.Dynamic.Extension.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Assistant.Tools\\Unity.AI.Assistant.Tools.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Tools.Editor",
+   "to": "Unity.AI.Toolkit.Compliance",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Assistant.Tools\\Unity.AI.Assistant.Tools.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Tools.Editor",
+   "to": "Unity.AI.Search.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Assistant.Tools\\Unity.AI.Assistant.Tools.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Tools.Editor",
+   "to": "Unity.AI.Assistant.Bridge.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Assistant.Tools\\Unity.AI.Assistant.Tools.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Asset",
+   "to": "GUID:b134e7bb2da2842348549e2fca4773e5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Asset\\Unity.AI.Generators.Asset.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Asset",
+   "to": "GUID:a38a99c5efe5445079abf3f3fbc951da",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Asset\\Unity.AI.Generators.Asset.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Asset",
+   "to": "GUID:5547c4aa907443f5a88155906c8d4cdd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Asset\\Unity.AI.Generators.Asset.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Asset",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Asset\\Unity.AI.Generators.Asset.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Asset",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Asset\\Unity.AI.Generators.Asset.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.IO",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.IO\\Unity.AI.Generators.IO.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.IO",
+   "to": "GUID:014b346a84d6445cad431c8b47c25633",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.IO\\Unity.AI.Generators.IO.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.IO",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.IO\\Unity.AI.Generators.IO.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.IO",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.IO\\Unity.AI.Generators.IO.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.IO",
+   "to": "GUID:06b9bbe578b940df8cc31a3f75249fdf",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.IO\\Unity.AI.Generators.IO.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.IO.Srp",
+   "to": "GUID:457756d89b35d2941b3e7b37b4ece6f1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.IO\\Srp\\Unity.AI.Generators.IO.Srp.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Redux",
+   "to": "GUID:b134e7bb2da2842348549e2fca4773e5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Redux\\Unity.AI.Generators.Redux.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Redux",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Redux\\Unity.AI.Generators.Redux.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Redux",
+   "to": "GUID:14a6491feb19afe40819e117acbaedfd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Redux\\Unity.AI.Generators.Redux.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Sdk",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Sdk\\Unity.AI.Generators.Sdk.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Sdk",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Sdk\\Unity.AI.Generators.Sdk.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Sdk",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Sdk\\Unity.AI.Generators.Sdk.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Sdk",
+   "to": "GUID:1377f0e8e7a89684e8178ed49f898449",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Sdk\\Unity.AI.Generators.Sdk.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:014b346a84d6445cad431c8b47c25633",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:a38a99c5efe5445079abf3f3fbc951da",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:b134e7bb2da2842348549e2fca4773e5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:7ff3712c342c8c2449b71ffa53e54e35",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:d65283a8512443a8b3317cfbaf7c6bcf",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:05990677ab48a45a584e7c14678e9d75",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:5de4c7f0df175fe4fa90c354e685b7e4",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:d89d85eb4e42c47f38e1493aab2b1ad7",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:44bd0c6211084984a742675e77a87c50",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:6992518de2b392c4bbeada3ba0bc0db1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:14a6491feb19afe40819e117acbaedfd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.Tools",
+   "to": "GUID:1377f0e8e7a89684e8178ed49f898449",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.Tools\\Unity.AI.Generators.Tools.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Unity.AI.Generators.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI",
+   "to": "GUID:014b346a84d6445cad431c8b47c25633",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Unity.AI.Generators.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Unity.AI.Generators.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI",
+   "to": "GUID:a38a99c5efe5445079abf3f3fbc951da",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Unity.AI.Generators.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Unity.AI.Generators.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI",
+   "to": "GUID:b134e7bb2da2842348549e2fca4773e5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Unity.AI.Generators.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI",
+   "to": "GUID:14a6491feb19afe40819e117acbaedfd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Unity.AI.Generators.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI",
+   "to": "GUID:1377f0e8e7a89684e8178ed49f898449",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Unity.AI.Generators.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI",
+   "to": "GUID:2c573e6b271651846a79655161004c5b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Unity.AI.Generators.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI",
+   "to": "GUID:5547c4aa907443f5a88155906c8d4cdd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Unity.AI.Generators.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI.AIDropdownIntegrations",
+   "to": "GUID:014b346a84d6445cad431c8b47c25633",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Components\\AIDropdownIntegrations\\Unity.AI.Toolkit.UI.AIDropdownIntegrations.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI.AIDropdownIntegrations",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Components\\AIDropdownIntegrations\\Unity.AI.Toolkit.UI.AIDropdownIntegrations.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Generators.UI.AIDropdownIntegrations",
+   "to": "GUID:14a6491feb19afe40819e117acbaedfd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Generators.UI\\Components\\AIDropdownIntegrations\\Unity.AI.Toolkit.UI.AIDropdownIntegrations.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:a38a99c5efe5445079abf3f3fbc951da",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:b134e7bb2da2842348549e2fca4773e5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:f5475d913b2d4f92905afa1f35f6f9e4",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:014b346a84d6445cad431c8b47c25633",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:71ed23a05af4c0548a5a7d2fe2588745",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:44bd0c6211084984a742675e77a87c50",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:1377f0e8e7a89684e8178ed49f898449",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:6992518de2b392c4bbeada3ba0bc0db1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:869cb80e36ef2c24ea3b6347dabee597",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:5547c4aa907443f5a88155906c8d4cdd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:f1fa13fbbfc54ae6a2b3347716b2928e",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:14a6491feb19afe40819e117acbaedfd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:2c573e6b271651846a79655161004c5b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Image",
+   "to": "GUID:54873ba724a78469988c8aafb2abf4e2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Image\\Unity.AI.Image.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.MCP.Editor",
+   "to": "Unity.AI.MCP.Runtime",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.MCP.Editor\\Unity.AI.MCP.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.MCP.Editor",
+   "to": "Unity.AI.Assistant.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.MCP.Editor\\Unity.AI.MCP.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.MCP.Editor",
+   "to": "Unity.AI.Assistant.Runtime",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.MCP.Editor\\Unity.AI.MCP.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.MCP.Editor",
+   "to": "Unity.AI.Assistant.AssetGenerators.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.MCP.Editor\\Unity.AI.MCP.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.MCP.Editor",
+   "to": "Unity.AI.Toolkit.Async",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.MCP.Editor\\Unity.AI.MCP.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.MCP.Editor",
+   "to": "Unity.AI.Toolkit.Accounts",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.MCP.Editor\\Unity.AI.MCP.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.MCP.Editor",
+   "to": "Unity.AI.Assistant.Tools.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.MCP.Editor\\Unity.AI.MCP.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.MCP.Editor",
+   "to": "Unity.AI.Tracing",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.MCP.Editor\\Unity.AI.MCP.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:a38a99c5efe5445079abf3f3fbc951da",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:b134e7bb2da2842348549e2fca4773e5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:f5475d913b2d4f92905afa1f35f6f9e4",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:014b346a84d6445cad431c8b47c25633",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:44bd0c6211084984a742675e77a87c50",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:1377f0e8e7a89684e8178ed49f898449",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:6992518de2b392c4bbeada3ba0bc0db1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:869cb80e36ef2c24ea3b6347dabee597",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:f1fa13fbbfc54ae6a2b3347716b2928e",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:14a6491feb19afe40819e117acbaedfd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:54873ba724a78469988c8aafb2abf4e2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:a42927d1d4a3b4cda9b076a7adecb9cc",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:76676817d91ba4f44b4aa7df71867256",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Mesh",
+   "to": "GUID:5e7ba8d6d26c84943b64dd07bd1c9510",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Mesh\\Unity.AI.Mesh.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.ModelSelector",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.ModelSelector\\Unity.AI.ModelSelector.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.ModelSelector",
+   "to": "GUID:a38a99c5efe5445079abf3f3fbc951da",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.ModelSelector\\Unity.AI.ModelSelector.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.ModelSelector",
+   "to": "GUID:014b346a84d6445cad431c8b47c25633",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.ModelSelector\\Unity.AI.ModelSelector.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.ModelSelector",
+   "to": "GUID:44bd0c6211084984a742675e77a87c50",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.ModelSelector\\Unity.AI.ModelSelector.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.ModelSelector",
+   "to": "GUID:1377f0e8e7a89684e8178ed49f898449",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.ModelSelector\\Unity.AI.ModelSelector.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.ModelSelector",
+   "to": "GUID:869cb80e36ef2c24ea3b6347dabee597",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.ModelSelector\\Unity.AI.ModelSelector.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.ModelSelector",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.ModelSelector\\Unity.AI.ModelSelector.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.ModelSelector",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.ModelSelector\\Unity.AI.ModelSelector.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.ModelSelector",
+   "to": "GUID:14a6491feb19afe40819e117acbaedfd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.ModelSelector\\Unity.AI.ModelSelector.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:a38a99c5efe5445079abf3f3fbc951da",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:b134e7bb2da2842348549e2fca4773e5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:f5475d913b2d4f92905afa1f35f6f9e4",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:014b346a84d6445cad431c8b47c25633",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:44bd0c6211084984a742675e77a87c50",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:1377f0e8e7a89684e8178ed49f898449",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:71ed23a05af4c0548a5a7d2fe2588745",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:6992518de2b392c4bbeada3ba0bc0db1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:94dc1adb570d4f3d8c94c6139ae9cca1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:869cb80e36ef2c24ea3b6347dabee597",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:f1fa13fbbfc54ae6a2b3347716b2928e",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:14a6491feb19afe40819e117acbaedfd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr",
+   "to": "GUID:54873ba724a78469988c8aafb2abf4e2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Unity.AI.Pbr.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Pbr.Srp",
+   "to": "GUID:06b9bbe578b940df8cc31a3f75249fdf",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Pbr\\Srp\\Unity.AI.Material.Srp.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:a38a99c5efe5445079abf3f3fbc951da",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:b134e7bb2da2842348549e2fca4773e5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:f5475d913b2d4f92905afa1f35f6f9e4",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:014b346a84d6445cad431c8b47c25633",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:71ed23a05af4c0548a5a7d2fe2588745",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:44bd0c6211084984a742675e77a87c50",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:1377f0e8e7a89684e8178ed49f898449",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:6992518de2b392c4bbeada3ba0bc0db1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:869cb80e36ef2c24ea3b6347dabee597",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:f1fa13fbbfc54ae6a2b3347716b2928e",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:14a6491feb19afe40819e117acbaedfd",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Sound",
+   "to": "GUID:54873ba724a78469988c8aafb2abf4e2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Sound\\Unity.AI.Sound.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Toolkit.Accounts",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Toolkit.Accounts\\Unity.AI.Toolkit.Accounts.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Toolkit.Accounts",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Toolkit.Accounts\\Unity.AI.Toolkit.Accounts.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Toolkit.Asset",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Toolkit.Asset\\Unity.AI.Toolkit.Asset.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Toolkit.GenerationContextMenu",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Toolkit.GenerationContextMenu\\Unity.AI.Toolkit.GenerationContextMenu.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Toolkit.GenerationObjectPicker",
+   "to": "GUID:a67048a276c1b495097ecef74afc68d2",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Toolkit.GenerationObjectPicker\\Unity.AI.Toolkit.GenerationObjectPicker.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Toolkit.GenerationObjectPicker",
+   "to": "GUID:6faae282c16541e783ea8766fb588077",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Toolkit.GenerationObjectPicker\\Unity.AI.Toolkit.GenerationObjectPicker.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Toolkit.GenerationObjectPicker",
+   "to": "GUID:5a241fc381813534d9cc6d07eb989239",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Modules\\Unity.AI.Toolkit.GenerationObjectPicker\\Unity.AI.Toolkit.GenerationObjectPicker.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.assistant@2.23.0-pre.2#cache",
+   "from_assembly": "Unity.AI.Assistant.Runtime",
+   "to": "Unity.AI.Tracing",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.assistant-2.23.0-pre.2\\package\\Runtime\\Unity.AI.Assistant.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor",
+   "to": "Unity.InferenceEngine",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Unity.InferenceEngine.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor",
+   "to": "Unity.InferenceEngine.Editor.Visualizer",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Unity.InferenceEngine.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor",
+   "to": "Unity.Mathematics",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Unity.InferenceEngine.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor",
+   "to": "Unity.InferenceEngine.ONNX.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Unity.InferenceEngine.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor",
+   "to": "Unity.Collections",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Unity.InferenceEngine.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.ONNX.Editor",
+   "to": "Unity.InferenceEngine",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\ONNX\\Metadata\\Unity.InferenceEngine.ONNX.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor.Visualizer",
+   "to": "GUID:f7f0a4632d0b84de8be655e00d1f0bcb",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Visualizer\\Unity.InferenceEngine.Editor.Visualizer.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor.Visualizer",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Visualizer\\Unity.InferenceEngine.Editor.Visualizer.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor.Visualizer",
+   "to": "GUID:2665a8d13d1b3f18800f46e256720795",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Visualizer\\Unity.InferenceEngine.Editor.Visualizer.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor.Visualizer",
+   "to": "GUID:e0cd26848372d4e5c891c569017e11f1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Visualizer\\Unity.InferenceEngine.Editor.Visualizer.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor.Visualizer",
+   "to": "GUID:63a57c8b658089e49a173b0f0c4870a7",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Visualizer\\Unity.InferenceEngine.Editor.Visualizer.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor.Visualizer",
+   "to": "GUID:2f101f87087d58f4ba92ca00188e763d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Visualizer\\Unity.InferenceEngine.Editor.Visualizer.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.Editor.Visualizer",
+   "to": "GUID:710bb277e6ff49ed91ba164465e106ef",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Editor\\Visualizer\\Unity.InferenceEngine.Editor.Visualizer.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine",
+   "to": "Unity.Burst",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Runtime\\Core\\Unity.InferenceEngine.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine",
+   "to": "Unity.Mathematics",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Runtime\\Core\\Unity.InferenceEngine.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine",
+   "to": "Unity.Collections",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Runtime\\Core\\Unity.InferenceEngine.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.iOSBLAS",
+   "to": "Unity.InferenceEngine",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Runtime\\Plugins\\iOS\\Unity.InferenceEngine.iOSBLAS.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.inference@2.6.1#cache",
+   "from_assembly": "Unity.InferenceEngine.MacBLAS",
+   "to": "Unity.InferenceEngine",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.inference-2.6.1\\package\\Runtime\\Plugins\\OSX\\Unity.InferenceEngine.MacBLAS.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.navigation@2.0.16#cache",
+   "from_assembly": "Unity.AI.Navigation.Editor",
+   "to": "GUID:8c4dd21966739024fbd72155091d199e",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.navigation-2.0.16\\package\\Editor\\Unity.AI.Navigation.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.navigation@2.0.16#cache",
+   "from_assembly": "Unity.AI.Navigation.Editor",
+   "to": "GUID:c57630adab7a340ec94f10e4fcac12f1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.navigation-2.0.16\\package\\Editor\\Unity.AI.Navigation.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.navigation@2.0.16#cache",
+   "from_assembly": "Unity.AI.Navigation.Updater",
+   "to": "GUID:8c4dd21966739024fbd72155091d199e",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.navigation-2.0.16\\package\\Editor\\Updater\\Unity.AI.Navigation.Updater.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.navigation@2.0.16#cache",
+   "from_assembly": "Unity.AI.Navigation.Updater",
+   "to": "GUID:86c9d8e67265f41469be06142c397d17",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.navigation-2.0.16\\package\\Editor\\Updater\\Unity.AI.Navigation.Updater.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ai.navigation@2.0.16#cache",
+   "from_assembly": "Unity.AI.Navigation.Updater",
+   "to": "GUID:c57630adab7a340ec94f10e4fcac12f1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ai.navigation-2.0.16\\package\\Editor\\Updater\\Unity.AI.Navigation.Updater.asmdef"
+  },
+  {
+   "from_scope": "com.unity.burst@1.8.31#cache",
+   "from_assembly": "Unity.Burst.Editor",
+   "to": "Unity.Burst",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.burst-1.8.31\\package\\Editor\\Unity.Burst.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.burst@1.8.31#cache",
+   "from_assembly": "Unity.Burst.CodeGen",
+   "to": "Unity.Burst",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.burst-1.8.31\\package\\Unity.Burst.CodeGen\\Unity.Burst.CodeGen.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collab-proxy@2.14.0#cache",
+   "from_assembly": "Unity.PlasticSCM.Editor.Assistant",
+   "to": "Unity.AI.Assistant.Runtime",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collab-proxy-2.14.0\\package\\Editor\\Assistant\\Unity.PlasticSCM.Editor.Assistant.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collab-proxy@2.14.0#cache",
+   "from_assembly": "Unity.PlasticSCM.Editor.Assistant",
+   "to": "Unity.PlasticSCM.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collab-proxy-2.14.0\\package\\Editor\\Assistant\\Unity.PlasticSCM.Editor.Assistant.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collab-proxy@2.14.0#cache",
+   "from_assembly": "Unity.PlasticSCM.Editor.Entities",
+   "to": "Unity.PlasticSCM.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collab-proxy-2.14.0\\package\\Editor\\Entities\\Unity.PlasticSCM.Editor.Entities.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collab-proxy@2.14.0#cache",
+   "from_assembly": "Unity.PlasticSCM.Editor.Entities",
+   "to": "Unity.Scenes",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collab-proxy-2.14.0\\package\\Editor\\Entities\\Unity.PlasticSCM.Editor.Entities.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collab-proxy@2.14.0#cache",
+   "from_assembly": "Unity.CollabProxy.Editor",
+   "to": "Unity.PlasticSCM.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collab-proxy-2.14.0\\package\\Editor\\UnityInternals\\Unity.CollabProxy.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.DocCodeSamples",
+   "to": "GUID:e0cd26848372d4e5c891c569017e11f1",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\DocCodeSamples.Tests\\DocCodeSamples.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections",
+   "to": "Unity.Burst",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections\\Unity.Collections.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections",
+   "to": "Unity.Mathematics",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections\\Unity.Collections.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections",
+   "to": "Unity.Properties",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections\\Unity.Collections.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections",
+   "to": "Unity.Collections.LowLevel.ILSupport",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections\\Unity.Collections.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.BurstCompatibilityGen",
+   "to": "Unity.Burst",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.BurstCompatibilityGen\\Unity.Collections.BurstCompatibilityGen.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.BurstCompatibilityGen",
+   "to": "Unity.Collections",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.BurstCompatibilityGen\\Unity.Collections.BurstCompatibilityGen.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.CodeGen",
+   "to": "Unity.Burst",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.CodeGen\\Unity.Collections.CodeGen.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.CodeGen",
+   "to": "Unity.Collections",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.CodeGen\\Unity.Collections.CodeGen.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.CodeGen",
+   "to": "Unity.Properties",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.CodeGen\\Unity.Collections.CodeGen.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Editor",
+   "to": "Unity.Collections",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Editor\\Unity.Collections.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.PerformanceTests",
+   "to": "Unity.Collections",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.PerformanceTests\\Unity.Collections.PerformanceTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.PerformanceTests",
+   "to": "Unity.PerformanceTesting",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.PerformanceTests\\Unity.Collections.PerformanceTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.PerformanceTests",
+   "to": "Unity.Burst",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.PerformanceTests\\Unity.Collections.PerformanceTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.PerformanceTests",
+   "to": "Unity.Jobs",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.PerformanceTests\\Unity.Collections.PerformanceTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.PerformanceTests",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.PerformanceTests\\Unity.Collections.PerformanceTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.PerformanceTests",
+   "to": "UnityEditor.TestRunner",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.PerformanceTests\\Unity.Collections.PerformanceTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.PerformanceTests",
+   "to": "Unity.Mathematics",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.PerformanceTests\\Unity.Collections.PerformanceTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests",
+   "to": "Unity.Collections",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests\\Unity.Collections.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests",
+   "to": "Unity.Burst",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests\\Unity.Collections.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests",
+   "to": "Unity.Mathematics",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests\\Unity.Collections.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests",
+   "to": "Unity.Collections.BurstCompatibilityGen",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests\\Unity.Collections.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests.Playmode",
+   "to": "Unity.Entities",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests.Playmode\\Unity.Collections.Tests.Playmode.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests.Playmode",
+   "to": "Unity.Entities.Hybrid",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests.Playmode\\Unity.Collections.Tests.Playmode.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests.Playmode",
+   "to": "Unity.Entities.Tests",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests.Playmode\\Unity.Collections.Tests.Playmode.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests.Playmode",
+   "to": "Unity.Collections",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests.Playmode\\Unity.Collections.Tests.Playmode.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests.Playmode",
+   "to": "Unity.Burst",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests.Playmode\\Unity.Collections.Tests.Playmode.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests.Playmode",
+   "to": "Unity.Jobs",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests.Playmode\\Unity.Collections.Tests.Playmode.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests.Playmode",
+   "to": "Unity.Mathematics",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests.Playmode\\Unity.Collections.Tests.Playmode.asmdef"
+  },
+  {
+   "from_scope": "com.unity.collections@2.7.1#cache",
+   "from_assembly": "Unity.Collections.Tests.Playmode",
+   "to": "Unity.Collections.BurstCompatibilityGen",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.collections-2.7.1\\package\\Unity.Collections.Tests.Playmode\\Unity.Collections.Tests.Playmode.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor",
+   "to": "GUID:343deaaf83e0cee4ca978e7df0b80d21",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Unity.AppUI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor",
+   "to": "GUID:2bafac87e7f4b9b418d9448d219b01ab",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Unity.AppUI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor",
+   "to": "GUID:2f101f87087d58f4ba92ca00188e763d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Unity.AppUI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor",
+   "to": "GUID:1d0cfa0a4b984e0eb4f9a1d48aea0ce9",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Unity.AppUI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor",
+   "to": "GUID:eec0964c48f6f4e40bc3ec2257ccf8c5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Unity.AppUI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor",
+   "to": "GUID:84651a3751eca9349aac36a66bba901b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Unity.AppUI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Navigation.Editor",
+   "to": "GUID:2f101f87087d58f4ba92ca00188e763d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Navigation\\Unity.AppUI.Navigation.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Navigation.Editor",
+   "to": "GUID:30599ed272688438b8375570b417ba36",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Navigation\\Unity.AppUI.Navigation.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Navigation.Editor",
+   "to": "GUID:f7898ee836234b98a20cbddc2a6e0b08",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Navigation\\Unity.AppUI.Navigation.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Navigation.Editor",
+   "to": "GUID:1d0cfa0a4b984e0eb4f9a1d48aea0ce9",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Navigation\\Unity.AppUI.Navigation.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Redux.Editor",
+   "to": "GUID:2f101f87087d58f4ba92ca00188e763d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Redux\\Unity.AppUI.Redux.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Redux.Editor",
+   "to": "GUID:30599ed272688438b8375570b417ba36",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Redux\\Unity.AppUI.Redux.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Redux.Editor",
+   "to": "GUID:710bb277e6ff49ed91ba164465e106ef",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Redux\\Unity.AppUI.Redux.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Redux.Editor",
+   "to": "GUID:1d0cfa0a4b984e0eb4f9a1d48aea0ce9",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Editor\\Redux\\Unity.AppUI.Redux.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI",
+   "to": "GUID:343deaaf83e0cee4ca978e7df0b80d21",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Unity.AppUI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI",
+   "to": "GUID:2bafac87e7f4b9b418d9448d219b01ab",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Unity.AppUI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI",
+   "to": "GUID:eec0964c48f6f4e40bc3ec2257ccf8c5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Unity.AppUI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI",
+   "to": "GUID:2e77701fe0ceda44fb763f03ee704c37",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Unity.AppUI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI",
+   "to": "GUID:84651a3751eca9349aac36a66bba901b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Unity.AppUI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI",
+   "to": "GUID:75469ad4d38634e559750d17036d5f7c",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Unity.AppUI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI",
+   "to": "GUID:1d0cfa0a4b984e0eb4f9a1d48aea0ce9",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Unity.AppUI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI",
+   "to": "GUID:28b0f5aedab614a1805e0c9db8369c81",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Unity.AppUI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Markdown",
+   "to": "GUID:2f101f87087d58f4ba92ca00188e763d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Markdown\\Unity.AppUI.Markdown.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.MVVM",
+   "to": "GUID:2f101f87087d58f4ba92ca00188e763d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\MVVM\\Unity.AppUI.MVVM.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.MVVM",
+   "to": "GUID:1d0cfa0a4b984e0eb4f9a1d48aea0ce9",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\MVVM\\Unity.AppUI.MVVM.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Navigation",
+   "to": "GUID:2f101f87087d58f4ba92ca00188e763d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Navigation\\Unity.AppUI.Navigation.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Navigation",
+   "to": "GUID:1d0cfa0a4b984e0eb4f9a1d48aea0ce9",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Navigation\\Unity.AppUI.Navigation.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Redux",
+   "to": "GUID:2f101f87087d58f4ba92ca00188e763d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Redux\\Unity.AppUI.Redux.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Redux",
+   "to": "GUID:1d0cfa0a4b984e0eb4f9a1d48aea0ce9",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Runtime\\Redux\\Unity.AppUI.Redux.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor.Tests",
+   "to": "GUID:27619889b8ba8c24980f49ee34dbb44a",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Editor\\Unity.AppUI.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor.Tests",
+   "to": "GUID:0acc523941302664db1f4e527237feb3",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Editor\\Unity.AppUI.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor.Tests",
+   "to": "GUID:2f101f87087d58f4ba92ca00188e763d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Editor\\Unity.AppUI.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor.Tests",
+   "to": "GUID:30599ed272688438b8375570b417ba36",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Editor\\Unity.AppUI.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor.Tests",
+   "to": "GUID:f7898ee836234b98a20cbddc2a6e0b08",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Editor\\Unity.AppUI.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor.Tests",
+   "to": "GUID:9c739b017e1d4fdabf06fa2d84a463c3",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Editor\\Unity.AppUI.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor.Tests",
+   "to": "GUID:710bb277e6ff49ed91ba164465e106ef",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Editor\\Unity.AppUI.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor.Tests",
+   "to": "GUID:da2b8d7ad5bc41c99b64ba50c2e1fb8b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Editor\\Unity.AppUI.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Editor.Tests",
+   "to": "GUID:1d0cfa0a4b984e0eb4f9a1d48aea0ce9",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Editor\\Unity.AppUI.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:27619889b8ba8c24980f49ee34dbb44a",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:0acc523941302664db1f4e527237feb3",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:2f101f87087d58f4ba92ca00188e763d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:f7898ee836234b98a20cbddc2a6e0b08",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:9c739b017e1d4fdabf06fa2d84a463c3",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:710bb277e6ff49ed91ba164465e106ef",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:da2b8d7ad5bc41c99b64ba50c2e1fb8b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:1d0cfa0a4b984e0eb4f9a1d48aea0ce9",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:eec0964c48f6f4e40bc3ec2257ccf8c5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:84651a3751eca9349aac36a66bba901b",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:28b0f5aedab614a1805e0c9db8369c81",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.dt.app-ui@2.2.4#cache",
+   "from_assembly": "Unity.AppUI.Tests",
+   "to": "GUID:a5a86f181c5e41f49b43345f8b0cfaf5",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.dt.app-ui-2.2.4\\package\\Tests\\Runtime\\Unity.AppUI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ide.rider@3.1.0#cache",
+   "from_assembly": "Unity.Rider.Editor",
+   "to": "GUID:0acc523941302664db1f4e527237feb3",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ide.rider-3.1.0\\package\\Rider\\Editor\\com.unity.ide.rider.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ide.rider@3.1.0#cache",
+   "from_assembly": "Unity.Rider.Editor",
+   "to": "GUID:27619889b8ba8c24980f49ee34dbb44a",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.ide.rider-3.1.0\\package\\Rider\\Editor\\com.unity.ide.rider.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.DocCodeSamples",
+   "to": "GUID:75469ad4d38634e559750d17036d5f7c",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\DocCodeSamples.Tests\\DocCodeSamples.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem",
+   "to": "Unity.ugui",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\InputSystem\\Unity.InputSystem.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.ForUI.Editor",
+   "to": "Unity.InputSystem",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\InputSystem\\Editor\\Plugins\\InputForUI\\InputSystemForUI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.ForUI.Editor",
+   "to": "Unity.InputSystem.ForUI",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\InputSystem\\Editor\\Plugins\\InputForUI\\InputSystemForUI.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.ForUI",
+   "to": "Unity.InputSystem",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\InputSystem\\Runtime\\Plugins\\InputForUI\\InputSystemForUI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.IntegrationTests",
+   "to": "GUID:75469ad4d38634e559750d17036d5f7c",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\Tests\\IntegrationTests\\Unity.InputSystem.IntegrationTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.IntegrationTests",
+   "to": "GUID:dc04f38471c3a459fb4d31124ee9127d",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\Tests\\IntegrationTests\\Unity.InputSystem.IntegrationTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.IntegrationTests",
+   "to": "GUID:27619889b8ba8c24980f49ee34dbb44a",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\Tests\\IntegrationTests\\Unity.InputSystem.IntegrationTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.IntegrationTests",
+   "to": "GUID:0acc523941302664db1f4e527237feb3",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\Tests\\IntegrationTests\\Unity.InputSystem.IntegrationTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.IntegrationTests",
+   "to": "GUID:d46adbc216ac24e9a86f26d7a54b2384",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\Tests\\IntegrationTests\\Unity.InputSystem.IntegrationTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.IntegrationTests",
+   "to": "GUID:92e8d8d0b9a5e4f44b24c3e04451d190",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\Tests\\IntegrationTests\\Unity.InputSystem.IntegrationTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.TestFramework",
+   "to": "Unity.InputSystem",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\Tests\\TestFixture\\Unity.InputSystem.TestFramework.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.TestFramework",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\Tests\\TestFixture\\Unity.InputSystem.TestFramework.asmdef"
+  },
+  {
+   "from_scope": "com.unity.inputsystem@1.20.1#cache",
+   "from_assembly": "Unity.InputSystem.TestFramework",
+   "to": "UnityEditor.TestRunner",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.inputsystem-1.20.1\\package\\Tests\\TestFixture\\Unity.InputSystem.TestFramework.asmdef"
+  },
+  {
+   "from_scope": "com.unity.mathematics@1.3.3#cache",
+   "from_assembly": "Unity.Mathematics.Tests",
+   "to": "Unity.Mathematics",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.mathematics-1.3.3\\package\\Tests\\Unity.Mathematics.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.mathematics@1.3.3#cache",
+   "from_assembly": "Unity.Mathematics.Tests",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.mathematics-1.3.3\\package\\Tests\\Unity.Mathematics.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.mathematics@1.3.3#cache",
+   "from_assembly": "Unity.Mathematics.Editor",
+   "to": "Unity.Mathematics",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.mathematics-1.3.3\\package\\Unity.Mathematics.Editor\\Unity.Mathematics.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.multiplayer.center@1.0.1#cache",
+   "from_assembly": "Unity.Multiplayer.Center.Editor",
+   "to": "Unity.Multiplayer.Center.Common",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.multiplayer.center@f01f4ba8d00a\\Editor\\Unity.Multiplayer.Center.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.multiplayer.center@1.0.1#cache",
+   "from_assembly": "Unity.Multiplayer.Center.Editor.Tests",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.multiplayer.center@f01f4ba8d00a\\Tests\\Editor\\Unity.Multiplayer.Center.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.multiplayer.center@1.0.1#cache",
+   "from_assembly": "Unity.Multiplayer.Center.Editor.Tests",
+   "to": "UnityEditor.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.multiplayer.center@f01f4ba8d00a\\Tests\\Editor\\Unity.Multiplayer.Center.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.multiplayer.center@1.0.1#cache",
+   "from_assembly": "Unity.Multiplayer.Center.Editor.Tests",
+   "to": "Unity.Multiplayer.Center.Editor",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.multiplayer.center@f01f4ba8d00a\\Tests\\Editor\\Unity.Multiplayer.Center.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.multiplayer.center@1.0.1#cache",
+   "from_assembly": "Unity.Multiplayer.Center.Editor.Tests",
+   "to": "Unity.Multiplayer.Center.Common",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.multiplayer.center@f01f4ba8d00a\\Tests\\Editor\\Unity.Multiplayer.Center.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.multiplayer.center@1.0.1#cache",
+   "from_assembly": "Unity.Multiplayer.Center.Editor.Tests",
+   "to": "Unity.Multiplayer.Center.Integrations",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.multiplayer.center@f01f4ba8d00a\\Tests\\Editor\\Unity.Multiplayer.Center.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.multiplayer.center@1.0.1#cache",
+   "from_assembly": "Unity.Multiplayer.Center.Tests",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.multiplayer.center@f01f4ba8d00a\\Tests\\Runtime\\Unity.Multiplayer.Center.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.multiplayer.center@1.0.1#cache",
+   "from_assembly": "Unity.Multiplayer.Center.Tests",
+   "to": "UnityEditor.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.multiplayer.center@f01f4ba8d00a\\Tests\\Runtime\\Unity.Multiplayer.Center.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.multiplayer.center@1.0.1#cache",
+   "from_assembly": "Unity.Multiplayer.Center.Tests",
+   "to": "Unity.InputSystem",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.multiplayer.center@f01f4ba8d00a\\Tests\\Runtime\\Unity.Multiplayer.Center.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline.Editor",
+   "to": "Unity.Pipeline",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Editor\\Unity.Pipeline.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline.Editor",
+   "to": "Unity.Pipeline.Attributes",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Editor\\Unity.Pipeline.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline.Editor",
+   "to": "Unity.Pipeline.IlInterpreter",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Editor\\Unity.Pipeline.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline.Editor",
+   "to": "Unity.Nuget.Newtonsoft-Json",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Editor\\Unity.Pipeline.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline.Editor",
+   "to": "Unity.Pipeline.ScenePreview",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Editor\\Unity.Pipeline.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline.Editor.Previews.Gltf",
+   "to": "Unity.Pipeline.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Editor\\Previews\\Gltf\\Unity.Pipeline.Editor.Previews.Gltf.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline.Editor.Previews.Gltf",
+   "to": "glTFast",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Editor\\Previews\\Gltf\\Unity.Pipeline.Editor.Previews.Gltf.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline.Editor.Previews.Gltf",
+   "to": "glTFast.Export",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Editor\\Previews\\Gltf\\Unity.Pipeline.Editor.Previews.Gltf.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline.Editor.Previews.Gltf",
+   "to": "Unity.Cloud.Gltfast",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Editor\\Previews\\Gltf\\Unity.Pipeline.Editor.Previews.Gltf.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline.Editor.Previews.Gltf",
+   "to": "Unity.Cloud.Gltfast.Export",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Editor\\Previews\\Gltf\\Unity.Pipeline.Editor.Previews.Gltf.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline",
+   "to": "Unity.InputSystem",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Runtime\\Unity.Pipeline.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline",
+   "to": "Unity.Pipeline.Attributes",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Runtime\\Unity.Pipeline.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline",
+   "to": "Unity.Pipeline.IlInterpreter",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Runtime\\Unity.Pipeline.asmdef"
+  },
+  {
+   "from_scope": "com.unity.pipeline@1.2.0#cache",
+   "from_assembly": "Unity.Pipeline",
+   "to": "UnityEngine.UI",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.pipeline-1.2.0\\package\\Runtime\\Unity.Pipeline.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Editor\\Unity.RenderPipelines.Core.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor",
+   "to": "GUID:2665a8d13d1b3f18800f46e256720795",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Editor\\Unity.RenderPipelines.Core.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Editor\\Unity.RenderPipelines.Core.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor",
+   "to": "GUID:4fd6538c1c56b409fb53fdf0183170ec",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Editor\\Unity.RenderPipelines.Core.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor",
+   "to": "GUID:214c0945bb158c940aada223f3223ee8",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Editor\\Unity.RenderPipelines.Core.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor",
+   "to": "GUID:e0cd26848372d4e5c891c569017e11f1",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Editor\\Unity.RenderPipelines.Core.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor.Shared",
+   "to": "GUID:3eae0364be2026648bf74846acb8a731",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Editor-PrivateShared\\Unity.RenderPipelines.Core.Editor.Shared.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Runtime",
+   "to": "GUID:75469ad4d38634e559750d17036d5f7c",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\Unity.RenderPipelines.Core.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Runtime",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\Unity.RenderPipelines.Core.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Runtime",
+   "to": "GUID:e0cd26848372d4e5c891c569017e11f1",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\Unity.RenderPipelines.Core.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Runtime",
+   "to": "GUID:2665a8d13d1b3f18800f46e256720795",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\Unity.RenderPipelines.Core.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.GPUDriven.Runtime",
+   "to": "GUID:e0cd26848372d4e5c891c569017e11f1",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\GPUDriven\\Unity.RenderPipelines.GPUDriven.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.GPUDriven.Runtime",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\GPUDriven\\Unity.RenderPipelines.GPUDriven.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.GPUDriven.Runtime",
+   "to": "GUID:2665a8d13d1b3f18800f46e256720795",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\GPUDriven\\Unity.RenderPipelines.GPUDriven.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.GPUDriven.Runtime",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\GPUDriven\\Unity.RenderPipelines.GPUDriven.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.UnifiedRayTracing.Runtime",
+   "to": "Unity.Mathematics",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\UnifiedRayTracing\\Unity.UnifiedRayTracing.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.UnifiedRayTracing.Runtime",
+   "to": "Unity.Collections",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\UnifiedRayTracing\\Unity.UnifiedRayTracing.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.UnifiedRayTracing.Runtime",
+   "to": "Unity.Burst",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\UnifiedRayTracing\\Unity.UnifiedRayTracing.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.UnifiedRayTracing.Runtime",
+   "to": "Unity.RenderPipelines.Core.Runtime",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime\\UnifiedRayTracing\\Unity.UnifiedRayTracing.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Runtime.Shared",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Runtime-PrivateShared\\Unity.RenderPipelines.Core.Runtime.Shared.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor.Tests",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\Unity.RenderPipelines.Core.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor.Tests",
+   "to": "GUID:3eae0364be2026648bf74846acb8a731",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\Unity.RenderPipelines.Core.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor.Tests",
+   "to": "GUID:27619889b8ba8c24980f49ee34dbb44a",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\Unity.RenderPipelines.Core.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor.Tests",
+   "to": "GUID:0acc523941302664db1f4e527237feb3",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\Unity.RenderPipelines.Core.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor.Tests",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\Unity.RenderPipelines.Core.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor.Tests",
+   "to": "GUID:4fd6538c1c56b409fb53fdf0183170ec",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\Unity.RenderPipelines.Core.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor.Tests",
+   "to": "GUID:e0cd26848372d4e5c891c569017e11f1",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\Unity.RenderPipelines.Core.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor.Tests",
+   "to": "GUID:bf043f86dbf1bda4398ec83eebe40b8c",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\Unity.RenderPipelines.Core.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Editor.Tests",
+   "to": "GUID:aa4a944c34c4c5449b84975fb1570dad",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\Unity.RenderPipelines.Core.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.UnifiedRayTracing.Editor.Tests",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\UnifiedRayTracing\\Unity.UnifiedRayTracing.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.UnifiedRayTracing.Editor.Tests",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\UnifiedRayTracing\\Unity.UnifiedRayTracing.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.UnifiedRayTracing.Editor.Tests",
+   "to": "GUID:214c0945bb158c940aada223f3223ee8",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Editor\\UnifiedRayTracing\\Unity.UnifiedRayTracing.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Runtime.Tests",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Runtime\\Unity.RenderPipelines.Core.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Runtime.Tests",
+   "to": "GUID:27619889b8ba8c24980f49ee34dbb44a",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Runtime\\Unity.RenderPipelines.Core.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Runtime.Tests",
+   "to": "GUID:0acc523941302664db1f4e527237feb3",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Runtime\\Unity.RenderPipelines.Core.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.core@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Core.Runtime.Tests",
+   "to": "GUID:4fd6538c1c56b409fb53fdf0183170ec",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.core@3424017a4ec3\\Tests\\Runtime\\Unity.RenderPipelines.Core.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:15fc0a57446b3144c949da3e2b9737a9",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:d60799ab2a985554ea1a39cd38695018",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:a35efad8797223d499f8c68b1f545dbc",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:69257879134bba646869b21467b3338d",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:3eae0364be2026648bf74846acb8a731",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:2a69708d171a17043a9d0ad45f205cfe",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:be0903cd8e1546f498710afdc59db5eb",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:b75d3cd3037d383a8d1e2f9a26d73d8a",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:329b4ccd385744985bf3f83cfd77dfe7",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:9604b18aafdbc9346bceb5e19ac9c746",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:f9fe0089ec81f4079af78eb2287a6163",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:116a4d4dbf5c04973bbf517077a062a1",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:e40ba710768534012815d3193fa296cb",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:516a5277b8c3b4f4c8cc86b77b1591ff",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:4fd6538c1c56b409fb53fdf0183170ec",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:41524c21c95e5fe4dbc5b48bd21995a4",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor",
+   "to": "GUID:24bbfa70f4a5840c3ab7da95e6835815",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Unity.RenderPipelines.Universal.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:15fc0a57446b3144c949da3e2b9737a9",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:d60799ab2a985554ea1a39cd38695018",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:a35efad8797223d499f8c68b1f545dbc",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:69257879134bba646869b21467b3338d",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:3eae0364be2026648bf74846acb8a731",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:2a69708d171a17043a9d0ad45f205cfe",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:be0903cd8e1546f498710afdc59db5eb",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:b75d3cd3037d383a8d1e2f9a26d73d8a",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:329b4ccd385744985bf3f83cfd77dfe7",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:9604b18aafdbc9346bceb5e19ac9c746",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:f9fe0089ec81f4079af78eb2287a6163",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:116a4d4dbf5c04973bbf517077a062a1",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:e40ba710768534012815d3193fa296cb",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:516a5277b8c3b4f4c8cc86b77b1591ff",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:4fd6538c1c56b409fb53fdf0183170ec",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Editor.Overrides",
+   "to": "GUID:41524c21c95e5fe4dbc5b48bd21995a4",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\2D\\Overrides\\Unity.RenderPipelines.Universal.2D.Editor.Overrides.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "PPv2URPConverters",
+   "to": "GUID:c579267770062bf448e75eb160330b7f",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Converter\\PPv2\\PPv2ToURPConvertersDefinition.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "PPv2URPConverters",
+   "to": "GUID:a35efad8797223d499f8c68b1f545dbc",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Converter\\PPv2\\PPv2ToURPConvertersDefinition.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "PPv2URPConverters",
+   "to": "GUID:15fc0a57446b3144c949da3e2b9737a9",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Converter\\PPv2\\PPv2ToURPConvertersDefinition.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "PPv2URPConverters",
+   "to": "GUID:d60799ab2a985554ea1a39cd38695018",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Converter\\PPv2\\PPv2ToURPConvertersDefinition.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "PPv2URPConverters",
+   "to": "GUID:3eae0364be2026648bf74846acb8a731",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Converter\\PPv2\\PPv2ToURPConvertersDefinition.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "PPv2URPConverters",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Editor\\Converter\\PPv2\\PPv2ToURPConvertersDefinition.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:69257879134bba646869b21467b3338d",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:ab67fb10353d84448ac887a7367cbda8",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:7dbf32976982c98448af054f2512cb79",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:2665a8d13d1b3f18800f46e256720795",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:4fd6538c1c56b409fb53fdf0183170ec",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:86bc95e6fdb13ff43aa04316542905ae",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:d04eb9c554ad44ceab303cecf0c0cf82",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:214c0945bb158c940aada223f3223ee8",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime",
+   "to": "GUID:c49c619b6af2be941af9bcbca2641964",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\Unity.RenderPipelines.Universal.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Runtime",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\2D\\Unity.RenderPipelines.Universal.2D.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Runtime",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\2D\\Unity.RenderPipelines.Universal.2D.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Runtime",
+   "to": "GUID:15fc0a57446b3144c949da3e2b9737a9",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\2D\\Unity.RenderPipelines.Universal.2D.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Runtime",
+   "to": "GUID:ab67fb10353d84448ac887a7367cbda8",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\2D\\Unity.RenderPipelines.Universal.2D.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Runtime",
+   "to": "GUID:41524c21c95e5fe4dbc5b48bd21995a4",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\2D\\Unity.RenderPipelines.Universal.2D.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Runtime",
+   "to": "GUID:caccfbdb442cdc64fa722b4c5585521f",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\2D\\Unity.RenderPipelines.Universal.2D.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Runtime",
+   "to": "GUID:2665a8d13d1b3f18800f46e256720795",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\2D\\Unity.RenderPipelines.Universal.2D.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.2D.Runtime",
+   "to": "RenderAs2DModule",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Runtime\\2D\\Unity.RenderPipelines.Universal.2D.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipeline.Universal.ShaderLibrary",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\ShaderLibrary\\Unity.RenderPipelines.Universal.ShaderLibrary.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor.Tests",
+   "to": "GUID:15fc0a57446b3144c949da3e2b9737a9",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Editor\\Unity.RenderPipelines.Universal.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor.Tests",
+   "to": "GUID:c579267770062bf448e75eb160330b7f",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Editor\\Unity.RenderPipelines.Universal.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor.Tests",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Editor\\Unity.RenderPipelines.Universal.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor.Tests",
+   "to": "GUID:27619889b8ba8c24980f49ee34dbb44a",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Editor\\Unity.RenderPipelines.Universal.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor.Tests",
+   "to": "GUID:0acc523941302664db1f4e527237feb3",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Editor\\Unity.RenderPipelines.Universal.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor.Tests",
+   "to": "GUID:516a5277b8c3b4f4c8cc86b77b1591ff",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Editor\\Unity.RenderPipelines.Universal.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor.Tests",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Editor\\Unity.RenderPipelines.Universal.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor.Tests",
+   "to": "GUID:6e5480588ffa37d4f82fe96c45e8ce9c",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Editor\\Unity.RenderPipelines.Universal.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor.Tests",
+   "to": "GUID:3eae0364be2026648bf74846acb8a731",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Editor\\Unity.RenderPipelines.Universal.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Editor.Tests",
+   "to": "GUID:be0903cd8e1546f498710afdc59db5eb",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Editor\\Unity.RenderPipelines.Universal.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime.Tests",
+   "to": "GUID:15fc0a57446b3144c949da3e2b9737a9",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Runtime\\Unity.RenderPipelines.Universal.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime.Tests",
+   "to": "GUID:27619889b8ba8c24980f49ee34dbb44a",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Runtime\\Unity.RenderPipelines.Universal.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime.Tests",
+   "to": "GUID:0acc523941302664db1f4e527237feb3",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Runtime\\Unity.RenderPipelines.Universal.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime.Tests",
+   "to": "GUID:516a5277b8c3b4f4c8cc86b77b1591ff",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Runtime\\Unity.RenderPipelines.Universal.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime.Tests",
+   "to": "GUID:d8b63aba1907145bea998dd612889d6b",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Runtime\\Unity.RenderPipelines.Universal.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime.Tests",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Runtime\\Unity.RenderPipelines.Universal.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal@17.3.0#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Runtime.Tests",
+   "to": "GUID:41524c21c95e5fe4dbc5b48bd21995a4",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal@029be7ffa662\\Tests\\Runtime\\Unity.RenderPipelines.Universal.Runtime.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal-config@17.0.3#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Config.Runtime",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal-config@8dc1aab4af1d\\Runtime\\Unity.RenderPipelines.Universal.Config.Runtime.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal-config@17.0.3#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Config.Editor.Tests",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal-config@8dc1aab4af1d\\Tests\\Editor\\Unity.RenderPipelines.Universal.Config.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.render-pipelines.universal-config@17.0.3#cache",
+   "from_assembly": "Unity.RenderPipelines.Universal.Config.Editor.Tests",
+   "to": "UnityEditor.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.render-pipelines.universal-config@8dc1aab4af1d\\Tests\\Editor\\Unity.RenderPipelines.Universal.Config.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.searcher@4.9.5#cache",
+   "from_assembly": "Unity.Searcher.EditorTests",
+   "to": "Unity.Searcher.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.searcher-4.9.5\\package\\Tests\\Editor\\Unity.Searcher.EditorTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.searcher@4.9.5#cache",
+   "from_assembly": "Unity.Searcher.EditorTests",
+   "to": "Unity.Searcher.EditorSamples",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.searcher-4.9.5\\package\\Tests\\Editor\\Unity.Searcher.EditorTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.shadergraph@17.3.0#cache",
+   "from_assembly": "Unity.ShaderGraph.Editor",
+   "to": "GUID:a2b0e253c44e0427f9c718f9e5c1c7e3",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.shadergraph@d526115bb944\\Editor\\Unity.ShaderGraph.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.shadergraph@17.3.0#cache",
+   "from_assembly": "Unity.ShaderGraph.Editor",
+   "to": "GUID:ade7125e800904674ba0c115208f7ed5",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.shadergraph@d526115bb944\\Editor\\Unity.ShaderGraph.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.shadergraph@17.3.0#cache",
+   "from_assembly": "Unity.ShaderGraph.Editor",
+   "to": "GUID:4988cf9794f41d64c884876ab6574b89",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.shadergraph@d526115bb944\\Editor\\Unity.ShaderGraph.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.shadergraph@17.3.0#cache",
+   "from_assembly": "Unity.ShaderGraph.Editor",
+   "to": "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.shadergraph@d526115bb944\\Editor\\Unity.ShaderGraph.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.shadergraph@17.3.0#cache",
+   "from_assembly": "Unity.ShaderGraph.Editor",
+   "to": "GUID:3eae0364be2026648bf74846acb8a731",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.shadergraph@d526115bb944\\Editor\\Unity.ShaderGraph.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.shadergraph@17.3.0#cache",
+   "from_assembly": "Unity.ShaderGraph.Editor.Tests",
+   "to": "GUID:be0903cd8e1546f498710afdc59db5eb",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.shadergraph@d526115bb944\\Tests\\Editor\\Unity.ShaderGraph.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.shadergraph@17.3.0#cache",
+   "from_assembly": "Unity.ShaderGraph.Editor.Tests",
+   "to": "GUID:27619889b8ba8c24980f49ee34dbb44a",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.shadergraph@d526115bb944\\Tests\\Editor\\Unity.ShaderGraph.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.shadergraph@17.3.0#cache",
+   "from_assembly": "Unity.ShaderGraph.Editor.Tests",
+   "to": "GUID:0acc523941302664db1f4e527237feb3",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.shadergraph@d526115bb944\\Tests\\Editor\\Unity.ShaderGraph.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.test-framework@1.6.0#cache",
+   "from_assembly": "UnityEditor.TestRunner",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.test-framework@bd7f943e9647\\UnityEditor.TestRunner\\UnityEditor.TestRunner.asmdef"
+  },
+  {
+   "from_scope": "com.unity.test-framework.performance@3.5.0#cache",
+   "from_assembly": "Unity.PerformanceTesting.Editor",
+   "to": "Unity.PerformanceTesting",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.test-framework.performance-3.5.0\\package\\Editor\\Unity.PerformanceTesting.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.test-framework.performance@3.5.0#cache",
+   "from_assembly": "Unity.PerformanceTesting.Editor",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.test-framework.performance-3.5.0\\package\\Editor\\Unity.PerformanceTesting.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.test-framework.performance@3.5.0#cache",
+   "from_assembly": "Unity.PerformanceTesting.Editor",
+   "to": "UnityEditor.TestRunner",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.test-framework.performance-3.5.0\\package\\Editor\\Unity.PerformanceTesting.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.test-framework.performance@3.5.0#cache",
+   "from_assembly": "Unity.PerformanceTesting",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.test-framework.performance-3.5.0\\package\\Runtime\\Unity.PerformanceTesting.asmdef"
+  },
+  {
+   "from_scope": "com.unity.test-framework.performance@3.5.0#cache",
+   "from_assembly": "Unity.PerformanceTesting",
+   "to": "com.unity.test.metadata-manager",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.test-framework.performance-3.5.0\\package\\Runtime\\Unity.PerformanceTesting.asmdef"
+  },
+  {
+   "from_scope": "com.unity.timeline@1.8.13#cache",
+   "from_assembly": "DocCodeExamples",
+   "to": "GUID:f06555f75b070af458a003d92f9efb00",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.timeline-1.8.13\\package\\DocCodeExamples\\DocCodeExamples.asmdef"
+  },
+  {
+   "from_scope": "com.unity.timeline@1.8.13#cache",
+   "from_assembly": "DocCodeExamples",
+   "to": "GUID:02f771204943f4a40949438e873e3eff",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.timeline-1.8.13\\package\\DocCodeExamples\\DocCodeExamples.asmdef"
+  },
+  {
+   "from_scope": "com.unity.timeline@1.8.13#cache",
+   "from_assembly": "Unity.Timeline.Editor",
+   "to": "Unity.Timeline",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.timeline-1.8.13\\package\\Editor\\Unity.Timeline.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI.Analytics",
+   "to": "UnityEngine.UI",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Editor\\Analytics\\UnityEditor.UI.Analytics.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI.Analytics",
+   "to": "Unity.TextMeshPro",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Editor\\Analytics\\UnityEditor.UI.Analytics.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "Unity.TextMeshPro.Editor",
+   "to": "Unity.TextMeshPro",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Editor\\TMP\\Unity.TextMeshPro.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "Unity.TextMeshPro.Editor",
+   "to": "Unity.RenderPipelines.HighDefinition.Editor",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Editor\\TMP\\Unity.TextMeshPro.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "Unity.TextMeshPro.Editor",
+   "to": "Unity.RenderPipelines.Core.Runtime",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Editor\\TMP\\Unity.TextMeshPro.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "Unity.TextMeshPro.Editor",
+   "to": "Unity.RenderPipelines.HighDefinition.Runtime",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Editor\\TMP\\Unity.TextMeshPro.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI",
+   "to": "UnityEngine.UI",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Editor\\UGUI\\UnityEditor.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "Unity.TextMeshPro",
+   "to": "GUID:43b111c4a445f446abd2c02e77750ff5",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Runtime\\TMP\\Unity.TextMeshPro.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEngine.UI",
+   "to": "UnityEngine.UIElementsModule",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Runtime\\UGUI\\UnityEngine.UI.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI.Common.Tests",
+   "to": "Unity.TextMeshPro",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Editor\\Common\\UnityEditor.UI.Common.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI.Common.Tests",
+   "to": "Unity.TextMeshPro.Editor",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Editor\\Common\\UnityEditor.UI.Common.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI.Common.Tests",
+   "to": "UnityEditor.UI",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Editor\\Common\\UnityEditor.UI.Common.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI.Common.Tests",
+   "to": "UnityEngine.UI",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Editor\\Common\\UnityEditor.UI.Common.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI.Common.Tests",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Editor\\Common\\UnityEditor.UI.Common.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI.Common.Tests",
+   "to": "UnityEditor.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Editor\\Common\\UnityEditor.UI.Common.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "Unity.TextMeshPro.Editor.Tests",
+   "to": "Unity.TextMeshPro",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Editor\\TMP\\Unity.TextMeshPro.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "Unity.TextMeshPro.Editor.Tests",
+   "to": "Unity.TextMeshPro.Editor",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Editor\\TMP\\Unity.TextMeshPro.Editor.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI.EditorTests",
+   "to": "UnityEditor.UI",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Editor\\UGUI\\UnityEditor.UI.EditorTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEditor.UI.EditorTests",
+   "to": "UnityEngine.UI",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Editor\\UGUI\\UnityEditor.UI.EditorTests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "Unity.TextMeshPro.Tests",
+   "to": "Unity.TextMeshPro",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Runtime\\TMP\\Unity.TextMeshPro.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEngine.UI.Tests",
+   "to": "UnityEngine.UI",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Runtime\\UGUI\\UnityEngine.UI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEngine.UI.Tests",
+   "to": "UnityEngine.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Runtime\\UGUI\\UnityEngine.UI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.ugui@2.0.0#cache",
+   "from_assembly": "UnityEngine.UI.Tests",
+   "to": "UnityEditor.TestRunner",
+   "asmdef_path": "Unity_6_3_Source_Archive\\verbatim-originals\\package_cache\\com.unity.ugui@44a561608371\\Tests\\Runtime\\UGUI\\UnityEngine.UI.Tests.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.DocCodeExamples",
+   "to": "Unity.VisualScripting.Core",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\DocCodeExamples\\Unity.VisualScripting.DocCodeExamples.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.DocCodeExamples",
+   "to": "Unity.VisualScripting.Tests.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\DocCodeExamples\\Unity.VisualScripting.DocCodeExamples.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.DocCodeExamples",
+   "to": "Unity.VisualScripting.Flow",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\DocCodeExamples\\Unity.VisualScripting.DocCodeExamples.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.SettingsProvider.Editor",
+   "to": "Unity.VisualScripting.Core",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\SettingsProvider\\Unity.VisualScripting.SettingsProvider.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.SettingsProvider.Editor",
+   "to": "Unity.VisualScripting.Core.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\SettingsProvider\\Unity.VisualScripting.SettingsProvider.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.SettingsProvider.Editor",
+   "to": "Unity.VisualScripting.Flow",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\SettingsProvider\\Unity.VisualScripting.SettingsProvider.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.SettingsProvider.Editor",
+   "to": "Unity.VisualScripting.Flow.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\SettingsProvider\\Unity.VisualScripting.SettingsProvider.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.SettingsProvider.Editor",
+   "to": "Unity.VisualScripting.State",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\SettingsProvider\\Unity.VisualScripting.SettingsProvider.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Core.Editor",
+   "to": "Unity.VisualScripting.Core",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Core\\Unity.VisualScripting.Core.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Flow.Editor",
+   "to": "Unity.VisualScripting.Core",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Flow\\Unity.VisualScripting.Flow.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Flow.Editor",
+   "to": "Unity.VisualScripting.Core.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Flow\\Unity.VisualScripting.Flow.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Flow.Editor",
+   "to": "Unity.VisualScripting.Flow",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Flow\\Unity.VisualScripting.Flow.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Flow.Editor",
+   "to": "Unity.InputSystem",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Flow\\Unity.VisualScripting.Flow.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Shared.Editor",
+   "to": "Unity.VisualScripting.Core.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Shared\\Unity.VisualScripting.Shared.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Shared.Editor",
+   "to": "Unity.VisualScripting.Flow.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Shared\\Unity.VisualScripting.Shared.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Shared.Editor",
+   "to": "Unity.VisualScripting.State.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Shared\\Unity.VisualScripting.Shared.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Shared.Editor",
+   "to": "Unity.VisualScripting.Core",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Shared\\Unity.VisualScripting.Shared.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Shared.Editor",
+   "to": "Unity.VisualScripting.Flow",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Shared\\Unity.VisualScripting.Shared.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Shared.Editor",
+   "to": "Unity.VisualScripting.State",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.Shared\\Unity.VisualScripting.Shared.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.State.Editor",
+   "to": "Unity.VisualScripting.Core",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.State\\Unity.VisualScripting.State.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.State.Editor",
+   "to": "Unity.VisualScripting.Flow",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.State\\Unity.VisualScripting.State.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.State.Editor",
+   "to": "Unity.VisualScripting.State",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.State\\Unity.VisualScripting.State.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.State.Editor",
+   "to": "Unity.VisualScripting.Core.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.State\\Unity.VisualScripting.State.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.State.Editor",
+   "to": "Unity.VisualScripting.Flow.Editor",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Editor\\VisualScripting.State\\Unity.VisualScripting.State.Editor.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Core",
+   "to": "Unity.InputSystem",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Runtime\\VisualScripting.Core\\Unity.VisualScripting.Core.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Flow",
+   "to": "Unity.VisualScripting.Core",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Runtime\\VisualScripting.Flow\\Unity.VisualScripting.Flow.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.Flow",
+   "to": "Unity.InputSystem",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Runtime\\VisualScripting.Flow\\Unity.VisualScripting.Flow.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.State",
+   "to": "Unity.VisualScripting.Core",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Runtime\\VisualScripting.State\\Unity.VisualScripting.State.asmdef"
+  },
+  {
+   "from_scope": "com.unity.visualscripting@1.9.12#cache",
+   "from_assembly": "Unity.VisualScripting.State",
+   "to": "Unity.VisualScripting.Flow",
+   "asmdef_path": "UNITY_SOURCE_DISCOVERY_WORKING\\03_DOWNLOAD_STAGING\\REGISTRY\\extracted\\com.unity.visualscripting-1.9.12\\package\\Runtime\\VisualScripting.State\\Unity.VisualScripting.State.asmdef"
+  }
+ ]
+}
