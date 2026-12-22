@@ -1,8 +1,9 @@
 {
-  "note": "Copy to storage.json and fill in. Never commit the filled file. Prefer environment variables or the OS credential store for secrets; this file holds non-secret endpoints only.",
-  "r2_public_base_url": "PENDING - set after public bucket publication is approved",
+  "note": "Example configuration. Copy to storage.json and adjust. Never commit the filled file. Holds non-secret endpoints only; credentials live in the OS credential store or rclone config.",
+  "r2_public_base_url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.0.0",
   "r2_public_bucket": "unity-63-ii-public",
+  "r2_public_dev_url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev",
   "r2_private_bucket": "unity-63-ii-private",
-  "github_repo": "https://github.com/KiraMalice/unity-63-implementation-intelligence",
-  "rclone_remote_private": "r2private (configure with a narrowly scoped R2 API token)"
+  "r2_private_retrieval": "wrangler r2 object get unity-63-ii-private/releases/1.0.0/<file> --remote --file <out>  (operator session) or rclone with a scoped R2 API token",
+  "github_repo": "https://github.com/KiraMalice/unity-63-implementation-intelligence"
 }
