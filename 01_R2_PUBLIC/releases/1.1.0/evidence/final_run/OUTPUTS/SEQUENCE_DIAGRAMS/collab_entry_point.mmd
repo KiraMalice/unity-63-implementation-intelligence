@@ -1,0 +1,15 @@
+sequenceDiagram
+    participant Editor as Unity Editor (domain load)
+    participant PE as PackageEntryPoint
+    participant UALP as UnityAssemblyLocationProvider
+    participant ED as EditorDispatcher
+    participant PH as ProcessHubCommand
+    participant UVCS as UVCSPlugin
+    participant CD as CloudDrivePlugin
+    Editor->>PE: static ctor [InitializeOnLoad]
+    PE->>UALP: Register()
+    PE->>ED: InitializeMainThreadIdAndContext(threadId, syncContext)
+    PE->>PH: Initialize()
+    PE->>UVCS: InitializeIfNeeded()
+    PE->>CD: InitializeIfNeeded()
+    Note over PE,CD: Evidence: Editor/PackageEntryPoint.cs:11-27 (DIRECTLY_OBSERVED); EditorDispatcher.IsOnMainThread verified EXP-04

@@ -1,0 +1,38 @@
+{
+  "recorded_at": "2026-12-22T03:45:28Z",
+  "os": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.26200",
+    "ram_gb": 63.4,
+    "architecture": "64-bit"
+  },
+  "disk_c": {
+    "free_gb": 1222.5,
+    "used_gb": 684.1
+  },
+  "shell": "powershell 7.7.0",
+  "dotnet_sdk": "11.0.100",
+  "python": "Python 3.12.10",
+  "unity_editors_installed": [
+    "6000.3.28f1",
+    "6000.6.10f1"
+  ],
+  "target_editor": "6000.3.28f1 (8f082d2fe476)",
+  "target_editor_installed": true,
+  "target_editor_path": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.28f1",
+  "unity_cli": {
+    "version": "1.3.0",
+    "update_decision": "deferred until Phase 3; recorded per preservation rule 9 (no silent tool updates); plastic plugin update not approved",
+    "latest_available": "1.4.0"
+  },
+  "unity_mcp": {
+    "project_editor_version": "6000.3.28f1 (8f082d2fe476)",
+    "connected": true,
+    "project": "Package Extraction Project (Universal 3D)"
+  },
+  "unity_pipeline": {
+    "docs_retrieval_date": null,
+    "version": "to be recorded at first use (Phase 3 preflight)"
+  },
+  "isolated_validation_project": "to be created in Phase 3 (dedicated scratch project; primary project untouched)"
+}

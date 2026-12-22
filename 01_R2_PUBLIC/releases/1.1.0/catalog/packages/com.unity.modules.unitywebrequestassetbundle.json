@@ -1,0 +1,27 @@
+{
+ "package_id": "com.unity.modules.unitywebrequestassetbundle",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.0.0"
+ ],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.unitywebrequestassetbundle_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.unitywebrequestassetbundle_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2486,
+   "sha256": "76317bc4274708b020c8fb4c675f4c57a678a27db41858b90248160b374c2097"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.unitywebrequestassetbundle@1.0.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.unitywebrequestassetbundle@1.0.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2521,
+   "sha256": "9d9238b107b137f090a22c72bbd1fa6f7650ffb9156ccf568177eb145905712f"
+  }
+ ]
+}

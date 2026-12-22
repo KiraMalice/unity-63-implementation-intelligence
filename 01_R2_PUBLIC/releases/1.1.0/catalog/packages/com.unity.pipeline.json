@@ -1,0 +1,92 @@
+{
+ "package_id": "com.unity.pipeline",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.2.0"
+ ],
+ "file_count": 11,
+ "categories": {
+  "api-metadata": 7,
+  "implementation-reference": 1,
+  "package-dossier": 3
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__IlInterpreterAnalyzer.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__IlInterpreterAnalyzer.jsonl",
+   "category": "api-metadata",
+   "size": 3461,
+   "sha256": "37fc87fb14f378a7249f96a492cdf354b9a87583fbf7b1054c84a4b82a100c8c"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__UnityPipeline.Microsoft.CodeAnalysis.CSharp.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__UnityPipeline.Microsoft.CodeAnalysis.CSharp.jsonl",
+   "category": "api-metadata",
+   "size": 1330259,
+   "sha256": "0a59f83ef21361b336e1fb3e48f5f0d74e70d92d0465c79256072829aa90b062"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__UnityPipeline.Microsoft.CodeAnalysis.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__UnityPipeline.Microsoft.CodeAnalysis.jsonl",
+   "category": "api-metadata",
+   "size": 994222,
+   "sha256": "108739000f242e23a2e5c824c5d64e7f6b4362c1e01656973f9129156324adc4"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__UnityPipeline.System.Collections.Immutable.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__UnityPipeline.System.Collections.Immutable.jsonl",
+   "category": "api-metadata",
+   "size": 119525,
+   "sha256": "985e061f459d248bd8a4c2713957df8043217e639a2ef19b0057a674548bb09b"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__UnityPipeline.System.Reflection.Metadata.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__UnityPipeline.System.Reflection.Metadata.jsonl",
+   "category": "api-metadata",
+   "size": 265094,
+   "sha256": "e56e0bb1f13923c76c54c85d3fdaf1a9fd5bd8f999e5adfa896bc766aa027f09"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__UnityPipeline.System.Runtime.CompilerServices.Unsafe.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.pipeline_1.2.0__UnityPipeline.System.Runtime.CompilerServices.Unsafe.jsonl",
+   "category": "api-metadata",
+   "size": 2568,
+   "sha256": "07d8f5f324bf4f171697f1d68e42fff66faeed224adbb39c8a8f6c86501d676d"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.pipeline_1.2.0.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.pipeline_1.2.0.jsonl",
+   "category": "api-metadata",
+   "size": 2715129,
+   "sha256": "72fe966bc7bc3f60fc72c3461666f429ea8612340f5225809b414f79b29fad6f"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.pipeline/1.2.0/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.pipeline/1.2.0/ANALYSIS.md",
+   "category": "implementation-reference",
+   "size": 6178,
+   "sha256": "48a2229aed0c107eab3a4cc57ee1319903a77e8cbd672a3b42e4c093b6909cb5"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.pipeline@1.2.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.pipeline@1.2.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 14295,
+   "sha256": "be3af18cdd82b9926c576a568fbdc68fba705f9c3bb6b59fe49f30056ba3c832"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.pipeline@1.2.0_cache/DEEPENING.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.pipeline@1.2.0_cache/DEEPENING.md",
+   "category": "package-dossier",
+   "size": 3268,
+   "sha256": "0ddd5c5c8060e071e59ef4edfad84bc148fc6a6df5b23679257954cf0c612413"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.pipeline@1.2.0_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.pipeline@1.2.0_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 29329,
+   "sha256": "2ae770a0f4b27039928450fab51550ecc2ffb6f9ac2495c383729a0ee47ad1ec"
+  }
+ ]
+}

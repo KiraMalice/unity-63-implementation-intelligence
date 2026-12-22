@@ -1,0 +1,57 @@
+{
+ "package_id": "com.unity.ext.nunit",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "2.0.5"
+ ],
+ "file_count": 6,
+ "categories": {
+  "api-metadata": 2,
+  "implementation-reference": 1,
+  "package-dossier": 3
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ext.nunit_2.0.5__nunit.framework.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ext.nunit_2.0.5__nunit.framework.jsonl",
+   "category": "api-metadata",
+   "size": 377572,
+   "sha256": "209f62e5eae188734366e99c483c229f99501e50ae24dcf177c126f422e7f0c3"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.ext.nunit_2.0.5.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.ext.nunit_2.0.5.jsonl",
+   "category": "api-metadata",
+   "size": 377572,
+   "sha256": "209f62e5eae188734366e99c483c229f99501e50ae24dcf177c126f422e7f0c3"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.ext.nunit/2.0.5/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.ext.nunit/2.0.5/ANALYSIS.md",
+   "category": "implementation-reference",
+   "size": 2756,
+   "sha256": "6653ac95174aff26c610a390895d1df7d7002e1e700607a9229af0d2f83a274d"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2523,
+   "sha256": "02a7a24ba25d5d0af130ea1195a8b8bd13b1568f08f943489f32712f03416e55"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit@2.0.5_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit@2.0.5_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2656,
+   "sha256": "24b9fd195a3aa69afd1539f63062b03a77a485ff0795576d91c7717f7a7d62d5"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit@2.0.5_cache/DEEPENING.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit@2.0.5_cache/DEEPENING.md",
+   "category": "package-dossier",
+   "size": 1007,
+   "sha256": "edc7f7d03a95dbb21dfa3b9b5830375d84b27d5c074d1ae0586013afe49834f1"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "run_id": "final-impl-intel-20261222-034528",
+ "timestamp": "2026-12-22T04:56:32Z",
+ "tasks_total": 12,
+ "tasks_passed_final": 12,
+ "iterations": [
+  {
+   "run": 1,
+   "result": "0/12 compiled - fixture error CS0246 TestPayload scope (nested class reference)",
+   "attribution": "fixture bug, fixed by qualifying ImplementationIntelligenceTests.TestPayload"
+  },
+  {
+   "run": 2,
+   "result": "10/12 - TASK-03 (Awake/OnEnable not called by EditMode AddComponent) and TASK-07 (IJob instance field not written back - job runs on struct copy)",
+   "attribution": "fixture expectation errors; both are real Unity semantics. TASK-03 corrected to Reset semantics with play-mode order deferred to EXP-02; TASK-07 corrected to static result holder"
+  },
+  {
+   "run": 3,
+   "result": "11/12 - TASK-03 OnDestroy not fired for never-activated EditMode component",
+   "attribution": "fixture over-reach; OnDestroy on destruction is play-mode behavior verified in EXP-02; EditMode assertion finalized to the EditMode guarantee only"
+  },
+  {
+   "run": 4,
+   "result": "12/12 passed",
+   "attribution": "final fixture"
+  }
+ ],
+ "baseline_comparison": "not run - recorded constraint; harness delivered",
+ "environment": {
+  "editor": "6000.3.28f1",
+  "cli": "1.3.0",
+  "pipeline": "1.2.0",
+  "test_framework": "1.6.0",
+  "validation_project": "Unity_6_3_Validation_Project"
+ },
+ "tasks": [
+  {
+   "id": "TASK-01",
+   "category": "API usage / overload selection",
+   "status": "Passed"
+  },
+  {
+   "id": "TASK-02",
+   "category": "Editor extension",
+   "status": "Passed"
+  },
+  {
+   "id": "TASK-03",
+   "category": "Runtime component lifecycle",
+   "status": "Passed (EditMode check) + VERIFIED_BY_TEST (EXP-02 for play-mode order)"
+  },
+  {
+   "id": "TASK-04",
+   "category": "Asset / serialization workflow",
+   "status": "Passed"
+  },
+  {
+   "id": "TASK-05",
+   "category": "Registration / event lifecycle",
+   "status": "Passed"
+  },
+  {
+   "id": "TASK-06",
+   "category": "Input System integration",
+   "status": "Passed"
+  },
+  {
+   "id": "TASK-07",
+   "category": "Async / jobs / scheduling",
+   "status": "Passed"
+  },
+  {
+   "id": "TASK-08",
+   "category": "Package / assembly integration",
+   "status": "Passed"
+  },
+  {
+   "id": "TASK-09",
+   "category": "Test construction",
+   "status": "Passed"
+  },
+  {
+   "id": "TASK-10",
+   "category": "Error diagnosis and recovery",
+   "status": "Passed"
+  },
+  {
+   "id": "TASK-11",
+   "category": "Cross-package workflow",
+   "status": "Passed"
+  },
+  {
+   "id": "TASK-12",
+   "category": "Version compatibility",
+   "status": "Passed"
+  }
+ ]
+}

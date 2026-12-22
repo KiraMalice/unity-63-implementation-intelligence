@@ -1,0 +1,50 @@
+{
+ "package_id": "com.unity.nuget.newtonsoft-json",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "3.2.2"
+ ],
+ "file_count": 5,
+ "categories": {
+  "api-metadata": 2,
+  "implementation-reference": 1,
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.newtonsoft-json_3.2.2__Newtonsoft.Json.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.newtonsoft-json_3.2.2__Newtonsoft.Json.jsonl",
+   "category": "api-metadata",
+   "size": 429333,
+   "sha256": "63b901f7012a7c33e4da0df2322fc035f979b33f7de6b1504197de0604dd2ef7"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.nuget.newtonsoft-json_3.2.2.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.nuget.newtonsoft-json_3.2.2.jsonl",
+   "category": "api-metadata",
+   "size": 429333,
+   "sha256": "63b901f7012a7c33e4da0df2322fc035f979b33f7de6b1504197de0604dd2ef7"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.nuget.newtonsoft-json/3.2.2/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.nuget.newtonsoft-json/3.2.2/ANALYSIS.md",
+   "category": "implementation-reference",
+   "size": 2767,
+   "sha256": "9aebb568cb02e7e2e3eb17c8348d9a5869d4e2897d7eff9a1f11937c074beeba"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.newtonsoft-json@3.2.2_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.newtonsoft-json@3.2.2_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2871,
+   "sha256": "d4ae7019eec491733651d908fcece98e3cc04c3ff5d3ce298676e8470ed10790"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.newtonsoft-json@3.2.2_cache/DEEPENING.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.newtonsoft-json@3.2.2_cache/DEEPENING.md",
+   "category": "package-dossier",
+   "size": 976,
+   "sha256": "d67f5a02ffa519d5601a1f542a85fb680d3dded36e3ff363bb23eb1a9a34a0b4"
+  }
+ ]
+}

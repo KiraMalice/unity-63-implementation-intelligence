@@ -1,0 +1,27 @@
+{
+ "package_id": "com.unity.modules.video",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.0.0"
+ ],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.video_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.video_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2381,
+   "sha256": "a243202ae24017b34dbbd01a14d1f652b9efea7ec210487d9f66d9f20f1c2135"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.video@1.0.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.video@1.0.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2416,
+   "sha256": "3ecd1387ce559a6d950a080cb5819eaf27173409737b0c8a10b6de67fd1200a6"
+  }
+ ]
+}

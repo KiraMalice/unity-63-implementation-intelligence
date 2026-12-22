@@ -1,0 +1,18 @@
+{
+ "package_id": "com.unity.feature.gameplay-storytelling",
+ "unity_version": "6000.3.28f1",
+ "versions": [],
+ "file_count": 1,
+ "categories": {
+  "package-dossier": 1
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.feature.gameplay-storytelling_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.feature.gameplay-storytelling_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2605,
+   "sha256": "90a9df4b944e7fcabdf831264311223f024efc58dee6f21a4259748c39cbc373"
+  }
+ ]
+}

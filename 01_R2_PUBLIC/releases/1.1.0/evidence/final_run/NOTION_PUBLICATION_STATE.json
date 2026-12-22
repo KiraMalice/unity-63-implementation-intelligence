@@ -1,0 +1,55 @@
+{
+ "run_id": "final-impl-intel-20261222-034528",
+ "published_at": "2026-12-22T05:43:14Z",
+ "master_task_page": {
+  "page_id": "43e42de6fb91811bb2cef620e28fe98c",
+  "url": "https://app.notion.com/p/43e42de6fb91811bb2cef620e28fe98c",
+  "append_only": true,
+  "navigation_callout_appended": true,
+  "original_content_preserved": true,
+  "callout_fix_note": "auto-link mangling on the .md filename in the appended callout repaired via update_content; the pre-existing mangling in the original Phase 12 spec text was left untouched as history"
+ },
+ "hierarchy_inspected_before_publishing": true,
+ "pages": [
+  {
+   "page_id": "43e42de6-fb91-81ea-b8d2-fbd330d6e61d",
+   "url": "https://app.notion.com/p/43e42de6fb9181eab8d2fbd330d6e61d",
+   "title": "Final Release - Unity 6.3 Implementation Intelligence (6000.3.28f1)",
+   "fetch_verified": true
+  },
+  {
+   "page_id": "43e42de6-fb91-8164-b4a8-ce707caede6d",
+   "url": "https://app.notion.com/p/43e42de6fb918164b4a8ce707caede6d",
+   "title": "Package, Workflow & Recipe Indexes",
+   "fetch_verified": true
+  },
+  {
+   "page_id": "43e42de6-fb91-814c-bf0d-de6ecbe37870",
+   "url": "https://app.notion.com/p/43e42de6fb91814cbf0dde6ecbe37870",
+   "title": "Live Editor Experiments & Agent Benchmark",
+   "fetch_verified": true
+  },
+  {
+   "page_id": "43e42de6-fb91-816b-a5fc-d61473ba1de6",
+   "url": "https://app.notion.com/p/43e42de6fb91816ba5fcd61473ba1de6",
+   "title": "Validation, Limitations & Rights Status",
+   "fetch_verified": true
+  }
+ ],
+ "verification": {
+  "all_pages_under_master": true,
+  "master_lists_all_four_children": true,
+  "content_markers_checked": true,
+  "auto_link_mangling_fixed": true,
+  "superseded_pages": "first publication pass was trashed and replaced because Notion markdown import auto-linkified dotted package IDs and .md filenames; replaced pages are in Trash (restorable)"
+ },
+ "publication_boundaries_respected": {
+  "no_package_source": true,
+  "no_decompiled_output": true,
+  "no_binaries": true,
+  "no_credentials": true,
+  "no_oversized_canonical_indexes": true,
+  "content_types_published": "original explanations, safe metadata, permitted links, non-infringing summaries"
+ },
+ "items_not_published": "none blocked; all four planned pages published and verified"
+}

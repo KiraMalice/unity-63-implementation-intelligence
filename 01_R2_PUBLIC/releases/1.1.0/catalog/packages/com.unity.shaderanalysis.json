@@ -1,0 +1,25 @@
+{
+ "package_id": "com.unity.shaderanalysis",
+ "unity_version": "6000.3.28f1",
+ "versions": [],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.shaderanalysis_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.shaderanalysis_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2316,
+   "sha256": "e5bfcf39b63d005e9b10e175b7c78c714ca19e0746d9ecfaf06020fc2a7b8e2f"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.shaderanalysis_builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.shaderanalysis_builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ]
+}

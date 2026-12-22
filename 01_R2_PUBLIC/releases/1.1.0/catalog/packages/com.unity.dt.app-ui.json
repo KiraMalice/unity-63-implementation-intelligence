@@ -1,0 +1,78 @@
+{
+ "package_id": "com.unity.dt.app-ui",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "2.2.4"
+ ],
+ "file_count": 9,
+ "categories": {
+  "api-metadata": 5,
+  "implementation-reference": 1,
+  "package-dossier": 3
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__EnumToLowerCase.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__EnumToLowerCase.jsonl",
+   "category": "api-metadata",
+   "size": 5697,
+   "sha256": "4371c50f887d7301402040219d2efb8b05d6706d6012629f22a287508fa6610f"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__MVVMSourceGenerators.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__MVVMSourceGenerators.jsonl",
+   "category": "api-metadata",
+   "size": 8907,
+   "sha256": "6d8923e63b031ef2d4a3b828965f039b13068a7a770023b4df66dab501085cdb"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__Markdig.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__Markdig.jsonl",
+   "category": "api-metadata",
+   "size": 164481,
+   "sha256": "5d7e3a37fde216187a74ee4b1c701bee4c28baec46add3473f2ebcb8c1199881"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__UxmlCloneTreeGenerator.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__UxmlCloneTreeGenerator.jsonl",
+   "category": "api-metadata",
+   "size": 4391,
+   "sha256": "2784311a56f7968b65e3f80b5ba103efdded73664ff258157db16463016205f2"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.dt.app-ui_2.2.4.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.dt.app-ui_2.2.4.jsonl",
+   "category": "api-metadata",
+   "size": 183476,
+   "sha256": "3082afcb074174f290ff61b84c8ce1476e4889d0ba528778cd80d7eaabd9e2e5"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.dt.app-ui/2.2.4/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.dt.app-ui/2.2.4/ANALYSIS.md",
+   "category": "implementation-reference",
+   "size": 6617,
+   "sha256": "61b0203bb2d090846e942a16d49746575555573ebb94bc0c18b104842e952f75"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 9855,
+   "sha256": "571166700fc237636460f8fa9d0ba4c35ff69588b4b9d5025b248308f50c27eb"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4_cache/DEEPENING.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4_cache/DEEPENING.md",
+   "category": "package-dossier",
+   "size": 1791,
+   "sha256": "bab3eef01164603e15a38b1b087fcad57db3b3fc2e40e32c29b3fe2086c8a3cf"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 7468,
+   "sha256": "cec458faf364bfa8baac69a0b2da9d69ac176f086da37879544dca714953c431"
+  }
+ ]
+}

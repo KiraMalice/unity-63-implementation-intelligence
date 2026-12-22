@@ -1,0 +1,1 @@
+{"bin_id":"BIN-974ea6e835911c97","pkg_id":"com.unity.burst","pkg_version":"1.8.31","assembly":"Grpc.Net.Common","full_name":"Grpc.Shared.ArgumentNullThrowHelper","type_namespace":"Grpc.Shared","type_name":"ArgumentNullThrowHelper","kind":"Class","visibility":"internal","base_type":"System.Object","interfaces":[],"generic_arity":0,"is_abstract":true,"is_sealed":true}

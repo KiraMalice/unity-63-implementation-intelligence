@@ -1,0 +1,3720 @@
+{
+ "generated_at": "2026-12-21T14:22:01Z",
+ "run_id": "impl-intel-20261221",
+ "node_count": 355,
+ "edge_count": 270,
+ "nodes": [
+  {
+   "id": "editor:unity-6000.3.28f1",
+   "type": "editor",
+   "revision": "8f082d2fe476"
+  },
+  {
+   "id": "pkg:com.unity.2d.sprite@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.2d.sprite",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.2d.sprite@1.0.0#com.unity.2d.sprite@5b922524bd83",
+   "type": "package_scope",
+   "pkg_key": "com.unity.2d.sprite@5b922524bd83",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.ai.assistant@2.23.0-pre.2",
+   "type": "package",
+   "package_id": "com.unity.ai.assistant",
+   "version": "2.23.0-pre.2",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.ai.assistant/-/com.unity.ai.assistant-2.23.0-pre.2.tgz",
+   "tarball_sha256": "57ea481a7caf2beb216f69f7828d1dbcd4d23c694bb088652b0937ab6b3ad0e0",
+   "tarball_bytes": 306773823
+  },
+  {
+   "id": "scope:com.unity.ai.assistant@2.23.0-pre.2#com.unity.ai.assistant@b3e9736707ce",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ai.assistant@b3e9736707ce",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.ai.inference@2.6.1",
+   "type": "package",
+   "package_id": "com.unity.ai.inference",
+   "version": "2.6.1",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.ai.inference/-/com.unity.ai.inference-2.6.1.tgz",
+   "tarball_sha256": "f2835a6de08fd8d16934feb4a828b4f9d1296a33085c5222eb66682cdbcbc96f",
+   "tarball_bytes": 4158783
+  },
+  {
+   "id": "scope:com.unity.ai.inference@2.6.1#com.unity.ai.inference@9a123aee5df7",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ai.inference@9a123aee5df7",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.ai.navigation@2.0.16",
+   "type": "package",
+   "package_id": "com.unity.ai.navigation",
+   "version": "2.0.16",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.ai.navigation/-/com.unity.ai.navigation-2.0.16.tgz",
+   "tarball_sha256": "d6669ea86f57241fa44683a1851aeee106a79124c25003423e5080829605b979",
+   "tarball_bytes": 8891255
+  },
+  {
+   "id": "scope:com.unity.ai.navigation@2.0.16#com.unity.ai.navigation@d0cf77b009bb",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ai.navigation@d0cf77b009bb",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.burst@1.8.31",
+   "type": "package",
+   "package_id": "com.unity.burst",
+   "version": "1.8.31",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.burst/-/com.unity.burst-1.8.31.tgz",
+   "tarball_sha256": "05030ee30ceffef62d08f2340b4e768dcb6d2256cbc97557eb5ab2624e2b9cae",
+   "tarball_bytes": 431940366
+  },
+  {
+   "id": "scope:com.unity.burst@1.8.31#com.unity.burst@bfa84123c21a",
+   "type": "package_scope",
+   "pkg_key": "com.unity.burst@bfa84123c21a",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.collab-proxy@2.14.0",
+   "type": "package",
+   "package_id": "com.unity.collab-proxy",
+   "version": "2.14.0",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.collab-proxy/-/com.unity.collab-proxy-2.14.0.tgz",
+   "tarball_sha256": "9b8d66d958a332ffe6f614d0e0869fbcb4bd79e2ee3d4e50a916ada911ea780e",
+   "tarball_bytes": 16802464
+  },
+  {
+   "id": "scope:com.unity.collab-proxy@2.14.0#com.unity.collab-proxy@ac5a9def1e96",
+   "type": "package_scope",
+   "pkg_key": "com.unity.collab-proxy@ac5a9def1e96",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.collections@2.7.1",
+   "type": "package",
+   "package_id": "com.unity.collections",
+   "version": "2.7.1",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.collections/-/com.unity.collections-2.7.1.tgz",
+   "tarball_sha256": "78a92413b2117dac99b324a3a3c82bc836ad1e0203f12d8ba98840bc812f72fa",
+   "tarball_bytes": 986560
+  },
+  {
+   "id": "scope:com.unity.collections@2.7.1#com.unity.collections@88d5bf65ce66",
+   "type": "package_scope",
+   "pkg_key": "com.unity.collections@88d5bf65ce66",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.dt.app-ui@2.2.4",
+   "type": "package",
+   "package_id": "com.unity.dt.app-ui",
+   "version": "2.2.4",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.dt.app-ui/-/com.unity.dt.app-ui-2.2.4.tgz",
+   "tarball_sha256": "b83c3a11989037e62b4dd69e9d99f2bfc1881df8b3a6f27834a22ec68a1fd1b9",
+   "tarball_bytes": 24362625
+  },
+  {
+   "id": "scope:com.unity.dt.app-ui@2.2.4#com.unity.dt.app-ui@8606a9847e5b",
+   "type": "package_scope",
+   "pkg_key": "com.unity.dt.app-ui@8606a9847e5b",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.ext.nunit@2.0.5",
+   "type": "package",
+   "package_id": "com.unity.ext.nunit",
+   "version": "2.0.5",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.ext.nunit/-/com.unity.ext.nunit-2.0.5.tgz",
+   "tarball_sha256": "efb4a47f3660f3a0348fe61d5fb6c8f66be7bd0b68d8429877f617cef4e2a506",
+   "tarball_bytes": 124604
+  },
+  {
+   "id": "scope:com.unity.ext.nunit@2.0.5#com.unity.ext.nunit@d8c07649098d",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ext.nunit@d8c07649098d",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.ide.rider@3.1.0",
+   "type": "package",
+   "package_id": "com.unity.ide.rider",
+   "version": "3.1.0",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.ide.rider/-/com.unity.ide.rider-3.1.0.tgz",
+   "tarball_sha256": "c46fc28cedf1e2144f80a1618bb894844c0cd12369a328df5721d193280902a6",
+   "tarball_bytes": 165796
+  },
+  {
+   "id": "scope:com.unity.ide.rider@3.1.0#com.unity.ide.rider@570989d4a882",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ide.rider@570989d4a882",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.ide.visualstudio@2.0.26",
+   "type": "package",
+   "package_id": "com.unity.ide.visualstudio",
+   "version": "2.0.26",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.ide.visualstudio/-/com.unity.ide.visualstudio-2.0.26.tgz",
+   "tarball_sha256": "9b125b31cecb9e28e190763926776255e8c0d480a2f74076334d7571e19af576",
+   "tarball_bytes": 888158
+  },
+  {
+   "id": "scope:com.unity.ide.visualstudio@2.0.26#com.unity.ide.visualstudio@a99d56dec63f",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ide.visualstudio@a99d56dec63f",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.inputsystem@1.20.1",
+   "type": "package",
+   "package_id": "com.unity.inputsystem",
+   "version": "1.20.1",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.inputsystem/-/com.unity.inputsystem-1.20.1.tgz",
+   "tarball_sha256": "495af211eb550949924d57e1697ace77c623608271417e1629187854daad2ac6",
+   "tarball_bytes": 14698459
+  },
+  {
+   "id": "scope:com.unity.inputsystem@1.20.1#com.unity.inputsystem@2436e68c60c4",
+   "type": "package_scope",
+   "pkg_key": "com.unity.inputsystem@2436e68c60c4",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.mathematics@1.3.3",
+   "type": "package",
+   "package_id": "com.unity.mathematics",
+   "version": "1.3.3",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.mathematics/-/com.unity.mathematics-1.3.3.tgz",
+   "tarball_sha256": "ba2dc62bdc0eb7d96869df8d6262fa3cdc0711f2b6ee4f135ad29e6146041215",
+   "tarball_bytes": 1622628
+  },
+  {
+   "id": "scope:com.unity.mathematics@1.3.3#com.unity.mathematics@19a9377c4ffa",
+   "type": "package_scope",
+   "pkg_key": "com.unity.mathematics@19a9377c4ffa",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.modules.accessibility@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.accessibility",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.accessibility@1.0.0#com.unity.modules.accessibility",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.accessibility",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.adaptiveperformance@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.adaptiveperformance",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.adaptiveperformance@1.0.0#com.unity.modules.adaptiveperformance",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.adaptiveperformance",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.ai@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.ai",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.ai@1.0.0#com.unity.modules.ai",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.ai",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.androidjni@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.androidjni",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.androidjni@1.0.0#com.unity.modules.androidjni",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.androidjni",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.animation@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.animation",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.animation@1.0.0#com.unity.modules.animation",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.animation",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.assetbundle@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.assetbundle",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.assetbundle@1.0.0#com.unity.modules.assetbundle",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.assetbundle",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.audio@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.audio",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.audio@1.0.0#com.unity.modules.audio",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.audio",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.cloth@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.cloth",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.cloth@1.0.0#com.unity.modules.cloth",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.cloth",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.director@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.director",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.director@1.0.0#com.unity.modules.director",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.director",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.hierarchycore@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.hierarchycore",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.hierarchycore@1.0.0#com.unity.modules.hierarchycore",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.hierarchycore",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.imageconversion@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.imageconversion",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.imageconversion@1.0.0#com.unity.modules.imageconversion",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.imageconversion",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.imgui@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.imgui",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.imgui@1.0.0#com.unity.modules.imgui",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.imgui",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.jsonserialize@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.jsonserialize",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.jsonserialize@1.0.0#com.unity.modules.jsonserialize",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.jsonserialize",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.particlesystem@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.particlesystem",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.particlesystem@1.0.0#com.unity.modules.particlesystem",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.particlesystem",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.physics@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.physics",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.physics@1.0.0#com.unity.modules.physics",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.physics",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.physics2d@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.physics2d",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.physics2d@1.0.0#com.unity.modules.physics2d",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.physics2d",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.screencapture@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.screencapture",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.screencapture@1.0.0#com.unity.modules.screencapture",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.screencapture",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.subsystems@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.subsystems",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.subsystems@1.0.0#com.unity.modules.subsystems",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.subsystems",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.terrain@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.terrain",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.terrain@1.0.0#com.unity.modules.terrain",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.terrain",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.terrainphysics@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.terrainphysics",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.terrainphysics@1.0.0#com.unity.modules.terrainphysics",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.terrainphysics",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.tilemap@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.tilemap",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.tilemap@1.0.0#com.unity.modules.tilemap",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.tilemap",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.ui@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.ui",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.ui@1.0.0#com.unity.modules.ui",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.ui",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.uielements@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.uielements",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.uielements@1.0.0#com.unity.modules.uielements",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.uielements",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.umbra@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.umbra",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.umbra@1.0.0#com.unity.modules.umbra",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.umbra",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.unityanalytics@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.unityanalytics",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.unityanalytics@1.0.0#com.unity.modules.unityanalytics",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.unityanalytics",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.unitywebrequest@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.unitywebrequest",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.unitywebrequest@1.0.0#com.unity.modules.unitywebrequest",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.unitywebrequest",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.unitywebrequestassetbundle@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.unitywebrequestassetbundle",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.unitywebrequestassetbundle@1.0.0#com.unity.modules.unitywebrequestassetbundle",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.unitywebrequestassetbundle",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.unitywebrequestaudio@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.unitywebrequestaudio",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.unitywebrequestaudio@1.0.0#com.unity.modules.unitywebrequestaudio",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.unitywebrequestaudio",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.unitywebrequesttexture@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.unitywebrequesttexture",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.unitywebrequesttexture@1.0.0#com.unity.modules.unitywebrequesttexture",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.unitywebrequesttexture",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.unitywebrequestwww@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.unitywebrequestwww",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.unitywebrequestwww@1.0.0#com.unity.modules.unitywebrequestwww",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.unitywebrequestwww",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.vectorgraphics@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.vectorgraphics",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.vectorgraphics@1.0.0#com.unity.modules.vectorgraphics",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.vectorgraphics",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.vehicles@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.vehicles",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.vehicles@1.0.0#com.unity.modules.vehicles",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.vehicles",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.video@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.video",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.video@1.0.0#com.unity.modules.video",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.video",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.vr@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.vr",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.vr@1.0.0#com.unity.modules.vr",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.vr",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.wind@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.wind",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.wind@1.0.0#com.unity.modules.wind",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.wind",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.xr@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.xr",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.xr@1.0.0#com.unity.modules.xr",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.xr",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.multiplayer.center@1.0.1",
+   "type": "package",
+   "package_id": "com.unity.multiplayer.center",
+   "version": "1.0.1"
+  },
+  {
+   "id": "scope:com.unity.multiplayer.center@1.0.1#com.unity.multiplayer.center@f01f4ba8d00a",
+   "type": "package_scope",
+   "pkg_key": "com.unity.multiplayer.center@f01f4ba8d00a",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.nuget.mono-cecil@1.11.6",
+   "type": "package",
+   "package_id": "com.unity.nuget.mono-cecil",
+   "version": "1.11.6",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.nuget.mono-cecil/-/com.unity.nuget.mono-cecil-1.11.6.tgz",
+   "tarball_sha256": "42a0d6a5b17948d960fdb07552995c35f974d33c960d1c0bd8689e751da7cd60",
+   "tarball_bytes": 263220
+  },
+  {
+   "id": "scope:com.unity.nuget.mono-cecil@1.11.6#com.unity.nuget.mono-cecil@ecb9724e46ff",
+   "type": "package_scope",
+   "pkg_key": "com.unity.nuget.mono-cecil@ecb9724e46ff",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.nuget.newtonsoft-json@3.2.2",
+   "type": "package",
+   "package_id": "com.unity.nuget.newtonsoft-json",
+   "version": "3.2.2",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.nuget.newtonsoft-json/-/com.unity.nuget.newtonsoft-json-3.2.2.tgz",
+   "tarball_sha256": "5db19a6ec4478ab974922d155aa32b952bc34abadaa78afc7973cf049b62db41",
+   "tarball_bytes": 1815304
+  },
+  {
+   "id": "scope:com.unity.nuget.newtonsoft-json@3.2.2#com.unity.nuget.newtonsoft-json@4dfd81071c64",
+   "type": "package_scope",
+   "pkg_key": "com.unity.nuget.newtonsoft-json@4dfd81071c64",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.pipeline@1.2.0",
+   "type": "package",
+   "package_id": "com.unity.pipeline",
+   "version": "1.2.0",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.pipeline/-/com.unity.pipeline-1.2.0.tgz",
+   "tarball_sha256": "93979ad794ab62439177c474c6597191ea52f6f34adb4fbe96cb499944f854a4",
+   "tarball_bytes": 4711258
+  },
+  {
+   "id": "scope:com.unity.pipeline@1.2.0#com.unity.pipeline@e6fdfce1aed4",
+   "type": "package_scope",
+   "pkg_key": "com.unity.pipeline@e6fdfce1aed4",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.render-pipelines.core@17.3.0",
+   "type": "package",
+   "package_id": "com.unity.render-pipelines.core",
+   "version": "17.3.0"
+  },
+  {
+   "id": "scope:com.unity.render-pipelines.core@17.3.0#com.unity.render-pipelines.core@3424017a4ec3",
+   "type": "package_scope",
+   "pkg_key": "com.unity.render-pipelines.core@3424017a4ec3",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.render-pipelines.universal@17.3.0",
+   "type": "package",
+   "package_id": "com.unity.render-pipelines.universal",
+   "version": "17.3.0"
+  },
+  {
+   "id": "scope:com.unity.render-pipelines.universal@17.3.0#com.unity.render-pipelines.universal@029be7ffa662",
+   "type": "package_scope",
+   "pkg_key": "com.unity.render-pipelines.universal@029be7ffa662",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.render-pipelines.universal-config@17.0.3",
+   "type": "package",
+   "package_id": "com.unity.render-pipelines.universal-config",
+   "version": "17.0.3"
+  },
+  {
+   "id": "scope:com.unity.render-pipelines.universal-config@17.0.3#com.unity.render-pipelines.universal-config@8dc1aab4af1d",
+   "type": "package_scope",
+   "pkg_key": "com.unity.render-pipelines.universal-config@8dc1aab4af1d",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.searcher@4.9.5",
+   "type": "package",
+   "package_id": "com.unity.searcher",
+   "version": "4.9.5",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.searcher/-/com.unity.searcher-4.9.5.tgz",
+   "tarball_sha256": "8f46f2a1094539a64eaae7716af574693398571929bf2f39c1b6cb901c376e08",
+   "tarball_bytes": 1136525
+  },
+  {
+   "id": "scope:com.unity.searcher@4.9.5#com.unity.searcher@a463122f2c00",
+   "type": "package_scope",
+   "pkg_key": "com.unity.searcher@a463122f2c00",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.shadergraph@17.3.0",
+   "type": "package",
+   "package_id": "com.unity.shadergraph",
+   "version": "17.3.0"
+  },
+  {
+   "id": "scope:com.unity.shadergraph@17.3.0#com.unity.shadergraph@d526115bb944",
+   "type": "package_scope",
+   "pkg_key": "com.unity.shadergraph@d526115bb944",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.test-framework@1.6.0",
+   "type": "package",
+   "package_id": "com.unity.test-framework",
+   "version": "1.6.0"
+  },
+  {
+   "id": "scope:com.unity.test-framework@1.6.0#com.unity.test-framework@bd7f943e9647",
+   "type": "package_scope",
+   "pkg_key": "com.unity.test-framework@bd7f943e9647",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.test-framework.performance@3.5.0",
+   "type": "package",
+   "package_id": "com.unity.test-framework.performance",
+   "version": "3.5.0",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.test-framework.performance/-/com.unity.test-framework.performance-3.5.0.tgz",
+   "tarball_sha256": "647739d3f94e41c3e0cdf797a2259400d2587e4cb6d32dcb5e07b474807367e3",
+   "tarball_bytes": 478564
+  },
+  {
+   "id": "scope:com.unity.test-framework.performance@3.5.0#com.unity.test-framework.performance@8b56083ec0f0",
+   "type": "package_scope",
+   "pkg_key": "com.unity.test-framework.performance@8b56083ec0f0",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.timeline@1.8.13",
+   "type": "package",
+   "package_id": "com.unity.timeline",
+   "version": "1.8.13",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.timeline/-/com.unity.timeline-1.8.13.tgz",
+   "tarball_sha256": "73c048d58f1849c802b44d58ac29a294692df593b11749ef62aaca2b1d79b50f",
+   "tarball_bytes": 23287955
+  },
+  {
+   "id": "scope:com.unity.timeline@1.8.13#com.unity.timeline@3a22918286f5",
+   "type": "package_scope",
+   "pkg_key": "com.unity.timeline@3a22918286f5",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "pkg:com.unity.ugui@2.0.0",
+   "type": "package",
+   "package_id": "com.unity.ugui",
+   "version": "2.0.0"
+  },
+  {
+   "id": "scope:com.unity.ugui@2.0.0#com.unity.ugui@44a561608371",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ugui@44a561608371",
+   "local_scope": "PackageCache",
+   "origin": "builtin"
+  },
+  {
+   "id": "pkg:com.unity.visualscripting@1.9.12",
+   "type": "package",
+   "package_id": "com.unity.visualscripting",
+   "version": "1.9.12",
+   "registry_tarball_url": "https://download.packages.unity.com/com.unity.visualscripting/-/com.unity.visualscripting-1.9.12.tgz",
+   "tarball_sha256": "7f987cb975bd532bae65d9c1f4c444876fce1d18c7d354df7ae6dadf820c6a2e",
+   "tarball_bytes": 13269783
+  },
+  {
+   "id": "scope:com.unity.visualscripting@1.9.12#com.unity.visualscripting@4edfcc09512f",
+   "type": "package_scope",
+   "pkg_key": "com.unity.visualscripting@4edfcc09512f",
+   "local_scope": "PackageCache",
+   "origin": "registry"
+  },
+  {
+   "id": "scope:com.unity.modules.accessibility@1.0.0#bi_com.unity.modules.accessibility",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.accessibility",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.adaptiveperformance@1.0.0#bi_com.unity.modules.adaptiveperformance",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.adaptiveperformance",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.ai@1.0.0#bi_com.unity.modules.ai",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.ai",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.androidjni@1.0.0#bi_com.unity.modules.androidjni",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.androidjni",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.animation@1.0.0#bi_com.unity.modules.animation",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.animation",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.assetbundle@1.0.0#bi_com.unity.modules.assetbundle",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.assetbundle",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.audio@1.0.0#bi_com.unity.modules.audio",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.audio",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.cloth@1.0.0#bi_com.unity.modules.cloth",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.cloth",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.director@1.0.0#bi_com.unity.modules.director",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.director",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.hierarchycore@1.0.0#bi_com.unity.modules.hierarchycore",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.hierarchycore",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.imageconversion@1.0.0#bi_com.unity.modules.imageconversion",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.imageconversion",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.imgui@1.0.0#bi_com.unity.modules.imgui",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.imgui",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.jsonserialize@1.0.0#bi_com.unity.modules.jsonserialize",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.jsonserialize",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.particlesystem@1.0.0#bi_com.unity.modules.particlesystem",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.particlesystem",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.physics@1.0.0#bi_com.unity.modules.physics",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.physics",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.physics2d@1.0.0#bi_com.unity.modules.physics2d",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.physics2d",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.screencapture@1.0.0#bi_com.unity.modules.screencapture",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.screencapture",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.subsystems@1.0.0#bi_com.unity.modules.subsystems",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.subsystems",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.terrain@1.0.0#bi_com.unity.modules.terrain",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.terrain",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.terrainphysics@1.0.0#bi_com.unity.modules.terrainphysics",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.terrainphysics",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.tilemap@1.0.0#bi_com.unity.modules.tilemap",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.tilemap",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.ui@1.0.0#bi_com.unity.modules.ui",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.ui",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.uielements@1.0.0#bi_com.unity.modules.uielements",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.uielements",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.umbra@1.0.0#bi_com.unity.modules.umbra",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.umbra",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.unityanalytics@1.0.0#bi_com.unity.modules.unityanalytics",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.unityanalytics",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.unitywebrequest@1.0.0#bi_com.unity.modules.unitywebrequest",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.unitywebrequest",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.unitywebrequestassetbundle@1.0.0#bi_com.unity.modules.unitywebrequestassetbundle",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.unitywebrequestassetbundle",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.unitywebrequestaudio@1.0.0#bi_com.unity.modules.unitywebrequestaudio",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.unitywebrequestaudio",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.unitywebrequesttexture@1.0.0#bi_com.unity.modules.unitywebrequesttexture",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.unitywebrequesttexture",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.unitywebrequestwww@1.0.0#bi_com.unity.modules.unitywebrequestwww",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.unitywebrequestwww",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.vectorgraphics@1.0.0#bi_com.unity.modules.vectorgraphics",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.vectorgraphics",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.vehicles@1.0.0#bi_com.unity.modules.vehicles",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.vehicles",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.video@1.0.0#bi_com.unity.modules.video",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.video",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.vr@1.0.0#bi_com.unity.modules.vr",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.vr",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.wind@1.0.0#bi_com.unity.modules.wind",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.wind",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.modules.xr@1.0.0#bi_com.unity.modules.xr",
+   "type": "package_scope",
+   "pkg_key": "bi_com.unity.modules.xr",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.2d.sprite@1.0.0#com.unity.2d.sprite",
+   "type": "package_scope",
+   "pkg_key": "com.unity.2d.sprite",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.2d.tilemap@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.2d.tilemap",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.2d.tilemap@1.0.0#com.unity.2d.tilemap",
+   "type": "package_scope",
+   "pkg_key": "com.unity.2d.tilemap",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.adaptiveperformance@6.0.0",
+   "type": "package",
+   "package_id": "com.unity.adaptiveperformance",
+   "version": "6.0.0"
+  },
+  {
+   "id": "scope:com.unity.adaptiveperformance@6.0.0#com.unity.adaptiveperformance",
+   "type": "package_scope",
+   "pkg_key": "com.unity.adaptiveperformance",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.adaptiveperformance.google.android@6.0.0",
+   "type": "package",
+   "package_id": "com.unity.adaptiveperformance.google.android",
+   "version": "6.0.0"
+  },
+  {
+   "id": "scope:com.unity.adaptiveperformance.google.android@6.0.0#com.unity.adaptiveperformance.google.android",
+   "type": "package_scope",
+   "pkg_key": "com.unity.adaptiveperformance.google.android",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.ext.nunit@2.0.5#com.unity.ext.nunit",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ext.nunit",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.feature.2d@2.0.2",
+   "type": "package",
+   "package_id": "com.unity.feature.2d",
+   "version": "2.0.2"
+  },
+  {
+   "id": "scope:com.unity.feature.2d@2.0.2#com.unity.feature.2d",
+   "type": "package_scope",
+   "pkg_key": "com.unity.feature.2d",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.feature.ar@1.0.2",
+   "type": "package",
+   "package_id": "com.unity.feature.ar",
+   "version": "1.0.2"
+  },
+  {
+   "id": "scope:com.unity.feature.ar@1.0.2#com.unity.feature.ar",
+   "type": "package_scope",
+   "pkg_key": "com.unity.feature.ar",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.feature.characters-animation@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.feature.characters-animation",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.feature.characters-animation@1.0.0#com.unity.feature.characters-animation",
+   "type": "package_scope",
+   "pkg_key": "com.unity.feature.characters-animation",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.feature.cinematic@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.feature.cinematic",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.feature.cinematic@1.0.0#com.unity.feature.cinematic",
+   "type": "package_scope",
+   "pkg_key": "com.unity.feature.cinematic",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.feature.development@1.0.2",
+   "type": "package",
+   "package_id": "com.unity.feature.development",
+   "version": "1.0.2"
+  },
+  {
+   "id": "scope:com.unity.feature.development@1.0.2#com.unity.feature.development",
+   "type": "package_scope",
+   "pkg_key": "com.unity.feature.development",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.feature.ecs@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.feature.ecs",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.feature.ecs@1.0.0#com.unity.feature.ecs",
+   "type": "package_scope",
+   "pkg_key": "com.unity.feature.ecs",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.feature.gameplay-storytelling@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.feature.gameplay-storytelling",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.feature.gameplay-storytelling@1.0.0#com.unity.feature.gameplay-storytelling",
+   "type": "package_scope",
+   "pkg_key": "com.unity.feature.gameplay-storytelling",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.feature.mobile@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.feature.mobile",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.feature.mobile@1.0.0#com.unity.feature.mobile",
+   "type": "package_scope",
+   "pkg_key": "com.unity.feature.mobile",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.feature.vr@1.0.1",
+   "type": "package",
+   "package_id": "com.unity.feature.vr",
+   "version": "1.0.1"
+  },
+  {
+   "id": "scope:com.unity.feature.vr@1.0.1#com.unity.feature.vr",
+   "type": "package_scope",
+   "pkg_key": "com.unity.feature.vr",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.feature.worldbuilding@1.0.1",
+   "type": "package",
+   "package_id": "com.unity.feature.worldbuilding",
+   "version": "1.0.1"
+  },
+  {
+   "id": "scope:com.unity.feature.worldbuilding@1.0.1#com.unity.feature.worldbuilding",
+   "type": "package_scope",
+   "pkg_key": "com.unity.feature.worldbuilding",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.amd@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.amd",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.amd@1.0.0#com.unity.modules.amd",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.amd",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.hierarchy@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.hierarchy",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.hierarchy@1.0.0#com.unity.modules.hierarchy",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.hierarchy",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.nvidia@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.nvidia",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.nvidia@1.0.0#com.unity.modules.nvidia",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.nvidia",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.modules.uielementsnative@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.modules.uielementsnative",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.modules.uielementsnative@1.0.0#com.unity.modules.uielementsnative",
+   "type": "package_scope",
+   "pkg_key": "com.unity.modules.uielementsnative",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.multiplayer.center@1.0.1#com.unity.multiplayer.center",
+   "type": "package_scope",
+   "pkg_key": "com.unity.multiplayer.center",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.package-manager-ui@2.2.0",
+   "type": "package",
+   "package_id": "com.unity.package-manager-ui",
+   "version": "2.2.0"
+  },
+  {
+   "id": "scope:com.unity.package-manager-ui@2.2.0#com.unity.package-manager-ui",
+   "type": "package_scope",
+   "pkg_key": "com.unity.package-manager-ui",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.path-tracing@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.path-tracing",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.path-tracing@1.0.0#com.unity.path-tracing",
+   "type": "package_scope",
+   "pkg_key": "com.unity.path-tracing",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.render-pipelines.core@17.3.0#com.unity.render-pipelines.core",
+   "type": "package_scope",
+   "pkg_key": "com.unity.render-pipelines.core",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.render-pipelines.high-definition@17.3.0",
+   "type": "package",
+   "package_id": "com.unity.render-pipelines.high-definition",
+   "version": "17.3.0"
+  },
+  {
+   "id": "scope:com.unity.render-pipelines.high-definition@17.3.0#com.unity.render-pipelines.high-definition",
+   "type": "package_scope",
+   "pkg_key": "com.unity.render-pipelines.high-definition",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.render-pipelines.high-definition-config@17.3.0",
+   "type": "package",
+   "package_id": "com.unity.render-pipelines.high-definition-config",
+   "version": "17.3.0"
+  },
+  {
+   "id": "scope:com.unity.render-pipelines.high-definition-config@17.3.0#com.unity.render-pipelines.high-definition-config",
+   "type": "package_scope",
+   "pkg_key": "com.unity.render-pipelines.high-definition-config",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.render-pipelines.universal@17.3.0#com.unity.render-pipelines.universal",
+   "type": "package_scope",
+   "pkg_key": "com.unity.render-pipelines.universal",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.render-pipelines.universal-config@17.0.3#com.unity.render-pipelines.universal-config",
+   "type": "package_scope",
+   "pkg_key": "com.unity.render-pipelines.universal-config",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.rendering.denoising@1.0.5",
+   "type": "package",
+   "package_id": "com.unity.rendering.denoising",
+   "version": "1.0.5"
+  },
+  {
+   "id": "scope:com.unity.rendering.denoising@1.0.5#com.unity.rendering.denoising",
+   "type": "package_scope",
+   "pkg_key": "com.unity.rendering.denoising",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.sentis@2.2.0",
+   "type": "package",
+   "package_id": "com.unity.sentis",
+   "version": "2.2.0"
+  },
+  {
+   "id": "scope:com.unity.sentis@2.2.0#com.unity.sentis",
+   "type": "package_scope",
+   "pkg_key": "com.unity.sentis",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.shaderanalysis@1.0.0",
+   "type": "package",
+   "package_id": "com.unity.shaderanalysis",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:com.unity.shaderanalysis@1.0.0#com.unity.shaderanalysis",
+   "type": "package_scope",
+   "pkg_key": "com.unity.shaderanalysis",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.shadergraph@17.3.0#com.unity.shadergraph",
+   "type": "package_scope",
+   "pkg_key": "com.unity.shadergraph",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.test-framework@1.6.0#com.unity.test-framework",
+   "type": "package_scope",
+   "pkg_key": "com.unity.test-framework",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.textmeshpro@5.0.0",
+   "type": "package",
+   "package_id": "com.unity.textmeshpro",
+   "version": "5.0.0"
+  },
+  {
+   "id": "scope:com.unity.textmeshpro@5.0.0#com.unity.textmeshpro",
+   "type": "package_scope",
+   "pkg_key": "com.unity.textmeshpro",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "scope:com.unity.ugui@2.0.0#com.unity.ugui",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ugui",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.ui@2.0.0",
+   "type": "package",
+   "package_id": "com.unity.ui",
+   "version": "2.0.0"
+  },
+  {
+   "id": "scope:com.unity.ui@2.0.0#com.unity.ui",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ui",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.ui.builder@2.0.0",
+   "type": "package",
+   "package_id": "com.unity.ui.builder",
+   "version": "2.0.0"
+  },
+  {
+   "id": "scope:com.unity.ui.builder@2.0.0#com.unity.ui.builder",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ui.builder",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.ui.test-framework@6.3.0",
+   "type": "package",
+   "package_id": "com.unity.ui.test-framework",
+   "version": "6.3.0"
+  },
+  {
+   "id": "scope:com.unity.ui.test-framework@6.3.0#com.unity.ui.test-framework",
+   "type": "package_scope",
+   "pkg_key": "com.unity.ui.test-framework",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:com.unity.visualeffectgraph@17.3.0",
+   "type": "package",
+   "package_id": "com.unity.visualeffectgraph",
+   "version": "17.3.0"
+  },
+  {
+   "id": "scope:com.unity.visualeffectgraph@17.3.0#com.unity.visualeffectgraph",
+   "type": "package_scope",
+   "pkg_key": "com.unity.visualeffectgraph",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "pkg:nuget.mono-cecil@1.0.0",
+   "type": "package",
+   "package_id": "nuget.mono-cecil",
+   "version": "1.0.0"
+  },
+  {
+   "id": "scope:nuget.mono-cecil@1.0.0#nuget.mono-cecil",
+   "type": "package_scope",
+   "pkg_key": "nuget.mono-cecil",
+   "local_scope": "BuiltInPackages",
+   "origin": "editor_builtin"
+  },
+  {
+   "id": "repo:https://github.com/xoofx/markdig",
+   "type": "repository_candidate",
+   "url": "https://github.com/xoofx/markdig",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/dotnet/roslyn",
+   "type": "repository_candidate",
+   "url": "https://github.com/dotnet/roslyn",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/dotnet/runtime",
+   "type": "repository_candidate",
+   "url": "https://github.com/dotnet/runtime",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/SanftMonster/HuggingfaceHub",
+   "type": "repository_candidate",
+   "url": "https://github.com/SanftMonster/HuggingfaceHub",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/protocolbuffers/protobuf",
+   "type": "repository_candidate",
+   "url": "https://github.com/protocolbuffers/protobuf",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/onnx/onnx",
+   "type": "repository_candidate",
+   "url": "https://github.com/onnx/onnx",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/nxrighthere/BurstBenchmarks",
+   "type": "repository_candidate",
+   "url": "https://github.com/nxrighthere/BurstBenchmarks",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/llvm/llvm-project",
+   "type": "repository_candidate",
+   "url": "https://github.com/llvm/llvm-project",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/jbevain/cecil",
+   "type": "repository_candidate",
+   "url": "https://github.com/jbevain/cecil",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/xoofx/smash",
+   "type": "repository_candidate",
+   "url": "https://github.com/xoofx/smash",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/JamesNK/Newtonsoft.Json",
+   "type": "repository_candidate",
+   "url": "https://github.com/JamesNK/Newtonsoft.Json",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/Cyan4973/xxHash",
+   "type": "repository_candidate",
+   "url": "https://github.com/Cyan4973/xxHash",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/Unity-Technologies/unity-app-ui",
+   "type": "repository_candidate",
+   "url": "https://github.com/Unity-Technologies/unity-app-ui",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/Unity-Technologies/unity-app-ui.git",
+   "type": "repository_candidate",
+   "url": "https://github.com/Unity-Technologies/unity-app-ui.git",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/rsms/inter",
+   "type": "repository_candidate",
+   "url": "https://github.com/rsms/inter",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/phosphor-icons/core",
+   "type": "repository_candidate",
+   "url": "https://github.com/phosphor-icons/core",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/jbltx/TextMateLib",
+   "type": "repository_candidate",
+   "url": "https://github.com/jbltx/TextMateLib",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/nunit/docs",
+   "type": "repository_candidate",
+   "url": "https://github.com/nunit/docs",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/Unity-Technologies/nunit",
+   "type": "repository_candidate",
+   "url": "https://github.com/Unity-Technologies/nunit",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/JetBrains/resharper-unity",
+   "type": "repository_candidate",
+   "url": "https://github.com/JetBrains/resharper-unity",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/van800/com.unity.ide.rider",
+   "type": "repository_candidate",
+   "url": "https://github.com/van800/com.unity.ide.rider",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/Unity-Technologies/InputSystem",
+   "type": "repository_candidate",
+   "url": "https://github.com/Unity-Technologies/InputSystem",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/Unity-Technologies/InputSystem.git",
+   "type": "repository_candidate",
+   "url": "https://github.com/Unity-Technologies/InputSystem.git",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/Unity-Technologies/Unity.Mathematics.git",
+   "type": "repository_candidate",
+   "url": "https://github.com/Unity-Technologies/Unity.Mathematics.git",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/Unity-Technologies/unity-hub",
+   "type": "repository_candidate",
+   "url": "https://github.com/Unity-Technologies/unity-hub",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/Unity-Technologies/com.unity.pipeline",
+   "type": "repository_candidate",
+   "url": "https://github.com/Unity-Technologies/com.unity.pipeline",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/AndreyAkinshin/perfolizer",
+   "type": "repository_candidate",
+   "url": "https://github.com/AndreyAkinshin/perfolizer",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/Burtsev-Alexey/net-object-deep-copy",
+   "type": "repository_candidate",
+   "url": "https://github.com/Burtsev-Alexey/net-object-deep-copy",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/jacobdufault/fullserializer",
+   "type": "repository_candidate",
+   "url": "https://github.com/jacobdufault/fullserializer",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/mono/mono",
+   "type": "repository_candidate",
+   "url": "https://github.com/mono/mono",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/praeclarum/sqlite-net",
+   "type": "repository_candidate",
+   "url": "https://github.com/praeclarum/sqlite-net",
+   "verified": false
+  },
+  {
+   "id": "repo:https://github.com/danielwertheim/Ensure.That",
+   "type": "repository_candidate",
+   "url": "https://github.com/danielwertheim/Ensure.That",
+   "verified": false
+  },
+  {
+   "id": "asm:REC-b5713f19089b0759",
+   "type": "assembly",
+   "name": "AiEditorToolsSdk",
+   "unique_file_id": "FILE-0bf561175d07707b"
+  },
+  {
+   "id": "asm:REC-1d08c0f6dea3f15c",
+   "type": "assembly",
+   "name": "Microsoft.CodeAnalysis.CSharp_AIA",
+   "unique_file_id": "FILE-0fe8b8bc57635f8d"
+  },
+  {
+   "id": "asm:REC-1eb9e6ae20f1d0d3",
+   "type": "assembly",
+   "name": "Microsoft.CodeAnalysis_AIA",
+   "unique_file_id": "FILE-f242ad5a134176bb"
+  },
+  {
+   "id": "asm:REC-bbc3dc2b76010cfd",
+   "type": "assembly",
+   "name": "Microsoft.CodeAnalysis.CSharp_AIA",
+   "unique_file_id": "FILE-232964c41e432a49"
+  },
+  {
+   "id": "asm:REC-46d51325433a7393",
+   "type": "assembly",
+   "name": "Microsoft.CodeAnalysis_AIA",
+   "unique_file_id": "FILE-5ef49114ba4fb5ab"
+  },
+  {
+   "id": "asm:REC-ef90e289942c205e",
+   "type": "assembly",
+   "name": "Markdig_AIA",
+   "unique_file_id": "FILE-c5b15a6098e48e89"
+  },
+  {
+   "id": "asm:REC-2acb56c8a382075e",
+   "type": "assembly",
+   "name": "Google.Protobuf_AIA",
+   "unique_file_id": "FILE-f7a2198fee8b7e1a"
+  },
+  {
+   "id": "asm:REC-4de1091fa0f7df23",
+   "type": "assembly",
+   "name": "Microsoft.Bcl.AsyncInterfaces_AIA",
+   "unique_file_id": "FILE-12c0930b26419e05"
+  },
+  {
+   "id": "asm:REC-dc8ffd08e752e6b6",
+   "type": "assembly",
+   "name": "Microsoft.Bcl.HashCode_AIA",
+   "unique_file_id": "FILE-4323c970662cc0f2"
+  },
+  {
+   "id": "asm:REC-f93510112f5c6675",
+   "type": "assembly",
+   "name": "Microsoft.Bcl.Memory_AIA",
+   "unique_file_id": "FILE-c27ea9c569cc8a27"
+  },
+  {
+   "id": "asm:REC-56f901a2838f568b",
+   "type": "assembly",
+   "name": "System.Collections.Immutable_AIA",
+   "unique_file_id": "FILE-16662902d415333d"
+  },
+  {
+   "id": "asm:REC-39184283d1bec840",
+   "type": "assembly",
+   "name": "System.Reflection.Metadata_AIA",
+   "unique_file_id": "FILE-cf2e3afa9697f6cb"
+  },
+  {
+   "id": "asm:REC-e4288f24500a78cb",
+   "type": "assembly",
+   "name": "System.Runtime.CompilerServices.Unsafe_AIA",
+   "unique_file_id": "FILE-7907d8bc655f3f20"
+  },
+  {
+   "id": "asm:REC-8884ead744bd5f9a",
+   "type": "assembly",
+   "name": "System.Text.Encodings.Web_AIA",
+   "unique_file_id": "FILE-0bb5de4e13781b41"
+  },
+  {
+   "id": "asm:REC-c1188c57acc0284b",
+   "type": "assembly",
+   "name": "System.Text.Json_AIA",
+   "unique_file_id": "FILE-f39eb5124cbf94cf"
+  },
+  {
+   "id": "asm:REC-cb76cdeba8d5488f",
+   "type": "assembly",
+   "name": "System.Threading.Tasks.Extensions_AIA",
+   "unique_file_id": "FILE-658c2c896a17240a"
+  },
+  {
+   "id": "asm:REC-f16d4b8c894c5764",
+   "type": "assembly",
+   "name": "Microsoft.ML.Tokenizers_AIA",
+   "unique_file_id": "FILE-fe1c04ceed924e37"
+  },
+  {
+   "id": "asm:REC-a0b1d2636d61929e",
+   "type": "assembly",
+   "name": "Google.Protobuf_Packed",
+   "unique_file_id": "FILE-64b10c35b334e96a"
+  },
+  {
+   "id": "asm:REC-f3741f724d901d5d",
+   "type": "assembly",
+   "name": "SourceGenerators",
+   "unique_file_id": "FILE-7df0aa67140ac37f"
+  },
+  {
+   "id": "asm:REC-84d29af24c09c484",
+   "type": "assembly",
+   "name": "Burst.Backend",
+   "unique_file_id": "FILE-7e00adee6d5b0c3f"
+  },
+  {
+   "id": "asm:REC-5f3f83096e1adb14",
+   "type": "assembly",
+   "name": "Burst.Compiler.IL",
+   "unique_file_id": "FILE-5e32277b9c8b7ebc"
+  },
+  {
+   "id": "asm:REC-3ca7ab29c1d5c3e3",
+   "type": "assembly",
+   "name": "Google.Protobuf",
+   "unique_file_id": "FILE-cfc5c6a4cd8867d5"
+  },
+  {
+   "id": "asm:REC-95891d5f899918f4",
+   "type": "assembly",
+   "name": "Grpc.Core.Api",
+   "unique_file_id": "FILE-c275f1f600ab2dd2"
+  },
+  {
+   "id": "asm:REC-8ce0cca5bb43515a",
+   "type": "assembly",
+   "name": "Grpc.Net.Common",
+   "unique_file_id": "FILE-82a834eac42a2e65"
+  },
+  {
+   "id": "asm:REC-7ca7dc99ace74e65",
+   "type": "assembly",
+   "name": "Microsoft.Bcl.AsyncInterfaces",
+   "unique_file_id": "FILE-1fc0a0aed8b7e4ec"
+  },
+  {
+   "id": "asm:REC-786d1f9bf9be45c2",
+   "type": "assembly",
+   "name": "Microsoft.Experimental.Collections",
+   "unique_file_id": "FILE-d5c4acc14cf41b6b"
+  },
+  {
+   "id": "asm:REC-ac241874da03885d",
+   "type": "assembly",
+   "name": "Microsoft.Win32.Registry",
+   "unique_file_id": "FILE-6ab0147fc7dd4645"
+  },
+  {
+   "id": "asm:REC-76e820477f968f70",
+   "type": "assembly",
+   "name": "Smash",
+   "unique_file_id": "FILE-c04399cc7e5be869"
+  },
+  {
+   "id": "asm:REC-023f256fe45c9ffd",
+   "type": "assembly",
+   "name": "System.Buffers",
+   "unique_file_id": "FILE-dae1fe4a64716628"
+  },
+  {
+   "id": "asm:REC-8d139f4d761704b5",
+   "type": "assembly",
+   "name": "System.Collections.Immutable",
+   "unique_file_id": "FILE-8dfbf480b2d2b9bd"
+  },
+  {
+   "id": "asm:REC-be1034a51874618b",
+   "type": "assembly",
+   "name": "System.Data.Common",
+   "unique_file_id": "FILE-0d60ad4a91192a9c"
+  },
+  {
+   "id": "asm:REC-8cf147278e656938",
+   "type": "assembly",
+   "name": "System.Diagnostics.StackTrace",
+   "unique_file_id": "FILE-dc89e4d56e131d96"
+  },
+  {
+   "id": "asm:REC-6986f7037ee658c9",
+   "type": "assembly",
+   "name": "System.Diagnostics.Tracing",
+   "unique_file_id": "FILE-6ab999b7d99a322a"
+  },
+  {
+   "id": "asm:REC-6878f0c5dd23f0e4",
+   "type": "assembly",
+   "name": "System.Globalization.Extensions",
+   "unique_file_id": "FILE-b9cc9159ef43a46b"
+  },
+  {
+   "id": "asm:REC-a4000d6381aff76a",
+   "type": "assembly",
+   "name": "System.IO.Compression",
+   "unique_file_id": "FILE-4481dd2b0be4eccd"
+  },
+  {
+   "id": "asm:REC-71461ddc0c067217",
+   "type": "assembly",
+   "name": "System.Memory",
+   "unique_file_id": "FILE-d17cb15d51594600"
+  },
+  {
+   "id": "asm:REC-c9f96f084f0d7235",
+   "type": "assembly",
+   "name": "System.Net.Http",
+   "unique_file_id": "FILE-cf7af485cdd80d03"
+  },
+  {
+   "id": "asm:REC-9bd6d0f30c51a2ff",
+   "type": "assembly",
+   "name": "System.Net.Sockets",
+   "unique_file_id": "FILE-ec5214dd23c486b3"
+  },
+  {
+   "id": "asm:REC-cf6a0d5ba3ba6187",
+   "type": "assembly",
+   "name": "System.Numerics.Vectors",
+   "unique_file_id": "FILE-437b31ed05e84b78"
+  },
+  {
+   "id": "asm:REC-951fb2ca90c339f6",
+   "type": "assembly",
+   "name": "System.Reflection.Metadata",
+   "unique_file_id": "FILE-1d520b2e93e68cd2"
+  },
+  {
+   "id": "asm:REC-e5395b117b2bc1f1",
+   "type": "assembly",
+   "name": "System.Runtime.CompilerServices.Unsafe",
+   "unique_file_id": "FILE-e37eb3aa2fbb49c4"
+  },
+  {
+   "id": "asm:REC-b12c7e4ff967ba5c",
+   "type": "assembly",
+   "name": "System.Runtime.Serialization.Primitives",
+   "unique_file_id": "FILE-f6a71eb195dbc5f9"
+  },
+  {
+   "id": "asm:REC-11ad012f70e44390",
+   "type": "assembly",
+   "name": "System.Security.Cryptography.Algorithms",
+   "unique_file_id": "FILE-7d89cb10b5176810"
+  },
+  {
+   "id": "asm:REC-fdbe2f7f017f082d",
+   "type": "assembly",
+   "name": "System.Security.SecureString",
+   "unique_file_id": "FILE-a5c4e5fc67572499"
+  },
+  {
+   "id": "asm:REC-79cd40fed4861731",
+   "type": "assembly",
+   "name": "System.Threading.Channels",
+   "unique_file_id": "FILE-ae0503576cb154b9"
+  },
+  {
+   "id": "asm:REC-aec65dd6b9996160",
+   "type": "assembly",
+   "name": "System.Threading.Overlapped",
+   "unique_file_id": "FILE-05f2fe81a2595328"
+  },
+  {
+   "id": "asm:REC-8ecfad7ce38b1c76",
+   "type": "assembly",
+   "name": "System.Threading.Tasks.Extensions",
+   "unique_file_id": "FILE-8a343dee2b26c3cb"
+  },
+  {
+   "id": "asm:REC-aae33c1d76173558",
+   "type": "assembly",
+   "name": "System.Xml.XPath.XDocument",
+   "unique_file_id": "FILE-e494c54330998fbb"
+  },
+  {
+   "id": "asm:REC-bca5ccf405060751",
+   "type": "assembly",
+   "name": "Unity.Burst.Cecil.Mdb",
+   "unique_file_id": "FILE-83f5270725069cf9"
+  },
+  {
+   "id": "asm:REC-13c0f58e7b8d766c",
+   "type": "assembly",
+   "name": "Unity.Burst.Cecil.Pdb",
+   "unique_file_id": "FILE-c5cfbd3950aec421"
+  },
+  {
+   "id": "asm:REC-0d6f777ae11dcdee",
+   "type": "assembly",
+   "name": "Unity.Burst.Cecil.Rocks",
+   "unique_file_id": "FILE-595c9f491ec597c5"
+  },
+  {
+   "id": "asm:REC-67ee09b4d80f232e",
+   "type": "assembly",
+   "name": "Unity.Burst.Cecil",
+   "unique_file_id": "FILE-23cb0f90d75df1c7"
+  },
+  {
+   "id": "asm:REC-e5251c221502cd5d",
+   "type": "assembly",
+   "name": "Unity.Burst.Placeholder",
+   "unique_file_id": "FILE-3cc1b2b97c89c064"
+  },
+  {
+   "id": "asm:REC-f52caeec1aac0d68",
+   "type": "assembly",
+   "name": "bcl",
+   "unique_file_id": "FILE-2f7142293ef9318f"
+  },
+  {
+   "id": "asm:REC-9a6943529c866dde",
+   "type": "assembly",
+   "name": "Unity.Burst.Cecil.Mdb",
+   "unique_file_id": "FILE-0cc972b1041b7875"
+  },
+  {
+   "id": "asm:REC-181a430e722a5a2a",
+   "type": "assembly",
+   "name": "Unity.Burst.Cecil.Pdb",
+   "unique_file_id": "FILE-821b526d7a9827f1"
+  },
+  {
+   "id": "asm:REC-ce0e6821142a4d25",
+   "type": "assembly",
+   "name": "Unity.Burst.Cecil.Rocks",
+   "unique_file_id": "FILE-3f7c21084abd0172"
+  },
+  {
+   "id": "asm:REC-a824dd539da9d2fb",
+   "type": "assembly",
+   "name": "Unity.Burst.Cecil",
+   "unique_file_id": "FILE-9adf5b62b39b686f"
+  },
+  {
+   "id": "asm:REC-f6f5778107740f1c",
+   "type": "assembly",
+   "name": "Unity.Burst.Unsafe",
+   "unique_file_id": "FILE-50b086468c662c8a"
+  },
+  {
+   "id": "asm:REC-4b02697db9da4f6d",
+   "type": "assembly",
+   "name": "Onigwrap",
+   "unique_file_id": "FILE-d854475b53478496"
+  },
+  {
+   "id": "asm:REC-8d3c00e79fc0d97f",
+   "type": "assembly",
+   "name": "TextMateSharp.Grammars",
+   "unique_file_id": "FILE-d1574f8568878254"
+  },
+  {
+   "id": "asm:REC-50b6006f28d6a68a",
+   "type": "assembly",
+   "name": "TextMateSharp",
+   "unique_file_id": "FILE-537905ac38aa9370"
+  },
+  {
+   "id": "asm:REC-bb8ef4eab6a8788e",
+   "type": "assembly",
+   "name": "Unity.Plastic.Antlr3.Runtime",
+   "unique_file_id": "FILE-cab2ffee4e33df4f"
+  },
+  {
+   "id": "asm:REC-5cba7da7cbe450f3",
+   "type": "assembly",
+   "name": "Unity.Plastic.Newtonsoft.Json",
+   "unique_file_id": "FILE-6f58665347383fa0"
+  },
+  {
+   "id": "asm:REC-011b018bc4e8c8f5",
+   "type": "assembly",
+   "name": "log4net",
+   "unique_file_id": "FILE-8ff852dc1d7a5ba5"
+  },
+  {
+   "id": "asm:REC-e985309af5bbd1da",
+   "type": "assembly",
+   "name": "unityplastic",
+   "unique_file_id": "FILE-e5c73794c74075ce"
+  },
+  {
+   "id": "asmdef:com.unity.collections@2.7.1:Unity.Collections.LowLevel.ILSupport:UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.collections-2.7.1/package/Unity.Collections.LowLevel.ILSupport/source~/Unity.Collections.LowLevel.ILSupport/Unity.Collections.LowLevel.ILSupport.asmdef",
+   "type": "asmdef",
+   "relpath": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.collections-2.7.1/package/Unity.Collections.LowLevel.ILSupport/source~/Unity.Collections.LowLevel.ILSupport/Unity.Collections.LowLevel.ILSupport.asmdef"
+  },
+  {
+   "id": "asm:REC-03771387652c119a",
+   "type": "assembly",
+   "name": "Unity.Collections.LowLevel.ILSupport",
+   "unique_file_id": "FILE-801cd66cff75b8be"
+  },
+  {
+   "id": "asm:REC-9ca32e3cac4232da",
+   "type": "assembly",
+   "name": "MVVMSourceGenerators",
+   "unique_file_id": "FILE-f601f56d3e3c04dd"
+  },
+  {
+   "id": "asm:REC-63db9d830754befe",
+   "type": "assembly",
+   "name": "Markdig",
+   "unique_file_id": "FILE-35fc4e5bcd6eb60e"
+  },
+  {
+   "id": "asm:REC-f60b2d08d0616e54",
+   "type": "assembly",
+   "name": "EnumToLowerCase",
+   "unique_file_id": "FILE-0b2e9373d45b9beb"
+  },
+  {
+   "id": "asm:REC-c690a347102dc6e4",
+   "type": "assembly",
+   "name": "UxmlCloneTreeGenerator",
+   "unique_file_id": "FILE-195e726ff5dbc856"
+  },
+  {
+   "id": "asm:REC-a747317ec5c322e7",
+   "type": "assembly",
+   "name": "nunit.framework",
+   "unique_file_id": "FILE-29daeb15b2186db7"
+  },
+  {
+   "id": "asm:REC-a747317ec5c322e7",
+   "type": "assembly",
+   "name": "nunit.framework",
+   "unique_file_id": "FILE-29daeb15b2186db7"
+  },
+  {
+   "id": "asm:REC-a3cafc00fe225999",
+   "type": "assembly",
+   "name": "JetBrains.Rider.PathLocator",
+   "unique_file_id": "FILE-417e147dbde2b331"
+  },
+  {
+   "id": "asm:REC-4dd8931c1e59b2b8",
+   "type": "assembly",
+   "name": "Mono.Cecil.Mdb",
+   "unique_file_id": "FILE-ad9884a10fdf23a8"
+  },
+  {
+   "id": "asm:REC-8a8140aa68a9909c",
+   "type": "assembly",
+   "name": "Mono.Cecil.Pdb",
+   "unique_file_id": "FILE-f4ef45a40be67a16"
+  },
+  {
+   "id": "asm:REC-98924141270ef681",
+   "type": "assembly",
+   "name": "Mono.Cecil.Rocks",
+   "unique_file_id": "FILE-5ed112a684edd80b"
+  },
+  {
+   "id": "asm:REC-f356910750b376c9",
+   "type": "assembly",
+   "name": "Mono.Cecil",
+   "unique_file_id": "FILE-e57f86ab70363fc9"
+  },
+  {
+   "id": "asm:REC-1591f1d0be1c06ff",
+   "type": "assembly",
+   "name": "Newtonsoft.Json",
+   "unique_file_id": "FILE-020689af5c23d548"
+  },
+  {
+   "id": "asm:REC-fdadad08e0f75e89",
+   "type": "assembly",
+   "name": "Newtonsoft.Json",
+   "unique_file_id": "FILE-ad9cbb956688f183"
+  },
+  {
+   "id": "asm:REC-1bcbcfa9c76f9e52",
+   "type": "assembly",
+   "name": "IlInterpreterAnalyzer",
+   "unique_file_id": "FILE-4f3820a625261ff4"
+  },
+  {
+   "id": "asm:REC-089198eb91e22f7b",
+   "type": "assembly",
+   "name": "UnityPipeline.Microsoft.CodeAnalysis.CSharp",
+   "unique_file_id": "FILE-ac2a9ac116cfa10c"
+  },
+  {
+   "id": "asm:REC-b8f9233ba2daa165",
+   "type": "assembly",
+   "name": "UnityPipeline.Microsoft.CodeAnalysis",
+   "unique_file_id": "FILE-15651222ae1447b6"
+  },
+  {
+   "id": "asm:REC-996fa5b2b8f6ed70",
+   "type": "assembly",
+   "name": "UnityPipeline.System.Collections.Immutable",
+   "unique_file_id": "FILE-e2a7ffda309314e5"
+  },
+  {
+   "id": "asm:REC-7d26f5e4d0fb2e30",
+   "type": "assembly",
+   "name": "UnityPipeline.System.Reflection.Metadata",
+   "unique_file_id": "FILE-33678b8e8e8cafa9"
+  },
+  {
+   "id": "asm:REC-f82950213d596b74",
+   "type": "assembly",
+   "name": "UnityPipeline.System.Runtime.CompilerServices.Unsafe",
+   "unique_file_id": "FILE-63f81ebe2c63bbbd"
+  },
+  {
+   "id": "asm:REC-758f85264c4e6108",
+   "type": "assembly",
+   "name": "Unity.VisualScripting.IonicZip",
+   "unique_file_id": "FILE-ec305e947a86a87b"
+  },
+  {
+   "id": "asm:REC-bff6b45eecaa7f88",
+   "type": "assembly",
+   "name": "Unity.VisualScripting.YamlDotNet",
+   "unique_file_id": "FILE-ba8fa87781c48857"
+  },
+  {
+   "id": "asm:REC-c5e7f597123ab9dd",
+   "type": "assembly",
+   "name": "Unity.VisualScripting.TextureAssets",
+   "unique_file_id": "FILE-f3b9bf457c38f003"
+  },
+  {
+   "id": "asm:REC-f97cbbf25b0bdc8a",
+   "type": "assembly",
+   "name": "Unity.VisualScripting.Antlr3.Runtime",
+   "unique_file_id": "FILE-4cc708abd5583531"
+  }
+ ],
+ "edges": [
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.2d.sprite@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.2d.sprite@1.0.0#com.unity.2d.sprite@5b922524bd83",
+   "to": "pkg:com.unity.2d.sprite@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.ai.assistant@2.23.0-pre.2",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.ai.assistant@2.23.0-pre.2#com.unity.ai.assistant@b3e9736707ce",
+   "to": "pkg:com.unity.ai.assistant@2.23.0-pre.2",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.ai.inference@2.6.1",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.ai.inference@2.6.1#com.unity.ai.inference@9a123aee5df7",
+   "to": "pkg:com.unity.ai.inference@2.6.1",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.ai.navigation@2.0.16",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.ai.navigation@2.0.16#com.unity.ai.navigation@d0cf77b009bb",
+   "to": "pkg:com.unity.ai.navigation@2.0.16",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.burst@1.8.31",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.burst@1.8.31#com.unity.burst@bfa84123c21a",
+   "to": "pkg:com.unity.burst@1.8.31",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.collab-proxy@2.14.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.collab-proxy@2.14.0#com.unity.collab-proxy@ac5a9def1e96",
+   "to": "pkg:com.unity.collab-proxy@2.14.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.collections@2.7.1",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.collections@2.7.1#com.unity.collections@88d5bf65ce66",
+   "to": "pkg:com.unity.collections@2.7.1",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.dt.app-ui@2.2.4",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.dt.app-ui@2.2.4#com.unity.dt.app-ui@8606a9847e5b",
+   "to": "pkg:com.unity.dt.app-ui@2.2.4",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.ext.nunit@2.0.5",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.ext.nunit@2.0.5#com.unity.ext.nunit@d8c07649098d",
+   "to": "pkg:com.unity.ext.nunit@2.0.5",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.ide.rider@3.1.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.ide.rider@3.1.0#com.unity.ide.rider@570989d4a882",
+   "to": "pkg:com.unity.ide.rider@3.1.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.ide.visualstudio@2.0.26",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.ide.visualstudio@2.0.26#com.unity.ide.visualstudio@a99d56dec63f",
+   "to": "pkg:com.unity.ide.visualstudio@2.0.26",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.inputsystem@1.20.1",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.inputsystem@1.20.1#com.unity.inputsystem@2436e68c60c4",
+   "to": "pkg:com.unity.inputsystem@1.20.1",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.mathematics@1.3.3",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.mathematics@1.3.3#com.unity.mathematics@19a9377c4ffa",
+   "to": "pkg:com.unity.mathematics@1.3.3",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.accessibility@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.accessibility@1.0.0#com.unity.modules.accessibility",
+   "to": "pkg:com.unity.modules.accessibility@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.adaptiveperformance@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.adaptiveperformance@1.0.0#com.unity.modules.adaptiveperformance",
+   "to": "pkg:com.unity.modules.adaptiveperformance@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.ai@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.ai@1.0.0#com.unity.modules.ai",
+   "to": "pkg:com.unity.modules.ai@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.androidjni@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.androidjni@1.0.0#com.unity.modules.androidjni",
+   "to": "pkg:com.unity.modules.androidjni@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.animation@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.animation@1.0.0#com.unity.modules.animation",
+   "to": "pkg:com.unity.modules.animation@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.assetbundle@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.assetbundle@1.0.0#com.unity.modules.assetbundle",
+   "to": "pkg:com.unity.modules.assetbundle@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.audio@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.audio@1.0.0#com.unity.modules.audio",
+   "to": "pkg:com.unity.modules.audio@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.cloth@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.cloth@1.0.0#com.unity.modules.cloth",
+   "to": "pkg:com.unity.modules.cloth@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.director@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.director@1.0.0#com.unity.modules.director",
+   "to": "pkg:com.unity.modules.director@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.hierarchycore@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.hierarchycore@1.0.0#com.unity.modules.hierarchycore",
+   "to": "pkg:com.unity.modules.hierarchycore@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.imageconversion@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.imageconversion@1.0.0#com.unity.modules.imageconversion",
+   "to": "pkg:com.unity.modules.imageconversion@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.imgui@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.imgui@1.0.0#com.unity.modules.imgui",
+   "to": "pkg:com.unity.modules.imgui@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.jsonserialize@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.jsonserialize@1.0.0#com.unity.modules.jsonserialize",
+   "to": "pkg:com.unity.modules.jsonserialize@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.particlesystem@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.particlesystem@1.0.0#com.unity.modules.particlesystem",
+   "to": "pkg:com.unity.modules.particlesystem@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.physics@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.physics@1.0.0#com.unity.modules.physics",
+   "to": "pkg:com.unity.modules.physics@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.physics2d@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.physics2d@1.0.0#com.unity.modules.physics2d",
+   "to": "pkg:com.unity.modules.physics2d@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.screencapture@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.screencapture@1.0.0#com.unity.modules.screencapture",
+   "to": "pkg:com.unity.modules.screencapture@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.subsystems@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.subsystems@1.0.0#com.unity.modules.subsystems",
+   "to": "pkg:com.unity.modules.subsystems@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.terrain@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.terrain@1.0.0#com.unity.modules.terrain",
+   "to": "pkg:com.unity.modules.terrain@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.terrainphysics@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.terrainphysics@1.0.0#com.unity.modules.terrainphysics",
+   "to": "pkg:com.unity.modules.terrainphysics@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.tilemap@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.tilemap@1.0.0#com.unity.modules.tilemap",
+   "to": "pkg:com.unity.modules.tilemap@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.ui@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.ui@1.0.0#com.unity.modules.ui",
+   "to": "pkg:com.unity.modules.ui@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.uielements@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.uielements@1.0.0#com.unity.modules.uielements",
+   "to": "pkg:com.unity.modules.uielements@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.umbra@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.umbra@1.0.0#com.unity.modules.umbra",
+   "to": "pkg:com.unity.modules.umbra@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.unityanalytics@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.unityanalytics@1.0.0#com.unity.modules.unityanalytics",
+   "to": "pkg:com.unity.modules.unityanalytics@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.unitywebrequest@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.unitywebrequest@1.0.0#com.unity.modules.unitywebrequest",
+   "to": "pkg:com.unity.modules.unitywebrequest@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.unitywebrequestassetbundle@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.unitywebrequestassetbundle@1.0.0#com.unity.modules.unitywebrequestassetbundle",
+   "to": "pkg:com.unity.modules.unitywebrequestassetbundle@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.unitywebrequestaudio@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.unitywebrequestaudio@1.0.0#com.unity.modules.unitywebrequestaudio",
+   "to": "pkg:com.unity.modules.unitywebrequestaudio@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.unitywebrequesttexture@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.unitywebrequesttexture@1.0.0#com.unity.modules.unitywebrequesttexture",
+   "to": "pkg:com.unity.modules.unitywebrequesttexture@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.unitywebrequestwww@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.unitywebrequestwww@1.0.0#com.unity.modules.unitywebrequestwww",
+   "to": "pkg:com.unity.modules.unitywebrequestwww@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.vectorgraphics@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.vectorgraphics@1.0.0#com.unity.modules.vectorgraphics",
+   "to": "pkg:com.unity.modules.vectorgraphics@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.vehicles@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.vehicles@1.0.0#com.unity.modules.vehicles",
+   "to": "pkg:com.unity.modules.vehicles@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.video@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.video@1.0.0#com.unity.modules.video",
+   "to": "pkg:com.unity.modules.video@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.vr@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.vr@1.0.0#com.unity.modules.vr",
+   "to": "pkg:com.unity.modules.vr@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.wind@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.wind@1.0.0#com.unity.modules.wind",
+   "to": "pkg:com.unity.modules.wind@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.xr@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.xr@1.0.0#com.unity.modules.xr",
+   "to": "pkg:com.unity.modules.xr@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.multiplayer.center@1.0.1",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.multiplayer.center@1.0.1#com.unity.multiplayer.center@f01f4ba8d00a",
+   "to": "pkg:com.unity.multiplayer.center@1.0.1",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.nuget.mono-cecil@1.11.6",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.nuget.mono-cecil@1.11.6#com.unity.nuget.mono-cecil@ecb9724e46ff",
+   "to": "pkg:com.unity.nuget.mono-cecil@1.11.6",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.nuget.newtonsoft-json@3.2.2",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.nuget.newtonsoft-json@3.2.2#com.unity.nuget.newtonsoft-json@4dfd81071c64",
+   "to": "pkg:com.unity.nuget.newtonsoft-json@3.2.2",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.pipeline@1.2.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.pipeline@1.2.0#com.unity.pipeline@e6fdfce1aed4",
+   "to": "pkg:com.unity.pipeline@1.2.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.render-pipelines.core@17.3.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.render-pipelines.core@17.3.0#com.unity.render-pipelines.core@3424017a4ec3",
+   "to": "pkg:com.unity.render-pipelines.core@17.3.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.render-pipelines.universal@17.3.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.render-pipelines.universal@17.3.0#com.unity.render-pipelines.universal@029be7ffa662",
+   "to": "pkg:com.unity.render-pipelines.universal@17.3.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.render-pipelines.universal-config@17.0.3",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.render-pipelines.universal-config@17.0.3#com.unity.render-pipelines.universal-config@8dc1aab4af1d",
+   "to": "pkg:com.unity.render-pipelines.universal-config@17.0.3",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.searcher@4.9.5",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.searcher@4.9.5#com.unity.searcher@a463122f2c00",
+   "to": "pkg:com.unity.searcher@4.9.5",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.shadergraph@17.3.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.shadergraph@17.3.0#com.unity.shadergraph@d526115bb944",
+   "to": "pkg:com.unity.shadergraph@17.3.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.test-framework@1.6.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.test-framework@1.6.0#com.unity.test-framework@bd7f943e9647",
+   "to": "pkg:com.unity.test-framework@1.6.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.test-framework.performance@3.5.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.test-framework.performance@3.5.0#com.unity.test-framework.performance@8b56083ec0f0",
+   "to": "pkg:com.unity.test-framework.performance@3.5.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.timeline@1.8.13",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.timeline@1.8.13#com.unity.timeline@3a22918286f5",
+   "to": "pkg:com.unity.timeline@1.8.13",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.ugui@2.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.ugui@2.0.0#com.unity.ugui@44a561608371",
+   "to": "pkg:com.unity.ugui@2.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.visualscripting@1.9.12",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.visualscripting@1.9.12#com.unity.visualscripting@4edfcc09512f",
+   "to": "pkg:com.unity.visualscripting@1.9.12",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.accessibility@1.0.0#bi_com.unity.modules.accessibility",
+   "to": "pkg:com.unity.modules.accessibility@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.adaptiveperformance@1.0.0#bi_com.unity.modules.adaptiveperformance",
+   "to": "pkg:com.unity.modules.adaptiveperformance@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.ai@1.0.0#bi_com.unity.modules.ai",
+   "to": "pkg:com.unity.modules.ai@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.androidjni@1.0.0#bi_com.unity.modules.androidjni",
+   "to": "pkg:com.unity.modules.androidjni@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.animation@1.0.0#bi_com.unity.modules.animation",
+   "to": "pkg:com.unity.modules.animation@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.assetbundle@1.0.0#bi_com.unity.modules.assetbundle",
+   "to": "pkg:com.unity.modules.assetbundle@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.audio@1.0.0#bi_com.unity.modules.audio",
+   "to": "pkg:com.unity.modules.audio@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.cloth@1.0.0#bi_com.unity.modules.cloth",
+   "to": "pkg:com.unity.modules.cloth@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.director@1.0.0#bi_com.unity.modules.director",
+   "to": "pkg:com.unity.modules.director@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.hierarchycore@1.0.0#bi_com.unity.modules.hierarchycore",
+   "to": "pkg:com.unity.modules.hierarchycore@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.imageconversion@1.0.0#bi_com.unity.modules.imageconversion",
+   "to": "pkg:com.unity.modules.imageconversion@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.imgui@1.0.0#bi_com.unity.modules.imgui",
+   "to": "pkg:com.unity.modules.imgui@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.jsonserialize@1.0.0#bi_com.unity.modules.jsonserialize",
+   "to": "pkg:com.unity.modules.jsonserialize@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.particlesystem@1.0.0#bi_com.unity.modules.particlesystem",
+   "to": "pkg:com.unity.modules.particlesystem@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.physics@1.0.0#bi_com.unity.modules.physics",
+   "to": "pkg:com.unity.modules.physics@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.physics2d@1.0.0#bi_com.unity.modules.physics2d",
+   "to": "pkg:com.unity.modules.physics2d@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.screencapture@1.0.0#bi_com.unity.modules.screencapture",
+   "to": "pkg:com.unity.modules.screencapture@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.subsystems@1.0.0#bi_com.unity.modules.subsystems",
+   "to": "pkg:com.unity.modules.subsystems@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.terrain@1.0.0#bi_com.unity.modules.terrain",
+   "to": "pkg:com.unity.modules.terrain@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.terrainphysics@1.0.0#bi_com.unity.modules.terrainphysics",
+   "to": "pkg:com.unity.modules.terrainphysics@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.tilemap@1.0.0#bi_com.unity.modules.tilemap",
+   "to": "pkg:com.unity.modules.tilemap@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.ui@1.0.0#bi_com.unity.modules.ui",
+   "to": "pkg:com.unity.modules.ui@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.uielements@1.0.0#bi_com.unity.modules.uielements",
+   "to": "pkg:com.unity.modules.uielements@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.umbra@1.0.0#bi_com.unity.modules.umbra",
+   "to": "pkg:com.unity.modules.umbra@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.unityanalytics@1.0.0#bi_com.unity.modules.unityanalytics",
+   "to": "pkg:com.unity.modules.unityanalytics@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.unitywebrequest@1.0.0#bi_com.unity.modules.unitywebrequest",
+   "to": "pkg:com.unity.modules.unitywebrequest@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.unitywebrequestassetbundle@1.0.0#bi_com.unity.modules.unitywebrequestassetbundle",
+   "to": "pkg:com.unity.modules.unitywebrequestassetbundle@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.unitywebrequestaudio@1.0.0#bi_com.unity.modules.unitywebrequestaudio",
+   "to": "pkg:com.unity.modules.unitywebrequestaudio@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.unitywebrequesttexture@1.0.0#bi_com.unity.modules.unitywebrequesttexture",
+   "to": "pkg:com.unity.modules.unitywebrequesttexture@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.unitywebrequestwww@1.0.0#bi_com.unity.modules.unitywebrequestwww",
+   "to": "pkg:com.unity.modules.unitywebrequestwww@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.vectorgraphics@1.0.0#bi_com.unity.modules.vectorgraphics",
+   "to": "pkg:com.unity.modules.vectorgraphics@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.vehicles@1.0.0#bi_com.unity.modules.vehicles",
+   "to": "pkg:com.unity.modules.vehicles@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.video@1.0.0#bi_com.unity.modules.video",
+   "to": "pkg:com.unity.modules.video@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.vr@1.0.0#bi_com.unity.modules.vr",
+   "to": "pkg:com.unity.modules.vr@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.wind@1.0.0#bi_com.unity.modules.wind",
+   "to": "pkg:com.unity.modules.wind@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.modules.xr@1.0.0#bi_com.unity.modules.xr",
+   "to": "pkg:com.unity.modules.xr@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.2d.sprite@1.0.0#com.unity.2d.sprite",
+   "to": "pkg:com.unity.2d.sprite@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.2d.tilemap@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.2d.tilemap@1.0.0#com.unity.2d.tilemap",
+   "to": "pkg:com.unity.2d.tilemap@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.adaptiveperformance@6.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.adaptiveperformance@6.0.0#com.unity.adaptiveperformance",
+   "to": "pkg:com.unity.adaptiveperformance@6.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.adaptiveperformance.google.android@6.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.adaptiveperformance.google.android@6.0.0#com.unity.adaptiveperformance.google.android",
+   "to": "pkg:com.unity.adaptiveperformance.google.android@6.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.ext.nunit@2.0.5#com.unity.ext.nunit",
+   "to": "pkg:com.unity.ext.nunit@2.0.5",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.feature.2d@2.0.2",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.feature.2d@2.0.2#com.unity.feature.2d",
+   "to": "pkg:com.unity.feature.2d@2.0.2",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.feature.ar@1.0.2",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.feature.ar@1.0.2#com.unity.feature.ar",
+   "to": "pkg:com.unity.feature.ar@1.0.2",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.feature.characters-animation@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.feature.characters-animation@1.0.0#com.unity.feature.characters-animation",
+   "to": "pkg:com.unity.feature.characters-animation@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.feature.cinematic@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.feature.cinematic@1.0.0#com.unity.feature.cinematic",
+   "to": "pkg:com.unity.feature.cinematic@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.feature.development@1.0.2",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.feature.development@1.0.2#com.unity.feature.development",
+   "to": "pkg:com.unity.feature.development@1.0.2",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.feature.ecs@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.feature.ecs@1.0.0#com.unity.feature.ecs",
+   "to": "pkg:com.unity.feature.ecs@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.feature.gameplay-storytelling@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.feature.gameplay-storytelling@1.0.0#com.unity.feature.gameplay-storytelling",
+   "to": "pkg:com.unity.feature.gameplay-storytelling@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.feature.mobile@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.feature.mobile@1.0.0#com.unity.feature.mobile",
+   "to": "pkg:com.unity.feature.mobile@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.feature.vr@1.0.1",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.feature.vr@1.0.1#com.unity.feature.vr",
+   "to": "pkg:com.unity.feature.vr@1.0.1",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.feature.worldbuilding@1.0.1",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.feature.worldbuilding@1.0.1#com.unity.feature.worldbuilding",
+   "to": "pkg:com.unity.feature.worldbuilding@1.0.1",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.amd@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.amd@1.0.0#com.unity.modules.amd",
+   "to": "pkg:com.unity.modules.amd@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.hierarchy@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.hierarchy@1.0.0#com.unity.modules.hierarchy",
+   "to": "pkg:com.unity.modules.hierarchy@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.nvidia@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.nvidia@1.0.0#com.unity.modules.nvidia",
+   "to": "pkg:com.unity.modules.nvidia@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.modules.uielementsnative@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.modules.uielementsnative@1.0.0#com.unity.modules.uielementsnative",
+   "to": "pkg:com.unity.modules.uielementsnative@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.multiplayer.center@1.0.1#com.unity.multiplayer.center",
+   "to": "pkg:com.unity.multiplayer.center@1.0.1",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.package-manager-ui@2.2.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.package-manager-ui@2.2.0#com.unity.package-manager-ui",
+   "to": "pkg:com.unity.package-manager-ui@2.2.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.path-tracing@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.path-tracing@1.0.0#com.unity.path-tracing",
+   "to": "pkg:com.unity.path-tracing@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.render-pipelines.core@17.3.0#com.unity.render-pipelines.core",
+   "to": "pkg:com.unity.render-pipelines.core@17.3.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.render-pipelines.high-definition@17.3.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.render-pipelines.high-definition@17.3.0#com.unity.render-pipelines.high-definition",
+   "to": "pkg:com.unity.render-pipelines.high-definition@17.3.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.render-pipelines.high-definition-config@17.3.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.render-pipelines.high-definition-config@17.3.0#com.unity.render-pipelines.high-definition-config",
+   "to": "pkg:com.unity.render-pipelines.high-definition-config@17.3.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.render-pipelines.universal@17.3.0#com.unity.render-pipelines.universal",
+   "to": "pkg:com.unity.render-pipelines.universal@17.3.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.render-pipelines.universal-config@17.0.3#com.unity.render-pipelines.universal-config",
+   "to": "pkg:com.unity.render-pipelines.universal-config@17.0.3",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.rendering.denoising@1.0.5",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.rendering.denoising@1.0.5#com.unity.rendering.denoising",
+   "to": "pkg:com.unity.rendering.denoising@1.0.5",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.sentis@2.2.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.sentis@2.2.0#com.unity.sentis",
+   "to": "pkg:com.unity.sentis@2.2.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.shaderanalysis@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.shaderanalysis@1.0.0#com.unity.shaderanalysis",
+   "to": "pkg:com.unity.shaderanalysis@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.shadergraph@17.3.0#com.unity.shadergraph",
+   "to": "pkg:com.unity.shadergraph@17.3.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.test-framework@1.6.0#com.unity.test-framework",
+   "to": "pkg:com.unity.test-framework@1.6.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.textmeshpro@5.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.textmeshpro@5.0.0#com.unity.textmeshpro",
+   "to": "pkg:com.unity.textmeshpro@5.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "scope:com.unity.ugui@2.0.0#com.unity.ugui",
+   "to": "pkg:com.unity.ugui@2.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.ui@2.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.ui@2.0.0#com.unity.ui",
+   "to": "pkg:com.unity.ui@2.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.ui.builder@2.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.ui.builder@2.0.0#com.unity.ui.builder",
+   "to": "pkg:com.unity.ui.builder@2.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.ui.test-framework@6.3.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.ui.test-framework@6.3.0#com.unity.ui.test-framework",
+   "to": "pkg:com.unity.ui.test-framework@6.3.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:com.unity.visualeffectgraph@17.3.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:com.unity.visualeffectgraph@17.3.0#com.unity.visualeffectgraph",
+   "to": "pkg:com.unity.visualeffectgraph@17.3.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "editor:unity-6000.3.28f1",
+   "to": "pkg:nuget.mono-cecil@1.0.0",
+   "type": "distributes_via_manifest"
+  },
+  {
+   "from": "scope:nuget.mono-cecil@1.0.0#nuget.mono-cecil",
+   "to": "pkg:nuget.mono-cecil@1.0.0",
+   "type": "scope_of"
+  },
+  {
+   "from": "pkg:com.unity.ai.assistant@2.23.0-pre.2",
+   "to": "repo:https://github.com/xoofx/markdig",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ai.assistant-2.23.0-pre.2/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.ai.assistant@2.23.0-pre.2",
+   "to": "repo:https://github.com/dotnet/roslyn",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ai.assistant-2.23.0-pre.2/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.ai.assistant@2.23.0-pre.2",
+   "to": "repo:https://github.com/dotnet/runtime",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ai.assistant-2.23.0-pre.2/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.ai.assistant@2.23.0-pre.2",
+   "to": "repo:https://github.com/SanftMonster/HuggingfaceHub",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ai.assistant-2.23.0-pre.2/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.ai.assistant@2.23.0-pre.2",
+   "to": "repo:https://github.com/protocolbuffers/protobuf",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ai.assistant-2.23.0-pre.2/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.ai.inference@2.6.1",
+   "to": "repo:https://github.com/protocolbuffers/protobuf",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ai.inference-2.6.1/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.ai.inference@2.6.1",
+   "to": "repo:https://github.com/onnx/onnx",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ai.inference-2.6.1/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.burst@1.8.31",
+   "to": "repo:https://github.com/nxrighthere/BurstBenchmarks",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.burst-1.8.31/package/CHANGELOG.md"
+  },
+  {
+   "from": "pkg:com.unity.burst@1.8.31",
+   "to": "repo:https://github.com/llvm/llvm-project",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.burst-1.8.31/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.burst@1.8.31",
+   "to": "repo:https://github.com/jbevain/cecil",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.burst-1.8.31/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.burst@1.8.31",
+   "to": "repo:https://github.com/xoofx/smash",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.burst-1.8.31/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.collab-proxy@2.14.0",
+   "to": "repo:https://github.com/JamesNK/Newtonsoft.Json",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.collab-proxy-2.14.0/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.collections@2.7.1",
+   "to": "repo:https://github.com/Cyan4973/xxHash",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.collections-2.7.1/package/CHANGELOG.md"
+  },
+  {
+   "from": "pkg:com.unity.dt.app-ui@2.2.4",
+   "to": "repo:https://github.com/Unity-Technologies/unity-app-ui",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.dt.app-ui-2.2.4/package/CHANGELOG.md"
+  },
+  {
+   "from": "pkg:com.unity.dt.app-ui@2.2.4",
+   "to": "repo:https://github.com/Unity-Technologies/unity-app-ui.git",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.dt.app-ui-2.2.4/package/package.json"
+  },
+  {
+   "from": "pkg:com.unity.dt.app-ui@2.2.4",
+   "to": "repo:https://github.com/rsms/inter",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.dt.app-ui-2.2.4/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.dt.app-ui@2.2.4",
+   "to": "repo:https://github.com/phosphor-icons/core",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.dt.app-ui-2.2.4/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.dt.app-ui@2.2.4",
+   "to": "repo:https://github.com/jbltx/TextMateLib",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.dt.app-ui-2.2.4/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.dt.app-ui@2.2.4",
+   "to": "repo:https://github.com/xoofx/markdig",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.dt.app-ui-2.2.4/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.ext.nunit@2.0.5",
+   "to": "repo:https://github.com/nunit/docs",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ext.nunit-2.0.5/package/README.md"
+  },
+  {
+   "from": "pkg:com.unity.ext.nunit@2.0.5",
+   "to": "repo:https://github.com/Unity-Technologies/nunit",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ext.nunit-2.0.5/package/README.md"
+  },
+  {
+   "from": "pkg:com.unity.ide.rider@3.1.0",
+   "to": "repo:https://github.com/JetBrains/resharper-unity",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ide.rider-3.1.0/package/CHANGELOG.md"
+  },
+  {
+   "from": "pkg:com.unity.ide.rider@3.1.0",
+   "to": "repo:https://github.com/van800/com.unity.ide.rider",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.ide.rider-3.1.0/package/CHANGELOG.md"
+  },
+  {
+   "from": "pkg:com.unity.inputsystem@1.20.1",
+   "to": "repo:https://github.com/Unity-Technologies/InputSystem",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.inputsystem-1.20.1/package/CHANGELOG.md"
+  },
+  {
+   "from": "pkg:com.unity.inputsystem@1.20.1",
+   "to": "repo:https://github.com/Unity-Technologies/InputSystem.git",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.inputsystem-1.20.1/package/package.json"
+  },
+  {
+   "from": "pkg:com.unity.mathematics@1.3.3",
+   "to": "repo:https://github.com/Unity-Technologies/Unity.Mathematics.git",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.mathematics-1.3.3/package/package.json"
+  },
+  {
+   "from": "pkg:com.unity.nuget.mono-cecil@1.11.6",
+   "to": "repo:https://github.com/jbevain/cecil",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.nuget.mono-cecil-1.11.6/package/CHANGELOG.md"
+  },
+  {
+   "from": "pkg:com.unity.pipeline@1.2.0",
+   "to": "repo:https://github.com/Unity-Technologies/unity-hub",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.pipeline-1.2.0/package/README.md"
+  },
+  {
+   "from": "pkg:com.unity.pipeline@1.2.0",
+   "to": "repo:https://github.com/Unity-Technologies/com.unity.pipeline",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.pipeline-1.2.0/package/README.md"
+  },
+  {
+   "from": "pkg:com.unity.pipeline@1.2.0",
+   "to": "repo:https://github.com/dotnet/roslyn",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.pipeline-1.2.0/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.pipeline@1.2.0",
+   "to": "repo:https://github.com/dotnet/runtime",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.pipeline-1.2.0/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.test-framework.performance@3.5.0",
+   "to": "repo:https://github.com/AndreyAkinshin/perfolizer",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.test-framework.performance-3.5.0/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.visualscripting@1.9.12",
+   "to": "repo:https://github.com/Burtsev-Alexey/net-object-deep-copy",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.visualscripting-1.9.12/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.visualscripting@1.9.12",
+   "to": "repo:https://github.com/jacobdufault/fullserializer",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.visualscripting-1.9.12/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.visualscripting@1.9.12",
+   "to": "repo:https://github.com/mono/mono",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.visualscripting-1.9.12/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.visualscripting@1.9.12",
+   "to": "repo:https://github.com/praeclarum/sqlite-net",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.visualscripting-1.9.12/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.visualscripting@1.9.12",
+   "to": "repo:https://github.com/danielwertheim/Ensure.That",
+   "type": "mentions_unverified",
+   "evidence_file": "UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.visualscripting-1.9.12/package/Third Party Notices.md"
+  },
+  {
+   "from": "pkg:com.unity.collections@2.7.1",
+   "to": "asmdef:com.unity.collections@2.7.1:Unity.Collections.LowLevel.ILSupport:UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.collections-2.7.1/package/Unity.Collections.LowLevel.ILSupport/source~/Unity.Collections.LowLevel.ILSupport/Unity.Collections.LowLevel.ILSupport.asmdef",
+   "type": "contains"
+  },
+  {
+   "from": "asmdef:com.unity.collections@2.7.1:Unity.Collections.LowLevel.ILSupport:UNITY_SOURCE_DISCOVERY_WORKING/03_DOWNLOAD_STAGING/REGISTRY/extracted/com.unity.collections-2.7.1/package/Unity.Collections.LowLevel.ILSupport/source~/Unity.Collections.LowLevel.ILSupport/Unity.Collections.LowLevel.ILSupport.asmdef",
+   "to": "asm:REC-03771387652c119a",
+   "type": "defines"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+sequenceDiagram
+    participant Editor as Unity Editor (domain load)
+    participant PSS as PipelineServerStartup
+    participant SS as SessionState
+    participant RCS as RoslynCompilationService
+    participant EPI as EditorProcessInfo
+    participant SRV as EditorPipelineServer
+    Editor->>PSS: static ctor [InitializeOnLoad]
+    PSS->>SS: CodeLoadCount = get+1 (persist across reloads)
+    PSS->>RCS: SnapshotProjectDefines() (main thread)
+    PSS->>EPI: IsMainProcess()?
+    alt AssetImportWorker process
+        PSS-->>Editor: return (no server)
+    else main process
+        PSS->>SRV: start server (port: last auto-assigned first)
+        PSS->>SS: store LastAutoAssignedPort
+        Note over PSS,SRV: static owner survives reloads; ProtocolTransport alongside HTTP
+    end
+    Note over Editor,SRV: Evidence: Editor/EditorPipelineStartup.cs:22-90 (DIRECTLY_OBSERVED); live server verified EXP-04

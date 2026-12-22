@@ -1,0 +1,27 @@
+{
+ "package_id": "com.unity.modules.screencapture",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.0.0"
+ ],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.screencapture_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.screencapture_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2421,
+   "sha256": "bcd8f9b8820686f14a173394559cf44ab7aefd8cf36c1f11f40483e6046b2f2c"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.screencapture@1.0.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.screencapture@1.0.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2456,
+   "sha256": "6478fb262790272d89dd49d661ef1bc6c52b8d0fc0e2b35002200e16c1d91f15"
+  }
+ ]
+}

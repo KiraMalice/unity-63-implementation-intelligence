@@ -1,0 +1,99 @@
+{
+ "package_id": "com.unity.collab-proxy",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "2.14.0"
+ ],
+ "file_count": 12,
+ "categories": {
+  "api-metadata": 8,
+  "implementation-reference": 1,
+  "package-dossier": 3
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__Onigwrap.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__Onigwrap.jsonl",
+   "category": "api-metadata",
+   "size": 5612,
+   "sha256": "84882705d3034079ac456f74f88fa2c3763b3e5f4166007e3b866007f521c2c3"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__TextMateSharp.Grammars.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__TextMateSharp.Grammars.jsonl",
+   "category": "api-metadata",
+   "size": 10336,
+   "sha256": "7c665a0e54ccdf404d39d213c11827dc65d2026000245f285358ca50ab43a76f"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__TextMateSharp.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__TextMateSharp.jsonl",
+   "category": "api-metadata",
+   "size": 57174,
+   "sha256": "33a2d29e8d97b23c48c2b7bdb5406a6e697c2705758fed4c1a7f5d56baf4e673"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__Unity.Plastic.Antlr3.Runtime.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__Unity.Plastic.Antlr3.Runtime.jsonl",
+   "category": "api-metadata",
+   "size": 49208,
+   "sha256": "3069195b9fc55e60fc189e88c3b08937daf21bf37996fe12f126934e5f33d280"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__Unity.Plastic.Newtonsoft.Json.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__Unity.Plastic.Newtonsoft.Json.jsonl",
+   "category": "api-metadata",
+   "size": 234824,
+   "sha256": "d53e5781c7a45dec69bdf8a63d934d3dc917620964dbd7a7cef6057c0f8ccf1c"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__log4net.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__log4net.jsonl",
+   "category": "api-metadata",
+   "size": 130064,
+   "sha256": "c2c6ee74308ba0cdddab5fce4fbe2cbf948cfee3949121b19a43aba331c48435"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__unityplastic.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__unityplastic.jsonl",
+   "category": "api-metadata",
+   "size": 2224469,
+   "sha256": "a242e379aaecf23712917fb0a28e43dbcc2c10bb8d066370dd0e17cefbddf82c"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.collab-proxy_2.14.0.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.collab-proxy_2.14.0.jsonl",
+   "category": "api-metadata",
+   "size": 2711687,
+   "sha256": "8b9bd9cbd48859b779ba799e7cca9bc33c52eaabbe29868495c1d2786396531b"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.collab-proxy/2.14.0/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.collab-proxy/2.14.0/ANALYSIS.md",
+   "category": "implementation-reference",
+   "size": 6666,
+   "sha256": "5bbae82ca78bcecccf1d8b4ebdb5ac0f882ceefebcabec5a5bcfc01843d72b39"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 6329,
+   "sha256": "78157b68111d1e7cf859ea5b6e0788c4ba6354832e9f09773f686ee9ab595403"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0_cache/DEEPENING.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0_cache/DEEPENING.md",
+   "category": "package-dossier",
+   "size": 2348,
+   "sha256": "6deb587849c5528ffd6d716734f7899c35ca9d1f3fad8938ac0a9afdd10533a9"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 7106,
+   "sha256": "bbeee452169bb46ce5b2684281bd9623a2b850f6addc1658507b58c753ae2501"
+  }
+ ]
+}

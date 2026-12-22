@@ -1,0 +1,27 @@
+{
+ "package_id": "com.unity.modules.ai",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.0.0"
+ ],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.ai_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.ai_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2366,
+   "sha256": "b7186da5e2dd3e879ed670d4615889fa3e3583d21afd54ad3c5116b6f691e521"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.ai@1.0.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.ai@1.0.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2401,
+   "sha256": "5563b017b4f29544ab54a131d01f2bde19a8d47f633c174f6c8dbc8e3c59565e"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "package_id": "com.unity.timeline",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.8.13"
+ ],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.timeline@1.8.13_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.timeline@1.8.13_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 9337,
+   "sha256": "75e6d2a01102dee78743210d14bf807406b31504103ab773251fa64cdb88bbb8"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.timeline@1.8.13_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.timeline@1.8.13_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 15292,
+   "sha256": "93ac2f6a5fabf24118821f34037ab570846169fe7ab2c94c8a56721d265c1fc2"
+  }
+ ]
+}

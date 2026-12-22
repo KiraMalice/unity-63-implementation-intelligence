@@ -1,0 +1,27 @@
+{
+ "package_id": "com.unity.modules.wind",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.0.0"
+ ],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.wind_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.wind_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2376,
+   "sha256": "ca34f88a0ec3e9639b9b16104a13cf4f365d400bef6be827d90c340f91a7076d"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.wind@1.0.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.wind@1.0.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2411,
+   "sha256": "6d0b58cbf1ae284721fc1d12d4e69dae2c48f775a2b05e4c4c0ace741911bad2"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "run_id": "final-impl-intel-20261222-034528",
+  "created_at": "2026-12-22T03:45:28Z",
+  "run_directory": "Unity_6_3_Final_Implementation_Intelligence",
+  "master_task": {
+    "local_reference_copy": "FINAL_MASTER_TASK_Unity_6_3_Implementation_Intelligence_Live_Editor_Verification_Agent_Readiness.md",
+    "local_reference_copy_sha256": "55779791093d9ad8625ebbf1469e167e7577c9a02c921d4ba5f93f6621e2c95a",
+    "notion_page": "https://app.notion.com/p/43e42de6fb91811bb2cef620e28fe98c"
+  },
+  "target_editor": "6000.3.28f1 (8f082d2fe476)",
+  "controlling_baseline": {
+    "managed_types": 32224,
+    "scope_records": 138,
+    "registry_tarballs": 19,
+    "assembly_scope_rows": 90,
+    "api_members": 280179,
+    "original_archive_files": 68419,
+    "rights": {
+      "restricted": 34,
+      "attribution_required": 2,
+      "unclear": 57,
+      "legal_review_items_open": 18
+    },
+    "unique_package_ids": 93,
+    "unique_managed_assemblies": 89
+  },
+  "structure": [
+    "RUN_MANIFEST.json",
+    "INPUTS_AND_HASHES.csv",
+    "ENVIRONMENT.json",
+    "CHECKPOINTS/",
+    "LOGS/",
+    "OUTPUTS/",
+    "INTEGRITY/"
+  ],
+  "conventions": {
+    "immutability": "baseline directories read-only for this run; all new work additive under this run directory",
+    "evidence_labels": [
+      "DIRECTLY_OBSERVED",
+      "VERIFIED_BY_TEST",
+      "OFFICIALLY_DOCUMENTED",
+      "STRONGLY_INFERRED",
+      "HYPOTHESIS",
+      "UNKNOWN",
+      "NOT_APPLICABLE"
+    ],
+    "checkpoints": "every checkpoint records: run id, timestamp, completed/remaining units, io paths+hashes, coverage, experiment/test status, validation results, blockers, next action, baseline immutability",
+    "paths": "all report paths relative to run directory; no absolute user paths in published outputs"
+  }
+}

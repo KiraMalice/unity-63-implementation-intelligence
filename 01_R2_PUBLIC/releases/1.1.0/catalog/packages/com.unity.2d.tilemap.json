@@ -1,0 +1,25 @@
+{
+ "package_id": "com.unity.2d.tilemap",
+ "unity_version": "6000.3.28f1",
+ "versions": [],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.2d.tilemap_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.2d.tilemap_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2317,
+   "sha256": "8a0a7439dacdd4533ea3568b6da31c499ea37afabcf9140e658e97849d0e03ea"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.2d.tilemap_builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.2d.tilemap_builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ]
+}

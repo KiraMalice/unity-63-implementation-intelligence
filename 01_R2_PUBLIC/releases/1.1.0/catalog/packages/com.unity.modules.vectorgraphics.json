@@ -1,0 +1,27 @@
+{
+ "package_id": "com.unity.modules.vectorgraphics",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.0.0"
+ ],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.vectorgraphics_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.vectorgraphics_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2426,
+   "sha256": "1ae547e4546f73e03eddcf02aa89101ab2090cf4135592c2beea60125d668536"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.vectorgraphics@1.0.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.vectorgraphics@1.0.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2461,
+   "sha256": "71edf2663f7d4e26a33614b7f4d0c152e870ee5636078954bd55d4856fa68787"
+  }
+ ]
+}

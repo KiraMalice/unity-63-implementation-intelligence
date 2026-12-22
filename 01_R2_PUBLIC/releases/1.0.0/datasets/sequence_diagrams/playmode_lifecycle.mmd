@@ -1,0 +1,19 @@
+sequenceDiagram
+    participant PM as Play Mode
+    participant MB as MonoBehaviour (LifecycleProbe)
+    participant Console as Console
+    PM->>MB: Awake (frame 0)
+    MB->>Console: log
+    PM->>MB: OnEnable (frame 0)
+    MB->>Console: log
+    PM->>MB: Start (frame 1)
+    MB->>Console: log
+    loop Update frames 1..n
+        PM->>MB: Update
+        MB->>Console: log (first 3)
+    end
+    PM->>MB: OnDisable (exit, frame 0)
+    MB->>Console: log
+    PM->>MB: OnDestroy (exit, frame 0)
+    MB->>Console: log + write summary file
+    Note over PM,Console: Evidence: EXP-02 console seq 1-9, Editor 6000.3.28f1 (VERIFIED_BY_TEST)

@@ -1,0 +1,1 @@
+{"bin_id":"BIN-59461bb726d87d12","pkg_id":"com.unity.burst","pkg_version":"1.8.31","assembly":"Grpc.Core.Api","full_name":"Grpc.Core.Api.Utils.EncodingExtensions","type_namespace":"Grpc.Core.Api.Utils","type_name":"EncodingExtensions","kind":"Class","visibility":"internal","base_type":"System.Object","interfaces":[],"generic_arity":0,"is_abstract":true,"is_sealed":true}
