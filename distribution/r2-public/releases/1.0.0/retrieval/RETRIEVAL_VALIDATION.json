@@ -1,0 +1,558 @@
+{
+ "run_id": "final-impl-intel-20261222-034528",
+ "timestamp": "2026-12-22T04:58:27Z",
+ "index": {
+  "documents": 237,
+  "method": "deterministic lexical TF-IDF, no external services",
+  "doc_id_scheme": "run::<relative path> or baseline::<name>"
+ },
+ "questions": 32,
+ "relevant_in_top5": 31,
+ "recall_at_5": 0.9688,
+ "target": 0.85,
+ "target_met": true,
+ "correction_cycle_applied": false,
+ "results": [
+  {
+   "id": "Q01",
+   "category": "api_lookup",
+   "query": "How do I convert a Texture2D to a Tensor in Unity 6.3 with the AI Inference package?",
+   "top5": [
+    "run::OUTPUTS\\SAMPLES_AND_TESTS_DEEP_REVIEW\\SAMPLES_AND_TESTS_DEEP_REVIEW.md",
+    "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv",
+    "run::OUTPUTS\\DECOMPILATION_ELIGIBILITY.csv",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "com.unity.ai.inference",
+    "doc": "run::OUTPUTS\\SAMPLES_AND_TESTS_DEEP_REVIEW\\SAMPLES_AND_TESTS_DEEP_REVIEW.md"
+   }
+  },
+  {
+   "id": "Q02",
+   "category": "api_lookup",
+   "query": "What overloads does JsonConvert.SerializeObject have in the bundled Newtonsoft package?",
+   "top5": [
+    "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-03_json_serialization.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.assistant@2.23.0-pre.2#cache\\DEEPENING.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "newtonsoft",
+    "doc": "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-03_json_serialization.md"
+   }
+  },
+  {
+   "id": "Q03",
+   "category": "api_lookup",
+   "query": "Which assembly contains the EditorDispatcher class for collab proxy main thread dispatching?",
+   "top5": [
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "baseline::API_TYPE_LOOKUP_INDEX(head)",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.collab-proxy@2.14.0#cache\\DEEPENING.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "collab",
+    "doc": "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md"
+   }
+  },
+  {
+   "id": "Q04",
+   "category": "api_lookup",
+   "query": "What is the Pipeline server startup class and how does it persist the port across reloads?",
+   "top5": [
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "pipeline",
+    "doc": "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md"
+   }
+  },
+  {
+   "id": "Q05",
+   "category": "implementation_discovery",
+   "query": "How does the AI Assistant register its editor tools as backend capabilities?",
+   "top5": [
+    "run::OUTPUTS\\BEHAVIOUR_EVIDENCE_INDEX.jsonl",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.assistant@2.23.0-pre.2#cache\\SOURCE_SCAN_EVIDENCE.jsonl",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.assistant@2.23.0-pre.2#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.assistant@2.23.0-pre.2#cache\\DEEPENING.md",
+    "run::OUTPUTS\\EXTENSION_POINT_CATALOGUE.csv"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "ai.assistant",
+    "doc": "run::OUTPUTS\\BEHAVIOUR_EVIDENCE_INDEX.jsonl"
+   }
+  },
+  {
+   "id": "Q06",
+   "category": "implementation_discovery",
+   "query": "What does the collab proxy package entry point initialize at domain load?",
+   "top5": [
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\BEHAVIOUR_EVIDENCE_INDEX.jsonl",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.collab-proxy@2.14.0#cache\\DEEPENING.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.assistant@2.23.0-pre.2#cache\\DEEPENING.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "PackageEntryPoint",
+    "doc": "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json"
+   }
+  },
+  {
+   "id": "Q07",
+   "category": "implementation_discovery",
+   "query": "How are Burst compilation options exposed in the Jobs menu?",
+   "top5": [
+    "run::OUTPUTS\\DOSSIERS\\com.unity.burst@1.8.31#cache\\DEEPENING.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "burst",
+    "doc": "run::OUTPUTS\\DOSSIERS\\com.unity.burst@1.8.31#cache\\DEEPENING.md"
+   }
+  },
+  {
+   "id": "Q08",
+   "category": "implementation_discovery",
+   "query": "How does ai.inference manage the SENTIS_ANALYTICS_ENABLED scripting define?",
+   "top5": [
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.inference@2.6.1#cache\\DEEPENING.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.visualscripting@1.9.12#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md",
+    "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-07_asset_import_extension.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "AnalyticsDefineManager",
+    "doc": "run::OUTPUTS\\DOSSIERS\\com.unity.ai.inference@2.6.1#cache\\DEEPENING.md"
+   }
+  },
+  {
+   "id": "Q09",
+   "category": "editor_construction",
+   "query": "How do I create a ScriptableObject config asset and keep its GUID stable across reimports?",
+   "top5": [
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\04_serialization_and_assets.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.render-pipelines.universal@17.3.0#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "Guid",
+    "doc": "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json"
+   }
+  },
+  {
+   "id": "Q10",
+   "category": "editor_construction",
+   "query": "How do I add a Window menu item with correct priority and a validate overload?",
+   "top5": [
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-01_editor_window_and_menu.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md",
+    "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "MenuItem",
+    "doc": "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md"
+   }
+  },
+  {
+   "id": "Q11",
+   "category": "editor_construction",
+   "query": "How do I build a test assembly asmdef for Edit Mode tests in Unity 6.3?",
+   "top5": [
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv",
+    "run::OUTPUTS\\DECOMPILATION_ELIGIBILITY.csv"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "asmdef",
+    "doc": "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md"
+   }
+  },
+  {
+   "id": "Q12",
+   "category": "editor_construction",
+   "query": "How do I register an InitializeOnLoad class that survives domain reloads?",
+   "top5": [
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-05_initialonload_registration.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "InitializeOnLoad",
+    "doc": "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md"
+   }
+  },
+  {
+   "id": "Q13",
+   "category": "runtime_lifecycle",
+   "query": "What is the MonoBehaviour callback order in play mode Awake OnEnable Start Update OnDisable OnDestroy?",
+   "top5": [
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-04_monomobehaviour_lifecycle.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_RESULTS.json"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "lifecycle",
+    "doc": "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json"
+   }
+  },
+  {
+   "id": "Q14",
+   "category": "runtime_lifecycle",
+   "query": "Where should I subscribe and unsubscribe to events in a MonoBehaviour?",
+   "top5": [
+    "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.visualscripting@1.9.12#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.inputsystem@1.20.1#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.assistant@2.23.0-pre.2#cache\\ANALYSIS.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "OnEnable",
+    "doc": "run::OUTPUTS\\DOSSIERS\\com.unity.visualscripting@1.9.12#cache\\ANALYSIS.md"
+   }
+  },
+  {
+   "id": "Q15",
+   "category": "runtime_lifecycle",
+   "query": "How does SessionState persistence work across domain reloads?",
+   "top5": [
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md",
+    "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-09_domain_reload_safe_state.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "SessionState",
+    "doc": "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md"
+   }
+  },
+  {
+   "id": "Q16",
+   "category": "serialization",
+   "query": "How do I serialize project data as JSON with the bundled Newtonsoft package?",
+   "top5": [
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-03_json_serialization.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\DECOMPILATION_ELIGIBILITY.csv"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "JsonConvert",
+    "doc": "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md"
+   }
+  },
+  {
+   "id": "Q17",
+   "category": "serialization",
+   "query": "What is the difference between SessionState, EditorUserSettings and assets for Editor state?",
+   "top5": [
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md",
+    "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-09_domain_reload_safe_state.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "CR-09",
+    "doc": "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-09_domain_reload_safe_state.md"
+   }
+  },
+  {
+   "id": "Q18",
+   "category": "asset_workflow",
+   "query": "Do asset GUIDs survive a forced reimport in Unity 6.3?",
+   "top5": [
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\04_serialization_and_assets.md",
+    "run::OUTPUTS\\DECOMPILATION_ELIGIBILITY.csv",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "Guid",
+    "doc": "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\04_serialization_and_assets.md"
+   }
+  },
+  {
+   "id": "Q19",
+   "category": "asset_workflow",
+   "query": "How do I extend an asset importer with a custom editor like the model importers?",
+   "top5": [
+    "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-07_asset_import_extension.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.inference@2.6.1#cache\\DEEPENING.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.assistant@2.23.0-pre.2#cache\\DEEPENING.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.shadergraph@17.3.0#cache\\ANALYSIS.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "CR-07",
+    "doc": "run::OUTPUTS\\CONSTRUCTION_RECIPES\\CR-07_asset_import_extension.md"
+   }
+  },
+  {
+   "id": "Q20",
+   "category": "events",
+   "query": "How do packages register and unregister callbacks with the test runner API?",
+   "top5": [
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\02_test_automation.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ide.rider@3.1.0#cache\\DEEPENING.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "rider",
+    "doc": "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv"
+   }
+  },
+  {
+   "id": "Q21",
+   "category": "events",
+   "query": "What event declarations and registration call sites exist in the collections package?",
+   "top5": [
+    "run::OUTPUTS\\DOSSIERS\\com.unity.collections@2.7.1#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.assistant@2.23.0-pre.2#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.inputsystem@1.20.1#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\ANALYSIS.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "collections",
+    "doc": "run::OUTPUTS\\DOSSIERS\\com.unity.collections@2.7.1#cache\\ANALYSIS.md"
+   }
+  },
+  {
+   "id": "Q22",
+   "category": "async_jobs",
+   "query": "How can I configure native job leak detection from the environment in collections?",
+   "top5": [
+    "run::OUTPUTS\\DOSSIERS\\com.unity.collections@2.7.1#cache\\DEEPENING.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.collections@2.7.1#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\PACKAGE_ANALYSIS_APPLICABILITY.csv"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "CLILeakDetectionSwitcher",
+    "doc": "run::OUTPUTS\\DOSSIERS\\com.unity.collections@2.7.1#cache\\DEEPENING.md"
+   }
+  },
+  {
+   "id": "Q23",
+   "category": "async_jobs",
+   "query": "Where are coroutine and async call sites in the ai.assistant package?",
+   "top5": [
+    "run::OUTPUTS\\DOSSIERS\\com.unity.inputsystem@1.20.1#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.assistant@2.23.0-pre.2#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.visualscripting@1.9.12#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.navigation@2.0.16#cache\\ANALYSIS.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "coroutine",
+    "doc": "run::OUTPUTS\\DOSSIERS\\com.unity.inputsystem@1.20.1#cache\\ANALYSIS.md"
+   }
+  },
+  {
+   "id": "Q24",
+   "category": "tests",
+   "query": "How do I run Edit Mode tests from the Unity CLI in a project with Pipeline installed?",
+   "top5": [
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "test run",
+    "doc": "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json"
+   }
+  },
+  {
+   "id": "Q25",
+   "category": "tests",
+   "query": "What is the difference between test discovery, inspection, execution and a verified pass?",
+   "top5": [
+    "run::OUTPUTS\\SAMPLES_AND_TESTS_DEEP_REVIEW\\SAMPLES_AND_TESTS_DEEP_REVIEW.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\02_test_automation.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "SAMPLES_AND_TESTS",
+    "doc": "run::OUTPUTS\\SAMPLES_AND_TESTS_DEEP_REVIEW\\SAMPLES_AND_TESTS_DEEP_REVIEW.md"
+   }
+  },
+  {
+   "id": "Q26",
+   "category": "tests",
+   "query": "Which packages in the corpus have the most test files?",
+   "top5": [
+    "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\PACKAGE_ANALYSIS_APPLICABILITY.csv",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\05_upm_dependency_resolution.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "collections",
+    "doc": "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv"
+   }
+  },
+  {
+   "id": "Q27",
+   "category": "debugging",
+   "query": "A script fails to compile after adding a package - which define constraints should I check?",
+   "top5": [
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.inference@2.6.1#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md"
+   ],
+   "relevant_in_top5": false,
+   "matched": null
+  },
+  {
+   "id": "Q28",
+   "category": "debugging",
+   "query": "The Pipeline HTTP server is not reachable after a script reload - what should I check?",
+   "top5": [
+    "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "pipeline",
+    "doc": "run::OUTPUTS\\DOSSIERS\\com.unity.pipeline@1.2.0#cache\\DEEPENING.md"
+   }
+  },
+  {
+   "id": "Q29",
+   "category": "integration",
+   "query": "Which packages work together for AI tooling and model execution?",
+   "top5": [
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\03_ai_inference_model_pipeline.md",
+    "run::OUTPUTS\\PACKAGE_ANALYSIS_APPLICABILITY.csv",
+    "run::OUTPUTS\\SAMPLES_AND_TESTS_DEEP_REVIEW\\SAMPLES_AND_TESTS_DEEP_REVIEW.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.navigation@2.0.16#cache\\ANALYSIS.md",
+    "run::OUTPUTS\\DOSSIERS\\com.unity.ai.inference@2.6.1#cache\\DEEPENING.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "ai.assistant",
+    "doc": "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\03_ai_inference_model_pipeline.md"
+   }
+  },
+  {
+   "id": "Q30",
+   "category": "integration",
+   "query": "How do UPM dependencies resolve across the 93 corpus package IDs?",
+   "top5": [
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\05_upm_dependency_resolution.md",
+    "run::OUTPUTS\\LIFECYCLE_AND_OWNERSHIP_MAP.jsonl",
+    "run::OUTPUTS\\DECOMPILATION_ELIGIBILITY.csv",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\01_editor_extension_tooling.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "PACKAGE_DEPENDENCY_GRAPH",
+    "doc": "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\05_upm_dependency_resolution.md"
+   }
+  },
+  {
+   "id": "Q31",
+   "category": "version_compatibility",
+   "query": "Which package versions in the corpus were verified to resolve in Unity 6000.3.28f1?",
+   "top5": [
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\05_upm_dependency_resolution.md",
+    "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "validation",
+    "doc": "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json"
+   }
+  },
+  {
+   "id": "Q32",
+   "category": "version_compatibility",
+   "query": "Does Pipeline 1.2.0 include the test framework as a dependency?",
+   "top5": [
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json",
+    "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENTS_SUMMARY.md",
+    "run::OUTPUTS\\UNKNOWN_AND_GAPS_REGISTER.csv",
+    "run::OUTPUTS\\AGENT_BENCHMARK\\BENCHMARK_REPORT.md",
+    "run::OUTPUTS\\CROSS_PACKAGE_WORKFLOWS\\02_test_automation.md"
+   ],
+   "relevant_in_top5": true,
+   "matched": {
+    "expected": "test-framework",
+    "doc": "run::OUTPUTS\\LIVE_EDITOR_EXPERIMENTS\\EXPERIMENT_RECORDS.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant Editor as Unity Editor (domain load)
+    participant API as AssistantProtocolInitializer
+    participant TR as ToolRegistry.FunctionToolbox
+    participant CR as Backend.CapabilityRegistry
+    Editor->>API: static ctor [InitializeOnLoad]
+    API->>API: RegisterToolsAsCapabilities()
+    API->>TR: iterate Tools
+    loop each tool not in excludedToolIds (24 IDs)
+        API->>TR: FunctionDefinition.ToFunctionsObject()
+        API->>CR: RegisterFunction(capability)
+    end
+    API->>API: SetupDelegates()
+    Note over API,CR: Evidence: Editor/Assistant/AssistantProtocolInitializer.cs:14-70 (DIRECTLY_OBSERVED)
