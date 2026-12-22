@@ -12,6 +12,19 @@ records / 93 package IDs).
   - unity-63-ii-private — controlled material (private by default)
   - unity-63-ii-public — material explicitly cleared for unrestricted distribution
 
+## v1.1.0 - individual public evidence access (2026-12-22)
+
+Every evidence file of the controlled-datasets archive is published as an
+individually accessible, unauthenticated HTTPS object in the public R2 bucket
+unity-63-ii-public (1,065 evidence files, 92 package catalogues):
+
+- LLM entry point: https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/LLM_ENTRY_POINT.md
+- Master catalogue: https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/catalog/master-index.json
+- Release manifest (all objects + SHA-256): https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/manifest.json
+- Bulk download: python tools/download_bundle.py --manifest <manifest URL> --dest evidence
+
+Individual files need no credentials - a plain HTTP GET retrieves any object.
+
 ## Start here
 
 1. Read docs/START_HERE.md (human) or docs/PORTABLE_HANDOFF.md (LLM agent).
