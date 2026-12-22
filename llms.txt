@@ -1,0 +1,25 @@
+# Unity 6.3 Implementation Intelligence
+
+> LLM navigation for Unity Editor 6000.3.28f1. Current release 1.1.0.
+
+Read first:
+- AGENTS.md
+- docs/LLM_USAGE.md
+- 01_R2_PUBLIC/releases/1.1.0/LLM_ENTRY_POINT.md
+- 01_R2_PUBLIC/releases/1.1.0/evidence/final_run/OUTPUTS/RETRIEVAL_SYSTEM/AGENT_ENTRY_POINT.md
+
+Catalogues:
+- 01_R2_PUBLIC/releases/1.1.0/catalog/packages/index.json
+- 01_R2_PUBLIC/releases/1.1.0/catalog/master-index.json
+- 01_R2_PUBLIC/releases/1.1.0/catalog/evidence-types.json
+- 01_R2_PUBLIC/releases/1.1.0/manifest.json
+
+Evidence:
+- Package dossiers: 01_R2_PUBLIC/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/
+- API partitions: 01_R2_PUBLIC/releases/1.1.0/evidence/baseline/API_INDEX/
+- Construction recipes: 01_R2_PUBLIC/releases/1.1.0/evidence/final_run/OUTPUTS/CONSTRUCTION_RECIPES/
+- Cross-package workflows: 01_R2_PUBLIC/releases/1.1.0/evidence/final_run/OUTPUTS/CROSS_PACKAGE_WORKFLOWS/
+- Experiments: 01_R2_PUBLIC/releases/1.1.0/evidence/final_run/OUTPUTS/LIVE_EDITOR_EXPERIMENTS/
+- Gaps: 01_R2_PUBLIC/releases/1.1.0/evidence/final_run/OUTPUTS/UNKNOWN_AND_GAPS_REGISTER.csv
+
+Retrieval: package index → one package catalogue → targeted evidence → provenance/rights check → answer. Do not ingest the whole corpus. If a manifest path with # does not resolve, use source_path prefixed by 01_R2_PUBLIC/releases/1.1.0/evidence/. Preserve rights labels; public access is not a licence grant.
