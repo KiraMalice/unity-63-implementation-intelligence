@@ -1,0 +1,18 @@
+{
+ "package_id": "com.unity.modules.amd",
+ "unity_version": "6000.3.28f1",
+ "versions": [],
+ "file_count": 1,
+ "categories": {
+  "package-dossier": 1
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.amd_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.amd_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2365,
+   "sha256": "0aa335ea1a3a4a4f8b57b6901cfdc98de6aa68a054b687c886412484b91fe6a0"
+  }
+ ]
+}

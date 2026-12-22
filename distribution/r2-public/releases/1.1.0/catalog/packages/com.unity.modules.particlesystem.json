@@ -1,0 +1,27 @@
+{
+ "package_id": "com.unity.modules.particlesystem",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.0.0"
+ ],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.particlesystem_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.particlesystem_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2426,
+   "sha256": "0d47f601dfc39646fd382a8c4791f0db12f9a994aac10fd496ec18cecc664fe6"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.particlesystem@1.0.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.particlesystem@1.0.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2461,
+   "sha256": "cf183d9bb9df61513c56cc824eb8e421a56c11bbe6fc0c8353e5f0d5921afdbe"
+  }
+ ]
+}

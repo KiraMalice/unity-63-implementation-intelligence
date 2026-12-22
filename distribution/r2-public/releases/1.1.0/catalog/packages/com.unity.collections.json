@@ -1,0 +1,57 @@
+{
+ "package_id": "com.unity.collections",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "2.7.1"
+ ],
+ "file_count": 6,
+ "categories": {
+  "api-metadata": 2,
+  "implementation-reference": 1,
+  "package-dossier": 3
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collections_2.7.1__Unity.Collections.LowLevel.ILSupport.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collections_2.7.1__Unity.Collections.LowLevel.ILSupport.jsonl",
+   "category": "api-metadata",
+   "size": 2793,
+   "sha256": "d74a68de233e645e09f1f12fdde1f85935e2ee571a6cad6a05aac5a3372184c5"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.collections_2.7.1.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.collections_2.7.1.jsonl",
+   "category": "api-metadata",
+   "size": 2793,
+   "sha256": "d74a68de233e645e09f1f12fdde1f85935e2ee571a6cad6a05aac5a3372184c5"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.collections/2.7.1/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.collections/2.7.1/ANALYSIS.md",
+   "category": "implementation-reference",
+   "size": 4105,
+   "sha256": "0cec4191790f92f114be53464d780d35da81ab430fca43bfd95da34e60d2419e"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 6165,
+   "sha256": "3c79124b22a86da1095152b615fac4c87449952c38710c7f19c59a4b5e114437"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1_cache/DEEPENING.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1_cache/DEEPENING.md",
+   "category": "package-dossier",
+   "size": 2230,
+   "sha256": "ed2da28fe72a20e4c14da197620dea287f5e21de54bbb0764e3a30e7e5243226"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 1208,
+   "sha256": "548a690197be86d887cacdb2151e79bfb81dfae1fd975d22211dc47849066629"
+  }
+ ]
+}

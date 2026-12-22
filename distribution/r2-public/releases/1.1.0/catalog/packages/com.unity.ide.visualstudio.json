@@ -1,0 +1,27 @@
+{
+ "package_id": "com.unity.ide.visualstudio",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "2.0.26"
+ ],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.visualstudio@2.0.26_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.visualstudio@2.0.26_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 4722,
+   "sha256": "14e063ecc259205cbd35145939d86f35fcbc7635974c21b19874bd1baf34151c"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.visualstudio@2.0.26_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.visualstudio@2.0.26_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 2390,
+   "sha256": "895022a78ef0d6a642912e10b80f4a235972f90395c40da0f3183356de4d41c5"
+  }
+ ]
+}
