@@ -1,0 +1,27 @@
+{
+ "package_id": "com.unity.modules.uielements",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.0.0"
+ ],
+ "file_count": 2,
+ "categories": {
+  "package-dossier": 2
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.uielements_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.uielements_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2406,
+   "sha256": "0ab89da0d6b229bdb901ee05ad8aded6a3726f53047c9821cc112ca39d1e99d9"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.uielements@1.0.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.uielements@1.0.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2441,
+   "sha256": "3f823b6390e8addb6f4e89feb1c810cc686f979eb428b51196dc2fa474dbdb8e"
+  }
+ ]
+}

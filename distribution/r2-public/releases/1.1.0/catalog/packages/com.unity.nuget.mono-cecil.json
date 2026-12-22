@@ -1,0 +1,78 @@
+{
+ "package_id": "com.unity.nuget.mono-cecil",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.11.6"
+ ],
+ "file_count": 9,
+ "categories": {
+  "api-metadata": 5,
+  "implementation-reference": 1,
+  "package-dossier": 3
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.Mdb.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.Mdb.jsonl",
+   "category": "api-metadata",
+   "size": 14558,
+   "sha256": "6b5f93fc165fa34fd9ff890cfb5636697a59095ae81981e65238a0668806b5d3"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.Pdb.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.Pdb.jsonl",
+   "category": "api-metadata",
+   "size": 90851,
+   "sha256": "2dedde82e22948428d1f04920f4c773fcff818792dff2ed7b5eb5caa09eccc8d"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.Rocks.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.Rocks.jsonl",
+   "category": "api-metadata",
+   "size": 7978,
+   "sha256": "62ece3415b75d340b6536aaab43a294e59a48c98aaba2a4f2831ea726ca43c55"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.jsonl",
+   "category": "api-metadata",
+   "size": 137554,
+   "sha256": "b59300e702e822ce26f6a82c425a80909ec3b11e8dd5fef76cfc8dfaa871c254"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6.jsonl",
+   "category": "api-metadata",
+   "size": 250941,
+   "sha256": "312f669e41eabf613f64d0a6d72395ba0dfe6545bc9f4f41c30484e5902b6bac"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.nuget.mono-cecil/1.11.6/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.nuget.mono-cecil/1.11.6/ANALYSIS.md",
+   "category": "implementation-reference",
+   "size": 2905,
+   "sha256": "1dfffff8d7548503e4119bbc425b0b632a038b1ce09a3d9b40fbd35fd57d5937"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 3236,
+   "sha256": "f01ead3ba41a9a5c61a4bd659d1e7afa0a603d919f95550a46bb01025ce19190"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6_cache/DEEPENING.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6_cache/DEEPENING.md",
+   "category": "package-dossier",
+   "size": 1178,
+   "sha256": "0e332930ea194e653073af97f4c8a12b0c1d148b0137c28cdb1fd22aa79df433"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ]
+}

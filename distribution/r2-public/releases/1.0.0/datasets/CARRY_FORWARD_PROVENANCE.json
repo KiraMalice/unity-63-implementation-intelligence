@@ -1,0 +1,17 @@
+{
+ "run_id": "final-impl-intel-20261222-034528",
+ "timestamp": "2026-12-22T05:07:43Z",
+ "policy": "Accepted v2 provenance and rights decisions remain authoritative; carried forward byte-identical unless new independently validated evidence appears. None found in Phases 0-10.",
+ "sources": [
+  {
+   "path": "C:\\Users\\Jeanne\\Documents\\Unity Projects\\Package Extraction Project\\Unity_6_3_Upstream_Source_Reconciliation_v2\\RIGHTS_REVALIDATION_v2.csv",
+   "sha256": "603f2c9cd42ad38245ebce11253ed774971f10c9c9564d25c12d397187653146",
+   "copied_to": "C:\\Users\\Jeanne\\Documents\\Unity Projects\\Package Extraction Project\\Unity_6_3_Final_Implementation_Intelligence\\OUTPUTS\\LICENSING_AND_PROVENANCE\\RIGHTS_REVALIDATION_FINAL.csv"
+  },
+  {
+   "path": "C:\\Users\\Jeanne\\Documents\\Unity Projects\\Package Extraction Project\\Unity_6_3_Upstream_Source_Reconciliation_v2\\LEGAL_REVIEW_QUEUE_v2.csv",
+   "sha256": "0a6f08ea83bbaa194d474fbb4a94f3332dd5c44b117423eef26633c69c64cebc",
+   "copied_to": "C:\\Users\\Jeanne\\Documents\\Unity Projects\\Package Extraction Project\\Unity_6_3_Final_Implementation_Intelligence\\OUTPUTS\\LICENSING_AND_PROVENANCE\\LEGAL_REVIEW_QUEUE.csv"
+  }
+ ]
+}

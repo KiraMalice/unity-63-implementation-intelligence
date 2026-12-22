@@ -1,0 +1,18 @@
+{
+ "package_id": "com.unity.modules.uielementsnative",
+ "unity_version": "6000.3.28f1",
+ "versions": [],
+ "file_count": 1,
+ "categories": {
+  "package-dossier": 1
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.uielementsnative_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.uielementsnative_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2430,
+   "sha256": "78bc34d4adf8ba13c095fb40f948bbe0142a04e9170e150b1837524f4016bc03"
+  }
+ ]
+}

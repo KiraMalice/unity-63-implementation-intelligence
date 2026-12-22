@@ -1,0 +1,155 @@
+{
+ "package_id": "com.unity.ai.assistant",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "2.23.0-pre.2"
+ ],
+ "file_count": 20,
+ "categories": {
+  "api-metadata": 16,
+  "implementation-reference": 1,
+  "package-dossier": 3
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__AiEditorToolsSdk.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__AiEditorToolsSdk.jsonl",
+   "category": "api-metadata",
+   "size": 139381,
+   "sha256": "6b13693f767bef72e70e43a9bb8d291ecfaefff3e00ef075bbf06665383b9bf3"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Google.Protobuf_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Google.Protobuf_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 171380,
+   "sha256": "00dfad193fa35a50c407a7dd54026e034ceadf2a40646bfd3e83bdd2839bfa8b"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Markdig_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Markdig_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 169842,
+   "sha256": "3f77a009437b45b106de8e3f68295d752f6e80f0cefe27bb78b78b4abaf3745d"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.Bcl.AsyncInterfaces_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.Bcl.AsyncInterfaces_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 17497,
+   "sha256": "33c419d94222b4244cb9f0dee6677f3041855a545f662c00f4ebb06c2af93ab9"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.Bcl.HashCode_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.Bcl.HashCode_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 2775,
+   "sha256": "165531ca7c001373f5c6bd70981c40d4ce683d188805e6ae2c1ce2b264058e2d"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.Bcl.Memory_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.Bcl.Memory_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 28012,
+   "sha256": "946c7b7827fdd571634376c0749faa536d121106cef37e1674721b72d1e16adb"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.CodeAnalysis.CSharp_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.CodeAnalysis.CSharp_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 2496142,
+   "sha256": "344d43b9422f7eb611ab6ef86826f32018e914c5cf3bfcdf5afa885d4758ac46"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.CodeAnalysis_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.CodeAnalysis_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 1886900,
+   "sha256": "866d933b10b0ff74f9559487fdd414b5b3b8f5e29249741fedb495ee9ea7dc8b"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.ML.Tokenizers_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.ML.Tokenizers_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 58328,
+   "sha256": "b7bb1aed39039125014e938b8bdf3fb3db7ea352282c6f371f476ec0b072ec94"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Collections.Immutable_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Collections.Immutable_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 114377,
+   "sha256": "a01809930a7cdd7d5628dfa90a0d9d3b1f211edef141acae6ee89a26384d80a3"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Reflection.Metadata_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Reflection.Metadata_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 252026,
+   "sha256": "64b5a77658c71e244c94883aca634407fcfb193da5cd7d41c78c49300ca0b31a"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Runtime.CompilerServices.Unsafe_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Runtime.CompilerServices.Unsafe_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 2518,
+   "sha256": "9c0eb1b76cc35452a52904fdeb990d7e9501d94789932368eebb35a1bcb0c925"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Text.Encodings.Web_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Text.Encodings.Web_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 33279,
+   "sha256": "e9af8a53eb89e46c3f961b6b76f9f71815c15813be869916a40677d2fd7fb81e"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Text.Json_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Text.Json_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 165366,
+   "sha256": "88e250d82c45d36bd3fd82f09eefb4314b94cb714b04b678c978f771986795c3"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Threading.Tasks.Extensions_AIA.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Threading.Tasks.Extensions_AIA.jsonl",
+   "category": "api-metadata",
+   "size": 12095,
+   "sha256": "9e0c1bb7d83ab74accc95b233ebb6b040f595db5557a22ee230146f781672b44"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2.jsonl",
+   "category": "api-metadata",
+   "size": 5549918,
+   "sha256": "dc2067d770bb25a50fd13ad2483abf420658e7500668205376e2ebe278e6d712"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.ai.assistant/2.23.0-pre.2/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.ai.assistant/2.23.0-pre.2/ANALYSIS.md",
+   "category": "implementation-reference",
+   "size": 9252,
+   "sha256": "3966de146c9a3034615b50e7dcd0bf8fd2305b57fea439275ece2192f7f301f5"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 21622,
+   "sha256": "f48fb9557d04d6a7bb9b1393f869d2aeaa5c992a3d01a08e9f6d570dbbdb69a6"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2_cache/DEEPENING.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2_cache/DEEPENING.md",
+   "category": "package-dossier",
+   "size": 4473,
+   "sha256": "a3c7c805ff20a87636d937fd34635a60e7ba515992a10a55e05ff86359fef08c"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 124388,
+   "sha256": "621316c209ae254f3d5ec277a57da53ef36df7d59bf87fd6a56b14cd632e8635"
+  }
+ ]
+}

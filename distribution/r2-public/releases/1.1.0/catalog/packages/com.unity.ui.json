@@ -1,0 +1,18 @@
+{
+ "package_id": "com.unity.ui",
+ "unity_version": "6000.3.28f1",
+ "versions": [],
+ "file_count": 1,
+ "categories": {
+  "package-dossier": 1
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ui_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ui_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2175,
+   "sha256": "0941294622cf00fb049f88663fedb09caece389f728ddf44b74b1a71cdf10469"
+  }
+ ]
+}

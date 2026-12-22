@@ -1,0 +1,41 @@
+{
+ "package_id": "com.unity.test-framework",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "1.6.0"
+ ],
+ "file_count": 4,
+ "categories": {
+  "package-dossier": 4
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework_builtin/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework_builtin/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 2339,
+   "sha256": "c941f0e69a0554a5991f9e96c284c59f19d4006ff6c00701b2914550a244bb59"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework_builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework_builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework@1.6.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework@1.6.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 7185,
+   "sha256": "a7ee45ec15f3976f66b86289de3a33d5fc8b09631ca8ba4a89dd6587efd83c26"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework@1.6.0_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework@1.6.0_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 7342,
+   "sha256": "537b8623a29c7f935aef47111a9f6367cc141036827cb49283500fcd3f945e33"
+  }
+ ]
+}

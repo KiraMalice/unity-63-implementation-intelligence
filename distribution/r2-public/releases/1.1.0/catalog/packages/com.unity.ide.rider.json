@@ -1,0 +1,57 @@
+{
+ "package_id": "com.unity.ide.rider",
+ "unity_version": "6000.3.28f1",
+ "versions": [
+  "3.1.0"
+ ],
+ "file_count": 6,
+ "categories": {
+  "api-metadata": 2,
+  "implementation-reference": 1,
+  "package-dossier": 3
+ },
+ "files": [
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ide.rider_3.1.0__JetBrains.Rider.PathLocator.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ide.rider_3.1.0__JetBrains.Rider.PathLocator.jsonl",
+   "category": "api-metadata",
+   "size": 8095,
+   "sha256": "46d2f88060aafc783b81c397b070ac64da3a6143c18455b993a6b08ea653d092"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.ide.rider_3.1.0.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.ide.rider_3.1.0.jsonl",
+   "category": "api-metadata",
+   "size": 8095,
+   "sha256": "46d2f88060aafc783b81c397b070ac64da3a6143c18455b993a6b08ea653d092"
+  },
+  {
+   "path": "releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.ide.rider/3.1.0/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.ide.rider/3.1.0/ANALYSIS.md",
+   "category": "implementation-reference",
+   "size": 3834,
+   "sha256": "b5eb9e0d966bdbb709b361ec129cca8949f4285dd8b7a34ba3e3abfe943cb622"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0_cache/ANALYSIS.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0_cache/ANALYSIS.md",
+   "category": "package-dossier",
+   "size": 3925,
+   "sha256": "02de836f1ed27a69a89d417f2feafb0d139a85bdb6235699478aca13f25943f5"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0_cache/DEEPENING.md",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0_cache/DEEPENING.md",
+   "category": "package-dossier",
+   "size": 1859,
+   "sha256": "50013dec1b96045299ba9c346ce1ddbafcc7cb7d5dec45f7e22e5bdbf04085a5"
+  },
+  {
+   "path": "releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "url": "https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0_cache/SOURCE_SCAN_EVIDENCE.jsonl",
+   "category": "package-dossier",
+   "size": 1750,
+   "sha256": "fedfb0c5ccb046bf8c4e11a29bcb2a0ba985f947cf123bc74156542b51d1af6f"
+  }
+ ]
+}

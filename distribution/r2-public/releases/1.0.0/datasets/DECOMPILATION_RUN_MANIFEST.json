@@ -1,0 +1,28 @@
+{
+ "run_id": "final-impl-intel-20261222-034528",
+ "timestamp": "2026-12-22T04:19:31Z",
+ "phase": "phase2B_decompilation_gate",
+ "status": "complete_zero_eligible",
+ "counts": {
+  "eligible": 0,
+  "prohibited_or_restricted": 64,
+  "unresolved": 25,
+  "permitted_local_analysis_only": 1,
+  "not_eligible_other": 0,
+  "total_rows": 90,
+  "decompiled": 0,
+  "skipped_source_available": 0,
+  "failed": 0,
+  "not_applicable": 0
+ },
+ "scope_denominator_note": "90 managed-assembly scope rows in baseline binary inventory; every row carries a recorded eligibility decision.",
+ "outputs": {
+  "DECOMPILATION_ELIGIBILITY.csv": "f19ece204bfd2cfbc4d5be8296510be262cc476c6af381259893bd94cd012f07",
+  "DECOMPILATION_ALLOWLIST.csv": "a447f69a5871112a437dda08f406cd20e48c6a6f139875a4a3b8a52eadcd7683",
+  "DECOMPILATION_TOOLCHAIN.json": "8ccc78d095de6bffbb7736b6e5647bc056ef4c32e3eadea6efb33b71dd67599d"
+ },
+ "inputs": {
+  "DECOMPILATION_REVIEW_MATRIX.csv": "e49592aea294c311f25a259767a82db35ba61619c80e124f247e3ec46fcd4767"
+ },
+ "baseline_immutable": true
+}
