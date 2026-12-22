@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.shaderanalysis",
+  "versions": [],
+  "file_count": 2,
+  "total_bytes": 2268,
+  "categories": {
+    "package-dossier": 2
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.shaderanalysis#builtin/ANALYSIS.md",
+      "git_blob_sha1": "7e01d6afc71f7df2986fea26f4b902f8b8a792e2",
+      "size_bytes": 2268,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.shaderanalysis#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.shaderanalysis#builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.shaderanalysis#builtin/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

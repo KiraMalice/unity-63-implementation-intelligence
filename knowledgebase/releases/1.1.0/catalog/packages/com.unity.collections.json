@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.collections",
+  "versions": [
+    "2.7.1"
+  ],
+  "file_count": 6,
+  "total_bytes": 19099,
+  "categories": {
+    "api-metadata": 2,
+    "implementation-reference": 1,
+    "package-dossier": 3
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collections_2.7.1__Unity.Collections.LowLevel.ILSupport.jsonl",
+      "git_blob_sha1": "03ff78a13feef2ddb8ad7600f7720a84718366d4",
+      "size_bytes": 2793,
+      "category": "api-metadata",
+      "package_version": "2.7.1",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.collections_2.7.1.jsonl",
+      "git_blob_sha1": "03ff78a13feef2ddb8ad7600f7720a84718366d4",
+      "size_bytes": 2793,
+      "category": "api-metadata",
+      "package_version": "2.7.1",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.collections/2.7.1/ANALYSIS.md",
+      "git_blob_sha1": "728d8616d9da92c81f5e546cb4b2d8a57ddc2546",
+      "size_bytes": 4053,
+      "category": "implementation-reference",
+      "package_version": null,
+      "provenance": "implementation reference records",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1#cache/ANALYSIS.md",
+      "git_blob_sha1": "7edcfad1e16c36756f381671d2ae729f9c81935e",
+      "size_bytes": 6058,
+      "category": "package-dossier",
+      "package_version": "2.7.1",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1#cache/DEEPENING.md",
+      "git_blob_sha1": "6edecaaf6af6b12f8dcdd808de6c14cff18b94c0",
+      "size_bytes": 2196,
+      "category": "package-dossier",
+      "package_version": "2.7.1",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1#cache/DEEPENING.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "46d7884775ad071895ae06646ddc0c04ae933a2d",
+      "size_bytes": 1206,
+      "category": "package-dossier",
+      "package_version": "2.7.1",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.collections@2.7.1#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

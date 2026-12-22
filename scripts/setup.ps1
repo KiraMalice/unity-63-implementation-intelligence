@@ -1,20 +1,16 @@
-# Setup for a receiving computer (Windows).
-# Downloads and verifies the current evidence bundle using Python standard-library tools.
+# Validate the GitHub knowledge base on Windows. No external bundle download is needed.
 param(
-    [string]$Dest = "$PSScriptRoot\..\evidence",
-    [string]$Manifest = "$PSScriptRoot\..\manifest\bundle-manifest.json"
+    [switch]$SkipVerification
 )
 $ErrorActionPreference = "Stop"
 $repo = (Resolve-Path "$PSScriptRoot\..").Path
 $py = Get-Command python -ErrorAction SilentlyContinue
 if (-not $py) { $py = Get-Command python3 -ErrorAction SilentlyContinue }
-if (-not $py) { Write-Error "Python 3 not found. Install Python 3.8+ and retry."; exit 1 }
+if (-not $py) { Write-Error "Python 3.8+ not found."; exit 1 }
 
-& $py.Source "$repo\tools\download_bundle.py" --manifest $Manifest --dest $Dest
-if ($LASTEXITCODE -ne 0) { Write-Error "Download failed."; exit $LASTEXITCODE }
-
-& $py.Source "$repo\tools\verify_bundle.py" --manifest $Manifest --dest $Dest
-if ($LASTEXITCODE -ne 0) { Write-Error "Verification failed."; exit $LASTEXITCODE }
-
-Write-Host "Bundle ready at $Dest."
-Write-Host "Search it with: python tools\search_knowledgebase.py --root $Dest\releases\1.1.0 --query <terms>"
+if (-not $SkipVerification) {
+    & $py.Source "$repo\tools\verify_knowledgebase.py"
+    if ($LASTEXITCODE -ne 0) { Write-Error "Knowledge-base verification failed."; exit $LASTEXITCODE }
+}
+Write-Host "Unity 6.3 Implementation Intelligence is ready at $repo\knowledgebase"
+Write-Host "Search: python tools\search_knowledgebase.py --query <terms>"

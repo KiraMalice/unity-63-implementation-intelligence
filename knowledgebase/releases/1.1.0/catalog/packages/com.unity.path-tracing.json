@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.path-tracing",
+  "versions": [],
+  "file_count": 2,
+  "total_bytes": 2278,
+  "categories": {
+    "package-dossier": 2
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.path-tracing#builtin/ANALYSIS.md",
+      "git_blob_sha1": "eec195e44fc0ceb00de5490ddf53402ae6fd5ddf",
+      "size_bytes": 2278,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.path-tracing#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.path-tracing#builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.path-tracing#builtin/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

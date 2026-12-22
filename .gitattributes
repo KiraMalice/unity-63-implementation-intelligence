@@ -1,7 +1,6 @@
-# Preserve versioned evidence object bytes on future commits.
-# This does not repair historical line-ending or path differences in v1.1.0.
-/01_R2_PUBLIC/releases/** -text
-/01_R2_PUBLIC/channels/** text eol=lf
+# Keep evidence objects byte-stable in Git. Do not rewrite line endings in committed evidence.
+/knowledgebase/releases/** -text
+/knowledgebase/channels/** text eol=lf
 /manifest/** text eol=lf
 /docs/** text eol=lf
 /tools/** text eol=lf

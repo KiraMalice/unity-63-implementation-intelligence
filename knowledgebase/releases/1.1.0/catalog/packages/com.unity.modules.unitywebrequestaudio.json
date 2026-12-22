@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.modules.unitywebrequestaudio",
+  "versions": [
+    "1.0.0"
+  ],
+  "file_count": 2,
+  "total_bytes": 4851,
+  "categories": {
+    "package-dossier": 2
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.unitywebrequestaudio#builtin/ANALYSIS.md",
+      "git_blob_sha1": "79b25b2d161480a4d45a4155a12c4388bf0415da",
+      "size_bytes": 2408,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.unitywebrequestaudio#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.unitywebrequestaudio@1.0.0#cache/ANALYSIS.md",
+      "git_blob_sha1": "a513e495578a37d4328a2667ab2bd28ecb04f885",
+      "size_bytes": 2443,
+      "category": "package-dossier",
+      "package_version": "1.0.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.modules.unitywebrequestaudio@1.0.0#cache/ANALYSIS.md"
+    }
+  ]
+}

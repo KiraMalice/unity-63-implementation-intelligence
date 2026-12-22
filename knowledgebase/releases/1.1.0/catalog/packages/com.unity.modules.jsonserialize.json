@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.modules.jsonserialize",
+  "versions": [
+    "1.0.0"
+  ],
+  "file_count": 2,
+  "total_bytes": 4781,
+  "categories": {
+    "package-dossier": 2
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.jsonserialize#builtin/ANALYSIS.md",
+      "git_blob_sha1": "17d48ab8f9fae8fad495f41e120baa32d1868aeb",
+      "size_bytes": 2373,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.jsonserialize#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.jsonserialize@1.0.0#cache/ANALYSIS.md",
+      "git_blob_sha1": "6be5e8df7e3607957f52b0c281883806b421d5a2",
+      "size_bytes": 2408,
+      "category": "package-dossier",
+      "package_version": "1.0.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.modules.jsonserialize@1.0.0#cache/ANALYSIS.md"
+    }
+  ]
+}

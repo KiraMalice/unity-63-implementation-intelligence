@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.dt.app-ui",
+  "versions": [
+    "2.2.4"
+  ],
+  "file_count": 9,
+  "total_bytes": 392466,
+  "categories": {
+    "api-metadata": 5,
+    "implementation-reference": 1,
+    "package-dossier": 3
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__EnumToLowerCase.jsonl",
+      "git_blob_sha1": "7a309e894c96d2e75c39bc176f9bbe0610d95211",
+      "size_bytes": 5697,
+      "category": "api-metadata",
+      "package_version": "2.2.4",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__MVVMSourceGenerators.jsonl",
+      "git_blob_sha1": "b41a431d3d1b913b047e9f64a385878aa9babd14",
+      "size_bytes": 8907,
+      "category": "api-metadata",
+      "package_version": "2.2.4",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__Markdig.jsonl",
+      "git_blob_sha1": "27a0f5884f6bcf85569059e4573196c356da0c2b",
+      "size_bytes": 164481,
+      "category": "api-metadata",
+      "package_version": "2.2.4",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.dt.app-ui_2.2.4__UxmlCloneTreeGenerator.jsonl",
+      "git_blob_sha1": "853cf0a4ef2b6d65c74b32770f88e163fd381d89",
+      "size_bytes": 4391,
+      "category": "api-metadata",
+      "package_version": "2.2.4",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.dt.app-ui_2.2.4.jsonl",
+      "git_blob_sha1": "d48ac20d340249e586eca8943b047a500788291f",
+      "size_bytes": 183476,
+      "category": "api-metadata",
+      "package_version": "2.2.4",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.dt.app-ui/2.2.4/ANALYSIS.md",
+      "git_blob_sha1": "0a9bb4a8b5d7de447969f257884428c2561d0438",
+      "size_bytes": 6562,
+      "category": "implementation-reference",
+      "package_version": null,
+      "provenance": "implementation reference records",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4#cache/ANALYSIS.md",
+      "git_blob_sha1": "af094a204291ddca3d780afa2301531c652030a9",
+      "size_bytes": 9733,
+      "category": "package-dossier",
+      "package_version": "2.2.4",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4#cache/DEEPENING.md",
+      "git_blob_sha1": "7c72551f4ae0d204aaaec697492bf7a2ee12b210",
+      "size_bytes": 1764,
+      "category": "package-dossier",
+      "package_version": "2.2.4",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4#cache/DEEPENING.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "5a5b7e52a56eb255b04097b9e678adbbf449a13a",
+      "size_bytes": 7455,
+      "category": "package-dossier",
+      "package_version": "2.2.4",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.dt.app-ui@2.2.4#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

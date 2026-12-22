@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.render-pipelines.universal",
+  "versions": [
+    "17.3.0"
+  ],
+  "file_count": 4,
+  "total_bytes": 74400,
+  "categories": {
+    "package-dossier": 4
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.render-pipelines.universal#builtin/ANALYSIS.md",
+      "git_blob_sha1": "2672c0783b86de70aa53596181a6ae659352b9be",
+      "size_bytes": 2356,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.render-pipelines.universal#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.render-pipelines.universal#builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.render-pipelines.universal#builtin/SOURCE_SCAN_EVIDENCE.jsonl"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.render-pipelines.universal@17.3.0#cache/ANALYSIS.md",
+      "git_blob_sha1": "6b678dd9656ff680005f690a276f2e83f6f96602",
+      "size_bytes": 15996,
+      "category": "package-dossier",
+      "package_version": "17.3.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.render-pipelines.universal@17.3.0#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.render-pipelines.universal@17.3.0#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "ca4d491d2253bf7572de4694e932426313b37781",
+      "size_bytes": 56048,
+      "category": "package-dossier",
+      "package_version": "17.3.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.render-pipelines.universal@17.3.0#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

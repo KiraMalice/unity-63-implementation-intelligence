@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.modules.umbra",
+  "versions": [
+    "1.0.0"
+  ],
+  "file_count": 2,
+  "total_bytes": 4701,
+  "categories": {
+    "package-dossier": 2
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.umbra#builtin/ANALYSIS.md",
+      "git_blob_sha1": "cbca38658477688f45c161ece4f615e70307e518",
+      "size_bytes": 2333,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.umbra#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.umbra@1.0.0#cache/ANALYSIS.md",
+      "git_blob_sha1": "def9f87895135d833523c670bd649881de9a2869",
+      "size_bytes": 2368,
+      "category": "package-dossier",
+      "package_version": "1.0.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.modules.umbra@1.0.0#cache/ANALYSIS.md"
+    }
+  ]
+}

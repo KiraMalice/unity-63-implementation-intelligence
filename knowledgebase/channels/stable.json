@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "manifest": "knowledgebase/releases/1.1.0/manifest.json",
+  "entry_point": "knowledgebase/releases/1.1.0/LLM_ENTRY_POINT.md",
+  "package_index": "knowledgebase/releases/1.1.0/catalog/packages/index.json",
+  "released_at": "2026-12-22",
+  "status": "stable"
+}

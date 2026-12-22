@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.ext.nunit",
+  "versions": [
+    "2.0.5"
+  ],
+  "file_count": 6,
+  "total_bytes": 763914,
+  "categories": {
+    "api-metadata": 2,
+    "implementation-reference": 1,
+    "package-dossier": 3
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ext.nunit_2.0.5__nunit.framework.jsonl",
+      "git_blob_sha1": "38e23962bf569ca731214d682fa74c7a12b46a1a",
+      "size_bytes": 377572,
+      "category": "api-metadata",
+      "package_version": "2.0.5",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.ext.nunit_2.0.5.jsonl",
+      "git_blob_sha1": "38e23962bf569ca731214d682fa74c7a12b46a1a",
+      "size_bytes": 377572,
+      "category": "api-metadata",
+      "package_version": "2.0.5",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.ext.nunit/2.0.5/ANALYSIS.md",
+      "git_blob_sha1": "574141a929b64f8ff8e8b3e5f3503ea098c41c90",
+      "size_bytes": 2703,
+      "category": "implementation-reference",
+      "package_version": null,
+      "provenance": "implementation reference records",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit#builtin/ANALYSIS.md",
+      "git_blob_sha1": "b065a9b3e6dea6d03798040f0f99b59209b63ff7",
+      "size_bytes": 2470,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit@2.0.5#cache/ANALYSIS.md",
+      "git_blob_sha1": "44c4f5314985876b21e60bd90ce84194953aae5a",
+      "size_bytes": 2603,
+      "category": "package-dossier",
+      "package_version": "2.0.5",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit@2.0.5#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit@2.0.5#cache/DEEPENING.md",
+      "git_blob_sha1": "ffa636ff66d0fe002e4c6c8bbdcb32e7b78c86f4",
+      "size_bytes": 994,
+      "category": "package-dossier",
+      "package_version": "2.0.5",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ext.nunit@2.0.5#cache/DEEPENING.md"
+    }
+  ]
+}

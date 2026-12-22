@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "repository": "KiraMalice/unity-63-implementation-intelligence",
+  "package_count": 92,
+  "packages": {
+    "com.unity.ai.assistant": {
+      "file_count": 20,
+      "total_bytes": 11259058,
+      "versions": [
+        "2.23.0-pre.2"
+      ],
+      "categories": {
+        "api-metadata": 16,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.ai.assistant.json"
+    },
+    "com.unity.ai.inference": {
+      "file_count": 7,
+      "total_bytes": 409238,
+      "versions": [
+        "2.6.1"
+      ],
+      "categories": {
+        "api-metadata": 3,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.ai.inference.json"
+    },
+    "com.unity.burst": {
+      "file_count": 41,
+      "total_bytes": 3643053,
+      "versions": [
+        "1.8.31"
+      ],
+      "categories": {
+        "api-metadata": 37,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.burst.json"
+    },
+    "com.unity.collab-proxy": {
+      "file_count": 12,
+      "total_bytes": 5445617,
+      "versions": [
+        "2.14.0"
+      ],
+      "categories": {
+        "api-metadata": 8,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.collab-proxy.json"
+    },
+    "com.unity.collections": {
+      "file_count": 6,
+      "total_bytes": 19099,
+      "versions": [
+        "2.7.1"
+      ],
+      "categories": {
+        "api-metadata": 2,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.collections.json"
+    },
+    "com.unity.dt.app-ui": {
+      "file_count": 9,
+      "total_bytes": 392466,
+      "versions": [
+        "2.2.4"
+      ],
+      "categories": {
+        "api-metadata": 5,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.dt.app-ui.json"
+    },
+    "com.unity.ext.nunit": {
+      "file_count": 6,
+      "total_bytes": 763914,
+      "versions": [
+        "2.0.5"
+      ],
+      "categories": {
+        "api-metadata": 2,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.ext.nunit.json"
+    },
+    "com.unity.ide.rider": {
+      "file_count": 6,
+      "total_bytes": 27400,
+      "versions": [
+        "3.1.0"
+      ],
+      "categories": {
+        "api-metadata": 2,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.ide.rider.json"
+    },
+    "com.unity.nuget.mono-cecil": {
+      "file_count": 9,
+      "total_bytes": 509067,
+      "versions": [
+        "1.11.6"
+      ],
+      "categories": {
+        "api-metadata": 5,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.nuget.mono-cecil.json"
+    },
+    "com.unity.nuget.newtonsoft-json": {
+      "file_count": 5,
+      "total_bytes": 865162,
+      "versions": [
+        "3.2.2"
+      ],
+      "categories": {
+        "api-metadata": 2,
+        "implementation-reference": 1,
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.nuget.newtonsoft-json.json"
+    },
+    "com.unity.pipeline": {
+      "file_count": 11,
+      "total_bytes": 5482994,
+      "versions": [
+        "1.2.0"
+      ],
+      "categories": {
+        "api-metadata": 7,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.pipeline.json"
+    },
+    "com.unity.visualscripting": {
+      "file_count": 9,
+      "total_bytes": 526572,
+      "versions": [
+        "1.9.12"
+      ],
+      "categories": {
+        "api-metadata": 5,
+        "implementation-reference": 1,
+        "package-dossier": 3
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.visualscripting.json"
+    },
+    "com.unity.modules.accessibility": {
+      "file_count": 2,
+      "total_bytes": 4781,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.accessibility.json"
+    },
+    "com.unity.modules.adaptiveperformance": {
+      "file_count": 2,
+      "total_bytes": 4841,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.adaptiveperformance.json"
+    },
+    "com.unity.modules.ai": {
+      "file_count": 2,
+      "total_bytes": 4671,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.ai.json"
+    },
+    "com.unity.modules.androidjni": {
+      "file_count": 2,
+      "total_bytes": 4751,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.androidjni.json"
+    },
+    "com.unity.modules.animation": {
+      "file_count": 2,
+      "total_bytes": 4741,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.animation.json"
+    },
+    "com.unity.modules.assetbundle": {
+      "file_count": 2,
+      "total_bytes": 4761,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.assetbundle.json"
+    },
+    "com.unity.modules.audio": {
+      "file_count": 2,
+      "total_bytes": 4701,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.audio.json"
+    },
+    "com.unity.modules.cloth": {
+      "file_count": 2,
+      "total_bytes": 4701,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.cloth.json"
+    },
+    "com.unity.modules.director": {
+      "file_count": 2,
+      "total_bytes": 4731,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.director.json"
+    },
+    "com.unity.modules.hierarchycore": {
+      "file_count": 2,
+      "total_bytes": 4781,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.hierarchycore.json"
+    },
+    "com.unity.modules.imageconversion": {
+      "file_count": 2,
+      "total_bytes": 4801,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.imageconversion.json"
+    },
+    "com.unity.modules.imgui": {
+      "file_count": 2,
+      "total_bytes": 4701,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.imgui.json"
+    },
+    "com.unity.modules.jsonserialize": {
+      "file_count": 2,
+      "total_bytes": 4781,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.jsonserialize.json"
+    },
+    "com.unity.modules.particlesystem": {
+      "file_count": 2,
+      "total_bytes": 4791,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.particlesystem.json"
+    },
+    "com.unity.modules.physics": {
+      "file_count": 2,
+      "total_bytes": 4721,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.physics.json"
+    },
+    "com.unity.modules.physics2d": {
+      "file_count": 2,
+      "total_bytes": 4741,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.physics2d.json"
+    },
+    "com.unity.modules.screencapture": {
+      "file_count": 2,
+      "total_bytes": 4781,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.screencapture.json"
+    },
+    "com.unity.modules.subsystems": {
+      "file_count": 2,
+      "total_bytes": 4751,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.subsystems.json"
+    },
+    "com.unity.modules.terrain": {
+      "file_count": 2,
+      "total_bytes": 4721,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.terrain.json"
+    },
+    "com.unity.modules.terrainphysics": {
+      "file_count": 2,
+      "total_bytes": 4791,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.terrainphysics.json"
+    },
+    "com.unity.modules.tilemap": {
+      "file_count": 2,
+      "total_bytes": 4721,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.tilemap.json"
+    },
+    "com.unity.modules.ui": {
+      "file_count": 2,
+      "total_bytes": 4671,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.ui.json"
+    },
+    "com.unity.modules.uielements": {
+      "file_count": 2,
+      "total_bytes": 4751,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.uielements.json"
+    },
+    "com.unity.modules.umbra": {
+      "file_count": 2,
+      "total_bytes": 4701,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.umbra.json"
+    },
+    "com.unity.modules.unityanalytics": {
+      "file_count": 2,
+      "total_bytes": 4791,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.unityanalytics.json"
+    },
+    "com.unity.modules.unitywebrequest": {
+      "file_count": 2,
+      "total_bytes": 4801,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.unitywebrequest.json"
+    },
+    "com.unity.modules.unitywebrequestassetbundle": {
+      "file_count": 2,
+      "total_bytes": 4911,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.unitywebrequestassetbundle.json"
+    },
+    "com.unity.modules.unitywebrequestaudio": {
+      "file_count": 2,
+      "total_bytes": 4851,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.unitywebrequestaudio.json"
+    },
+    "com.unity.modules.unitywebrequesttexture": {
+      "file_count": 2,
+      "total_bytes": 4871,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.unitywebrequesttexture.json"
+    },
+    "com.unity.modules.unitywebrequestwww": {
+      "file_count": 2,
+      "total_bytes": 4831,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.unitywebrequestwww.json"
+    },
+    "com.unity.modules.vectorgraphics": {
+      "file_count": 2,
+      "total_bytes": 4791,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.vectorgraphics.json"
+    },
+    "com.unity.modules.vehicles": {
+      "file_count": 2,
+      "total_bytes": 4731,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.vehicles.json"
+    },
+    "com.unity.modules.video": {
+      "file_count": 2,
+      "total_bytes": 4701,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.video.json"
+    },
+    "com.unity.modules.vr": {
+      "file_count": 2,
+      "total_bytes": 4671,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.vr.json"
+    },
+    "com.unity.modules.wind": {
+      "file_count": 2,
+      "total_bytes": 4691,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.wind.json"
+    },
+    "com.unity.modules.xr": {
+      "file_count": 2,
+      "total_bytes": 4671,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.xr.json"
+    },
+    "com.unity.2d.sprite": {
+      "file_count": 4,
+      "total_bytes": 23322,
+      "versions": [
+        "1.0.0"
+      ],
+      "categories": {
+        "package-dossier": 4
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.2d.sprite.json"
+    },
+    "com.unity.2d.tilemap": {
+      "file_count": 2,
+      "total_bytes": 2269,
+      "versions": [],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.2d.tilemap.json"
+    },
+    "com.unity.adaptiveperformance": {
+      "file_count": 2,
+      "total_bytes": 2315,
+      "versions": [],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.adaptiveperformance.json"
+    },
+    "com.unity.adaptiveperformance.google.android": {
+      "file_count": 2,
+      "total_bytes": 2387,
+      "versions": [],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.adaptiveperformance.google.android.json"
+    },
+    "com.unity.ai.navigation": {
+      "file_count": 2,
+      "total_bytes": 20775,
+      "versions": [
+        "2.0.16"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.ai.navigation.json"
+    },
+    "com.unity.feature.2d": {
+      "file_count": 1,
+      "total_bytes": 2457,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.feature.2d.json"
+    },
+    "com.unity.feature.ar": {
+      "file_count": 1,
+      "total_bytes": 2457,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.feature.ar.json"
+    },
+    "com.unity.feature.characters-animation": {
+      "file_count": 1,
+      "total_bytes": 2547,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.feature.characters-animation.json"
+    },
+    "com.unity.feature.cinematic": {
+      "file_count": 1,
+      "total_bytes": 2492,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.feature.cinematic.json"
+    },
+    "com.unity.feature.development": {
+      "file_count": 1,
+      "total_bytes": 2502,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.feature.development.json"
+    },
+    "com.unity.feature.ecs": {
+      "file_count": 1,
+      "total_bytes": 2462,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.feature.ecs.json"
+    },
+    "com.unity.feature.gameplay-storytelling": {
+      "file_count": 1,
+      "total_bytes": 2552,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.feature.gameplay-storytelling.json"
+    },
+    "com.unity.feature.mobile": {
+      "file_count": 1,
+      "total_bytes": 2477,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.feature.mobile.json"
+    },
+    "com.unity.feature.vr": {
+      "file_count": 1,
+      "total_bytes": 2457,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.feature.vr.json"
+    },
+    "com.unity.feature.worldbuilding": {
+      "file_count": 1,
+      "total_bytes": 2512,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.feature.worldbuilding.json"
+    },
+    "com.unity.ide.visualstudio": {
+      "file_count": 2,
+      "total_bytes": 7013,
+      "versions": [
+        "2.0.26"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.ide.visualstudio.json"
+    },
+    "com.unity.inputsystem": {
+      "file_count": 2,
+      "total_bytes": 50583,
+      "versions": [
+        "1.20.1"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.inputsystem.json"
+    },
+    "com.unity.mathematics": {
+      "file_count": 2,
+      "total_bytes": 3154,
+      "versions": [
+        "1.3.3"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.mathematics.json"
+    },
+    "com.unity.modules.amd": {
+      "file_count": 1,
+      "total_bytes": 2317,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.amd.json"
+    },
+    "com.unity.modules.hierarchy": {
+      "file_count": 1,
+      "total_bytes": 2347,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.hierarchy.json"
+    },
+    "com.unity.modules.nvidia": {
+      "file_count": 1,
+      "total_bytes": 2332,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.nvidia.json"
+    },
+    "com.unity.modules.uielementsnative": {
+      "file_count": 1,
+      "total_bytes": 2382,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.modules.uielementsnative.json"
+    },
+    "com.unity.multiplayer.center": {
+      "file_count": 4,
+      "total_bytes": 11633,
+      "versions": [
+        "1.0.1"
+      ],
+      "categories": {
+        "package-dossier": 4
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.multiplayer.center.json"
+    },
+    "com.unity.package-manager-ui": {
+      "file_count": 1,
+      "total_bytes": 2207,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.package-manager-ui.json"
+    },
+    "com.unity.path-tracing": {
+      "file_count": 2,
+      "total_bytes": 2278,
+      "versions": [],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.path-tracing.json"
+    },
+    "com.unity.render-pipelines.core": {
+      "file_count": 4,
+      "total_bytes": 70950,
+      "versions": [
+        "17.3.0"
+      ],
+      "categories": {
+        "package-dossier": 4
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.render-pipelines.core.json"
+    },
+    "com.unity.render-pipelines.high-definition": {
+      "file_count": 2,
+      "total_bytes": 2389,
+      "versions": [],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.render-pipelines.high-definition.json"
+    },
+    "com.unity.render-pipelines.high-definition-config": {
+      "file_count": 2,
+      "total_bytes": 2414,
+      "versions": [],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.render-pipelines.high-definition-config.json"
+    },
+    "com.unity.render-pipelines.universal": {
+      "file_count": 4,
+      "total_bytes": 74400,
+      "versions": [
+        "17.3.0"
+      ],
+      "categories": {
+        "package-dossier": 4
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.render-pipelines.universal.json"
+    },
+    "com.unity.render-pipelines.universal-config": {
+      "file_count": 4,
+      "total_bytes": 5525,
+      "versions": [
+        "17.0.3"
+      ],
+      "categories": {
+        "package-dossier": 4
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.render-pipelines.universal-config.json"
+    },
+    "com.unity.rendering.denoising": {
+      "file_count": 2,
+      "total_bytes": 2311,
+      "versions": [],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.rendering.denoising.json"
+    },
+    "com.unity.searcher": {
+      "file_count": 2,
+      "total_bytes": 3115,
+      "versions": [
+        "4.9.5"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.searcher.json"
+    },
+    "com.unity.sentis": {
+      "file_count": 1,
+      "total_bytes": 2147,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.sentis.json"
+    },
+    "com.unity.shaderanalysis": {
+      "file_count": 2,
+      "total_bytes": 2268,
+      "versions": [],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.shaderanalysis.json"
+    },
+    "com.unity.shadergraph": {
+      "file_count": 4,
+      "total_bytes": 22724,
+      "versions": [
+        "17.3.0"
+      ],
+      "categories": {
+        "package-dossier": 4
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.shadergraph.json"
+    },
+    "com.unity.test-framework": {
+      "file_count": 4,
+      "total_bytes": 16682,
+      "versions": [
+        "1.6.0"
+      ],
+      "categories": {
+        "package-dossier": 4
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.test-framework.json"
+    },
+    "com.unity.test-framework.performance": {
+      "file_count": 2,
+      "total_bytes": 8182,
+      "versions": [
+        "3.5.0"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.test-framework.performance.json"
+    },
+    "com.unity.textmeshpro": {
+      "file_count": 1,
+      "total_bytes": 2172,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.textmeshpro.json"
+    },
+    "com.unity.timeline": {
+      "file_count": 2,
+      "total_bytes": 24483,
+      "versions": [
+        "1.8.13"
+      ],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.timeline.json"
+    },
+    "com.unity.ugui": {
+      "file_count": 4,
+      "total_bytes": 80779,
+      "versions": [
+        "2.0.0"
+      ],
+      "categories": {
+        "package-dossier": 4
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.ugui.json"
+    },
+    "com.unity.ui": {
+      "file_count": 1,
+      "total_bytes": 2127,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.ui.json"
+    },
+    "com.unity.ui.builder": {
+      "file_count": 1,
+      "total_bytes": 2167,
+      "versions": [],
+      "categories": {
+        "package-dossier": 1
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.ui.builder.json"
+    },
+    "com.unity.ui.test-framework": {
+      "file_count": 2,
+      "total_bytes": 2304,
+      "versions": [],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.ui.test-framework.json"
+    },
+    "com.unity.visualeffectgraph": {
+      "file_count": 2,
+      "total_bytes": 2312,
+      "versions": [],
+      "categories": {
+        "package-dossier": 2
+      },
+      "catalogue_path": "knowledgebase/releases/1.1.0/catalog/packages/com.unity.visualeffectgraph.json"
+    }
+  }
+}

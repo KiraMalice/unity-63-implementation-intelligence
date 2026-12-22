@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.ide.rider",
+  "versions": [
+    "3.1.0"
+  ],
+  "file_count": 6,
+  "total_bytes": 27400,
+  "categories": {
+    "api-metadata": 2,
+    "implementation-reference": 1,
+    "package-dossier": 3
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ide.rider_3.1.0__JetBrains.Rider.PathLocator.jsonl",
+      "git_blob_sha1": "9a12699eb1df2c0117ce03be55a927e9e30a71ef",
+      "size_bytes": 8095,
+      "category": "api-metadata",
+      "package_version": "3.1.0",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Attribution required",
+      "rights_note": "publication_decision=include-with-notices; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.ide.rider_3.1.0.jsonl",
+      "git_blob_sha1": "9a12699eb1df2c0117ce03be55a927e9e30a71ef",
+      "size_bytes": 8095,
+      "category": "api-metadata",
+      "package_version": "3.1.0",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Attribution required",
+      "rights_note": "publication_decision=include-with-notices; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.ide.rider/3.1.0/ANALYSIS.md",
+      "git_blob_sha1": "904ff308b11f86a79cb6f2a3819b4de06d29f1f6",
+      "size_bytes": 3782,
+      "category": "implementation-reference",
+      "package_version": null,
+      "provenance": "implementation reference records",
+      "rights_classification": "Attribution required",
+      "rights_note": "publication_decision=include-with-notices; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0#cache/ANALYSIS.md",
+      "git_blob_sha1": "beee696a92ac5186af13d528cc7ae9b756337a14",
+      "size_bytes": 3853,
+      "category": "package-dossier",
+      "package_version": "3.1.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Attribution required",
+      "rights_note": "publication_decision=include-with-notices; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0#cache/DEEPENING.md",
+      "git_blob_sha1": "e71ad58aacf275432c4a7d9fd50e7839c539c769",
+      "size_bytes": 1828,
+      "category": "package-dossier",
+      "package_version": "3.1.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Attribution required",
+      "rights_note": "publication_decision=include-with-notices; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0#cache/DEEPENING.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "26589b530c814d95cd7fd8f518de61664ee9483b",
+      "size_bytes": 1747,
+      "category": "package-dossier",
+      "package_version": "3.1.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Attribution required",
+      "rights_note": "publication_decision=include-with-notices; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ide.rider@3.1.0#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

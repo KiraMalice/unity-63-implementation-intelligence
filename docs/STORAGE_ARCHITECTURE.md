@@ -1,44 +1,57 @@
 # STORAGE ARCHITECTURE
 
-## Logical layout
+## Canonical layout
 
-    Notion — project-level human knowledge and narrative documentation
-      |
-    GitHub (private) — LLM navigation, retrieval utilities, release records,
-      and the v1.1.0 reading mirror under 01_R2_PUBLIC/
-      |
-    Cloudflare R2 — immutable public object distribution and upstream
-      SHA-256 verification source
-      |
-    Receiving LLM or local coding agent — route, retrieve, inspect, cite
+```text
+GitHub: KiraMalice/unity-63-implementation-intelligence (private)
+  |
+  +-- knowledgebase/
+  |     +-- channels/stable.json
+  |     +-- releases/1.1.0/
+  |           +-- manifest.json
+  |           +-- catalog/
+  |           +-- evidence/
+  |
+  +-- AGENTS.md, llms.txt, README.md
+  +-- docs/, tools/, scripts/
+  |
+Receiving LLM or local coding agent
+  -> package index
+  -> package catalogue
+  -> targeted evidence file
+  -> provenance/rights check
+  -> answer
+```
 
 ## Current release
 
-- Version: 1.1.0
+- Release: 1.1.0
 - Target Unity Editor: 6000.3.28f1
-- Evidence objects: 1,065
+- Evidence files: 1,065
 - Package catalogues: 92
-- Upstream manifest evidence bytes: 55,157,642
-- Public R2 endpoint: https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev
+- File bytes in GitHub tree: 55,085,547
+- Canonical repository: `KiraMalice/unity-63-implementation-intelligence`
 
-## Roles
+## Component roles
 
-- GitHub is the LLM-oriented navigation surface and checked-in reading mirror. The repository is private; connected agents need permission.
-- Cloudflare R2 holds the immutable public object release and is the source for SHA-256-verified downloads.
-- Notion remains the project-level human knowledge/documentation workspace.
-- A local clone provides offline access to the GitHub mirror and local search helper.
+- **GitHub** is the canonical machine-readable knowledge base and source of truth for repository paths, file contents, and Git object IDs.
+- **Notion** may continue to host human-facing project notes and documentation, but it is no longer required to retrieve the versioned evidence corpus.
+- **Local clone** provides an offline copy of the same versioned knowledge base and local retrieval tools.
 
-## Versioning
+No Cloudflare R2 bucket, endpoint, token, or object downloader is required for normal knowledge-base use.
 
-- Never overwrite a published releases/<version>/ directory.
-- Create a new version directory and regenerate manifests, catalogues, checksums, and entry point for future releases.
-- Keep manifest/latest.json and 01_R2_PUBLIC/channels/stable.json synchronized.
-- Never run destructive mirror or purge commands against either bucket.
+## Versioning rules
 
-## Integrity caveat
+- Never overwrite a published release directory under `knowledgebase/releases/<version>/`.
+- Add a new release directory and regenerate its manifest, package catalogues, master index, and entry point.
+- Update `knowledgebase/channels/stable.json` and `manifest/latest.json` only after release validation.
+- Preserve old releases for reproducibility.
+- Use normal Git commits; do not add Git LFS for the current corpus.
 
-The GitHub mirror is convenient for reading but not proven byte-identical to every R2 object. Manifest paths for names containing # may require source_path fallback; file-size differences were also found. Use the manifest-driven downloader and verifier when exact byte integrity matters.
+## Integrity
 
-## Credentials
+The manifest records Git blob object IDs and byte sizes. `tools/verify_knowledgebase.py` checks local files against those records. A Git blob SHA-1 is not a SHA-256 checksum; label it correctly.
 
-The public R2 endpoint needs no Cloudflare credentials for reads. Never commit tokens or private storage credentials. Do not make the private R2 bucket public as a shortcut.
+## Access
+
+The repository is private. Grant read access to any connected LLM identity or local machine that needs the corpus. Never put credentials in the repository. Rights classifications remain attached to evidence regardless of repository visibility.

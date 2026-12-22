@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.ai.assistant",
+  "versions": [
+    "2.23.0-pre.2"
+  ],
+  "file_count": 20,
+  "total_bytes": 11259058,
+  "categories": {
+    "api-metadata": 16,
+    "implementation-reference": 1,
+    "package-dossier": 3
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__AiEditorToolsSdk.jsonl",
+      "git_blob_sha1": "b25bdc8546e1e4f023914cbd61306d85078427e4",
+      "size_bytes": 139381,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Google.Protobuf_AIA.jsonl",
+      "git_blob_sha1": "bce013a3def4133b1cdf28bde68336b337a15704",
+      "size_bytes": 171380,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Markdig_AIA.jsonl",
+      "git_blob_sha1": "6b05ebe63e9954baadb26cbb62824c8b4e050e82",
+      "size_bytes": 169842,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.Bcl.AsyncInterfaces_AIA.jsonl",
+      "git_blob_sha1": "920c99e583bfdbbbba6d133aee4df1591f61ed39",
+      "size_bytes": 17497,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.Bcl.HashCode_AIA.jsonl",
+      "git_blob_sha1": "ed4c9c5899803c5132442de51d9cf80ef7b5f248",
+      "size_bytes": 2775,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.Bcl.Memory_AIA.jsonl",
+      "git_blob_sha1": "4482cb90f9b8293806ba1e0937d79233e8c08cf4",
+      "size_bytes": 28012,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.CodeAnalysis.CSharp_AIA.jsonl",
+      "git_blob_sha1": "bd3222d4ae4389697ff6572b4b74035a51b2ffde",
+      "size_bytes": 2496142,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.CodeAnalysis_AIA.jsonl",
+      "git_blob_sha1": "d19219acf9d8abd60b409fc115db61199d17eaaa",
+      "size_bytes": 1886900,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__Microsoft.ML.Tokenizers_AIA.jsonl",
+      "git_blob_sha1": "d1ec73c89e7b925d9c001305502a966ad9366159",
+      "size_bytes": 58328,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Collections.Immutable_AIA.jsonl",
+      "git_blob_sha1": "421865a00099b39e6175c8b802a050b69e4a5e23",
+      "size_bytes": 114377,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Reflection.Metadata_AIA.jsonl",
+      "git_blob_sha1": "42967822c3f42ceb370bdd746ad0fbb53949c33a",
+      "size_bytes": 252026,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Runtime.CompilerServices.Unsafe_AIA.jsonl",
+      "git_blob_sha1": "8239169715c9afb39d31ba524a6e51a2158f4aef",
+      "size_bytes": 2518,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Text.Encodings.Web_AIA.jsonl",
+      "git_blob_sha1": "19bae5436f689679efd2ff242c581b8d6509aecc",
+      "size_bytes": 33279,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Text.Json_AIA.jsonl",
+      "git_blob_sha1": "71b75054b8c669fb9ad67d419eda2d34831f44e9",
+      "size_bytes": 165366,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2__System.Threading.Tasks.Extensions_AIA.jsonl",
+      "git_blob_sha1": "546f68c69098994308a310a0cd6d1223935c5a8f",
+      "size_bytes": 12095,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.ai.assistant_2.23.0-pre.2.jsonl",
+      "git_blob_sha1": "5fbe9800ea6a47caf699b511f719ecd666dc5d19",
+      "size_bytes": 5549918,
+      "category": "api-metadata",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.ai.assistant/2.23.0-pre.2/ANALYSIS.md",
+      "git_blob_sha1": "ac80e99a7c4ecea7461fc030aa83b10b7888723a",
+      "size_bytes": 9184,
+      "category": "implementation-reference",
+      "package_version": null,
+      "provenance": "implementation reference records",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2#cache/ANALYSIS.md",
+      "git_blob_sha1": "b53d1536fa8247a237e0e32b934f39a00c9ea307",
+      "size_bytes": 21419,
+      "category": "package-dossier",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2#cache/DEEPENING.md",
+      "git_blob_sha1": "842b6ee5e6a65cd0223477dfca19bced156130e6",
+      "size_bytes": 4419,
+      "category": "package-dossier",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2#cache/DEEPENING.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "bca8e3e59784e830962939628f48f1251e361cea",
+      "size_bytes": 124200,
+      "category": "package-dossier",
+      "package_version": "2.23.0-pre.2",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ai.assistant@2.23.0-pre.2#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

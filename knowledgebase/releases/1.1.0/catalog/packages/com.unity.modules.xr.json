@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.modules.xr",
+  "versions": [
+    "1.0.0"
+  ],
+  "file_count": 2,
+  "total_bytes": 4671,
+  "categories": {
+    "package-dossier": 2
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.xr#builtin/ANALYSIS.md",
+      "git_blob_sha1": "6ddd4e38b54afba00ce9211d3ab1722e65e871f9",
+      "size_bytes": 2318,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/bi_com.unity.modules.xr#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.xr@1.0.0#cache/ANALYSIS.md",
+      "git_blob_sha1": "854d91c32e309deb8ea115f6635a4cee224214b8",
+      "size_bytes": 2353,
+      "category": "package-dossier",
+      "package_version": "1.0.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.modules.xr@1.0.0#cache/ANALYSIS.md"
+    }
+  ]
+}

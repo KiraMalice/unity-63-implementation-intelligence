@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.timeline",
+  "versions": [
+    "1.8.13"
+  ],
+  "file_count": 2,
+  "total_bytes": 24483,
+  "categories": {
+    "package-dossier": 2
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.timeline@1.8.13#cache/ANALYSIS.md",
+      "git_blob_sha1": "bc35d436daa7b5fb4b8c4484ca1b7c22a2248e1d",
+      "size_bytes": 9217,
+      "category": "package-dossier",
+      "package_version": "1.8.13",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.timeline@1.8.13#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.timeline@1.8.13#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "2e6a8da01fa415d5e5732c71c16404981cc6662d",
+      "size_bytes": 15266,
+      "category": "package-dossier",
+      "package_version": "1.8.13",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.timeline@1.8.13#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

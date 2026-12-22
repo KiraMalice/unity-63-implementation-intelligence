@@ -1,18 +1,21 @@
 # DATASET CATALOG
 
-Inventory snapshot: **2026-12-22**.
+Inventory snapshot: **2026-12-22**, GitHub release **1.1.0**.
 
 ## Corpus identity
 
 - Target Editor: Unity 6000.3.28f1.
-- Wider analysis scope: 93 package IDs / 138 scope records.
-- Published v1.1.0 package catalogues: 92.
-- Published v1.1.0 evidence files: 1,065.
-- Upstream evidence bytes: 55,157,642.
+- Wider analysis inventory: 93 package IDs / 138 scope records.
+- Published package catalogues: 92.
+- Published evidence files: 1,065.
+- Total bytes represented by the current GitHub evidence tree: 55,085,547.
+- Evidence categories: 16.
 
-The 93-package/138-scope inventory and 92 published catalogues are different counts; not every scope record necessarily has a v1.1.0 catalogue.
+The 93-package / 138-scope analysis inventory and the 92 published package catalogues are different counts. Not every wider analysis scope necessarily has a published package catalogue.
 
 ## v1.1.0 evidence categories
+
+The authoritative counts and file paths are in `knowledgebase/releases/1.1.0/catalog/master-index.json`. Category inventory:
 
 | Category | Files | Bytes |
 |---|---:|---:|
@@ -32,30 +35,32 @@ The 93-package/138-scope inventory and 92 published catalogues are different cou
 | Package dossier | 194 | 1,026,956 |
 | Retrieval index | 3 | 59,544 |
 | Validation | 2 | 6,589 |
-| **Total** | **1,065** | **55,157,642** |
 
-## Main paths below 01_R2_PUBLIC/releases/1.1.0/
+The numbers above retain the original release category accounting. The GitHub-native manifest records exact checked-in byte sizes per file; use that manifest for file-by-file size verification.
+
+## Main paths below `knowledgebase/releases/1.1.0/`
 
 | Path | Content |
 |---|---|
-| catalog/packages/index.json | Maps package IDs to per-package catalogues |
-| catalog/packages/<package-id>.json | File list, versions, categories, checksums for a package |
-| catalog/master-index.json | Master evidence inventory |
-| evidence/final_run/OUTPUTS/DOSSIERS/ | Package analysis, deepening notes, source-scan evidence |
-| evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/ | API records by package |
-| evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/ | API records by assembly |
-| evidence/final_run/OUTPUTS/CONSTRUCTION_RECIPES/ | Implementation procedures |
-| evidence/final_run/OUTPUTS/CROSS_PACKAGE_WORKFLOWS/ | Cross-package workflows |
-| evidence/final_run/OUTPUTS/LIVE_EDITOR_EXPERIMENTS/ | Recorded editor experiments |
-| evidence/final_run/OUTPUTS/BEHAVIOUR_EVIDENCE_INDEX.jsonl | Claim-to-evidence ledger |
-| evidence/final_run/OUTPUTS/UNKNOWN_AND_GAPS_REGISTER.csv | Explicit evidence gaps |
-| evidence/baseline/LICENSING_AND_PUBLICATION/ | Baseline rights and publication records |
-| manifest.json | Upstream release inventory and SHA-256 metadata |
+| `catalog/packages/index.json` | Maps package IDs to package catalogues |
+| `catalog/packages/<package-id>.json` | File list, versions, categories, Git blob IDs, rights, provenance |
+| `catalog/master-index.json` | Full evidence inventory grouped by category |
+| `catalog/evidence-types.json` | Evidence-type descriptions and mapped repository paths |
+| `evidence/final_run/OUTPUTS/DOSSIERS/` | Package analysis, deepening notes, source-scan evidence |
+| `evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/` | API records by package |
+| `evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/` | API records by assembly |
+| `evidence/final_run/OUTPUTS/CONSTRUCTION_RECIPES/` | Implementation procedures |
+| `evidence/final_run/OUTPUTS/CROSS_PACKAGE_WORKFLOWS/` | Cross-package workflows |
+| `evidence/final_run/OUTPUTS/LIVE_EDITOR_EXPERIMENTS/` | Recorded editor experiments |
+| `evidence/final_run/OUTPUTS/BEHAVIOUR_EVIDENCE_INDEX.jsonl` | Claim-to-evidence ledger |
+| `evidence/final_run/OUTPUTS/UNKNOWN_AND_GAPS_REGISTER.csv` | Explicit evidence gaps |
+| `evidence/baseline/LICENSING_AND_PUBLICATION/` | Rights and publication records |
+| `manifest.json` | GitHub-native release manifest with Git object IDs |
 
-## Not distributed here
+## Not included
 
-The originating environment also contains a verbatim Unity package-source archive (~3.95 GiB), working Unity projects, a source-discovery working tree, upstream reconciliation records, and Assembly Intelligence binaries (~140 MiB). These are not part of the v1.1.0 GitHub/R2 evidence release. Their absence here does not imply that the corresponding source does not exist.
+The originating environment also contains a verbatim Unity package-source archive (~3.95 GiB), working Unity projects, a source-discovery working tree, upstream reconciliation records, and Assembly Intelligence binaries (~140 MiB). These are not included in the current GitHub knowledge base. Their absence here does not imply the corresponding source does not exist.
 
-## Historical v1.0.0
+## Historical release
 
-v1.0.0 is retained as the earlier 36-file evidence bundle (~2.1 MiB). Use v1.1.0 for current retrieval.
+v1.0.0 is retained for historical context. Use v1.1.0 for current retrieval.

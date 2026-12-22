@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.collab-proxy",
+  "versions": [
+    "2.14.0"
+  ],
+  "file_count": 12,
+  "total_bytes": 5445617,
+  "categories": {
+    "api-metadata": 8,
+    "implementation-reference": 1,
+    "package-dossier": 3
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__Onigwrap.jsonl",
+      "git_blob_sha1": "78d3ae382493c595f3de90ea0f4a43964fbbc1d4",
+      "size_bytes": 5612,
+      "category": "api-metadata",
+      "package_version": "2.14.0",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__TextMateSharp.Grammars.jsonl",
+      "git_blob_sha1": "fe746e02549ed960293a3c17c3e22342eb82ae9f",
+      "size_bytes": 10336,
+      "category": "api-metadata",
+      "package_version": "2.14.0",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__TextMateSharp.jsonl",
+      "git_blob_sha1": "46e71c767eac4b59bc87896f792bde7209fdb887",
+      "size_bytes": 57174,
+      "category": "api-metadata",
+      "package_version": "2.14.0",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__Unity.Plastic.Antlr3.Runtime.jsonl",
+      "git_blob_sha1": "941ef5e9d6e5abf403be9fec5b0bf9808c557fa9",
+      "size_bytes": 49208,
+      "category": "api-metadata",
+      "package_version": "2.14.0",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__Unity.Plastic.Newtonsoft.Json.jsonl",
+      "git_blob_sha1": "2c256a86df5ac0b1058af92e423291a36cf3ae69",
+      "size_bytes": 234824,
+      "category": "api-metadata",
+      "package_version": "2.14.0",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__log4net.jsonl",
+      "git_blob_sha1": "1d23ab8ba8270e69e51c88e451d880269456865a",
+      "size_bytes": 130064,
+      "category": "api-metadata",
+      "package_version": "2.14.0",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.collab-proxy_2.14.0__unityplastic.jsonl",
+      "git_blob_sha1": "ea34e17dd8bfd9e9dc770c5cdfec59fffce3fbaa",
+      "size_bytes": 2224469,
+      "category": "api-metadata",
+      "package_version": "2.14.0",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.collab-proxy_2.14.0.jsonl",
+      "git_blob_sha1": "4dc7b115286102cea9606ee9ef404def2b38f867",
+      "size_bytes": 2711687,
+      "category": "api-metadata",
+      "package_version": "2.14.0",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.collab-proxy/2.14.0/ANALYSIS.md",
+      "git_blob_sha1": "8154d1508c20b061c4cf6fa1af362d591930f530",
+      "size_bytes": 6608,
+      "category": "implementation-reference",
+      "package_version": null,
+      "provenance": "implementation reference records",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0#cache/ANALYSIS.md",
+      "git_blob_sha1": "8b7b372415aba4db60dcbd655b84451912159f4f",
+      "size_bytes": 6230,
+      "category": "package-dossier",
+      "package_version": "2.14.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0#cache/DEEPENING.md",
+      "git_blob_sha1": "68e2c7fb22c6011a221150df22c840d830e1ed92",
+      "size_bytes": 2311,
+      "category": "package-dossier",
+      "package_version": "2.14.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0#cache/DEEPENING.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "ed18d87f009ecab4d907ef34d3d0fc664ba2b088",
+      "size_bytes": 7094,
+      "category": "package-dossier",
+      "package_version": "2.14.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.collab-proxy@2.14.0#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

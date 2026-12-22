@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.ugui",
+  "versions": [
+    "2.0.0"
+  ],
+  "file_count": 4,
+  "total_bytes": 80779,
+  "categories": {
+    "package-dossier": 4
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ugui#builtin/ANALYSIS.md",
+      "git_blob_sha1": "eeb5b9e3c8ffea6cb08baf045ecaa46f8be29c07",
+      "size_bytes": 2241,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ugui#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ugui#builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ugui#builtin/SOURCE_SCAN_EVIDENCE.jsonl"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ugui@2.0.0#cache/ANALYSIS.md",
+      "git_blob_sha1": "51c45620a963558c5a2c2892b340dbcdea82c52b",
+      "size_bytes": 13940,
+      "category": "package-dossier",
+      "package_version": "2.0.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ugui@2.0.0#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ugui@2.0.0#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "d38abeced6321fe0690dec36fbca7918047afc02",
+      "size_bytes": 64598,
+      "category": "package-dossier",
+      "package_version": "2.0.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ugui@2.0.0#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

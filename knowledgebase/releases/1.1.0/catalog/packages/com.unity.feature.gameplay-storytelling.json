@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.feature.gameplay-storytelling",
+  "versions": [],
+  "file_count": 1,
+  "total_bytes": 2552,
+  "categories": {
+    "package-dossier": 1
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.feature.gameplay-storytelling#builtin/ANALYSIS.md",
+      "git_blob_sha1": "7f47a0c2cb12a65fde0b50e551a16d738e81859b",
+      "size_bytes": 2552,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.feature.gameplay-storytelling#builtin/ANALYSIS.md"
+    }
+  ]
+}

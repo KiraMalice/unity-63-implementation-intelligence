@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.test-framework",
+  "versions": [
+    "1.6.0"
+  ],
+  "file_count": 4,
+  "total_bytes": 16682,
+  "categories": {
+    "package-dossier": 4
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework#builtin/ANALYSIS.md",
+      "git_blob_sha1": "89a6e2cd0ec2234649ef3a5e0864d7fd040d9d46",
+      "size_bytes": 2291,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.test-framework#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework#builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.test-framework#builtin/SOURCE_SCAN_EVIDENCE.jsonl"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework@1.6.0#cache/ANALYSIS.md",
+      "git_blob_sha1": "02f444b488c44a577ffb6f332b8c1f6dc86c6161",
+      "size_bytes": 7061,
+      "category": "package-dossier",
+      "package_version": "1.6.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.test-framework@1.6.0#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.test-framework@1.6.0#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "4922166110dc5f5b84e70ac78c6435e645197819",
+      "size_bytes": 7330,
+      "category": "package-dossier",
+      "package_version": "1.6.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.test-framework@1.6.0#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

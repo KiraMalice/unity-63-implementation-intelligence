@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.nuget.mono-cecil",
+  "versions": [
+    "1.11.6"
+  ],
+  "file_count": 9,
+  "total_bytes": 509067,
+  "categories": {
+    "api-metadata": 5,
+    "implementation-reference": 1,
+    "package-dossier": 3
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.Mdb.jsonl",
+      "git_blob_sha1": "7b67b395223a42442b2b716cd3fe28080c02b7c7",
+      "size_bytes": 14558,
+      "category": "api-metadata",
+      "package_version": "1.11.6",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.Pdb.jsonl",
+      "git_blob_sha1": "2c995d2b82520dff753d38d2680e34f64f140fe0",
+      "size_bytes": 90851,
+      "category": "api-metadata",
+      "package_version": "1.11.6",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.Rocks.jsonl",
+      "git_blob_sha1": "9c3e498a728c88ed864476a869a4d567aa9d7e22",
+      "size_bytes": 7978,
+      "category": "api-metadata",
+      "package_version": "1.11.6",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6__Mono.Cecil.jsonl",
+      "git_blob_sha1": "55ae72dcaf7b9ee31e63ce2361f6f901e982a7d8",
+      "size_bytes": 137554,
+      "category": "api-metadata",
+      "package_version": "1.11.6",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.nuget.mono-cecil_1.11.6.jsonl",
+      "git_blob_sha1": "c43fdadd204e96e8c3267615a0a269d40ce62645",
+      "size_bytes": 250941,
+      "category": "api-metadata",
+      "package_version": "1.11.6",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.nuget.mono-cecil/1.11.6/ANALYSIS.md",
+      "git_blob_sha1": "2d4c480196da1d13784da4dc1606a1d7e23b0324",
+      "size_bytes": 2850,
+      "category": "implementation-reference",
+      "package_version": null,
+      "provenance": "implementation reference records",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6#cache/ANALYSIS.md",
+      "git_blob_sha1": "0291882ef56c60cfd23702a0f362d91636e405ad",
+      "size_bytes": 3171,
+      "category": "package-dossier",
+      "package_version": "1.11.6",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6#cache/DEEPENING.md",
+      "git_blob_sha1": "d17103fc21348c7fe591697e3da4641406e743dc",
+      "size_bytes": 1164,
+      "category": "package-dossier",
+      "package_version": "1.11.6",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6#cache/DEEPENING.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "category": "package-dossier",
+      "package_version": "1.11.6",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.nuget.mono-cecil@1.11.6#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

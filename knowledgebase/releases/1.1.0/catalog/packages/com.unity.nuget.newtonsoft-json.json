@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.nuget.newtonsoft-json",
+  "versions": [
+    "3.2.2"
+  ],
+  "file_count": 5,
+  "total_bytes": 865162,
+  "categories": {
+    "api-metadata": 2,
+    "implementation-reference": 1,
+    "package-dossier": 2
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.nuget.newtonsoft-json_3.2.2__Newtonsoft.Json.jsonl",
+      "git_blob_sha1": "73c38a8ced7217c30de37bdc4d72c2fb5b4e91ad",
+      "size_bytes": 429333,
+      "category": "api-metadata",
+      "package_version": "3.2.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.nuget.newtonsoft-json_3.2.2.jsonl",
+      "git_blob_sha1": "73c38a8ced7217c30de37bdc4d72c2fb5b4e91ad",
+      "size_bytes": 429333,
+      "category": "api-metadata",
+      "package_version": "3.2.2",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.nuget.newtonsoft-json/3.2.2/ANALYSIS.md",
+      "git_blob_sha1": "3ca37def490b4e8d3c2241ba58d7afdd03553f7e",
+      "size_bytes": 2714,
+      "category": "implementation-reference",
+      "package_version": null,
+      "provenance": "implementation reference records",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.newtonsoft-json@3.2.2#cache/ANALYSIS.md",
+      "git_blob_sha1": "b9f5562137b8aa3e17f367db31ee9a51094b23b5",
+      "size_bytes": 2818,
+      "category": "package-dossier",
+      "package_version": "3.2.2",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.nuget.newtonsoft-json@3.2.2#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.nuget.newtonsoft-json@3.2.2#cache/DEEPENING.md",
+      "git_blob_sha1": "2d3b42f544a45c612c8ee5c40f22ab0f02e3be75",
+      "size_bytes": 964,
+      "category": "package-dossier",
+      "package_version": "3.2.2",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.nuget.newtonsoft-json@3.2.2#cache/DEEPENING.md"
+    }
+  ]
+}

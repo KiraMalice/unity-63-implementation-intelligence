@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.shadergraph",
+  "versions": [
+    "17.3.0"
+  ],
+  "file_count": 4,
+  "total_bytes": 22724,
+  "categories": {
+    "package-dossier": 4
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.shadergraph#builtin/ANALYSIS.md",
+      "git_blob_sha1": "5def8f7ee0f520087ae62ddc442635f98ac499b6",
+      "size_bytes": 2283,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.shadergraph#builtin/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.shadergraph#builtin/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.shadergraph#builtin/SOURCE_SCAN_EVIDENCE.jsonl"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.shadergraph@17.3.0#cache/ANALYSIS.md",
+      "git_blob_sha1": "50ac3b1ca89a99cc1f4ebe887ec2da052eecdb7f",
+      "size_bytes": 9623,
+      "category": "package-dossier",
+      "package_version": "17.3.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.shadergraph@17.3.0#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.shadergraph@17.3.0#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "7a871653d907d1d92f956f1187b093becd6fc625",
+      "size_bytes": 10818,
+      "category": "package-dossier",
+      "package_version": "17.3.0",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.shadergraph@17.3.0#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

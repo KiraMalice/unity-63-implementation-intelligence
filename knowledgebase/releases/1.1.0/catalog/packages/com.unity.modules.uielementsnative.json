@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.modules.uielementsnative",
+  "versions": [],
+  "file_count": 1,
+  "total_bytes": 2382,
+  "categories": {
+    "package-dossier": 1
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.modules.uielementsnative#builtin/ANALYSIS.md",
+      "git_blob_sha1": "b873bc243cbced87f568cb02421bfebefe53a560",
+      "size_bytes": 2382,
+      "category": "package-dossier",
+      "package_version": null,
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Unclear",
+      "rights_note": "publication_decision=hold-for-review; hold_for_human_review=no (metadata-only publication permitted)",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.modules.uielementsnative#builtin/ANALYSIS.md"
+    }
+  ]
+}

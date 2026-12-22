@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.visualscripting",
+  "versions": [
+    "1.9.12"
+  ],
+  "file_count": 9,
+  "total_bytes": 526572,
+  "categories": {
+    "api-metadata": 5,
+    "implementation-reference": 1,
+    "package-dossier": 3
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.visualscripting_1.9.12__Unity.VisualScripting.Antlr3.Runtime.jsonl",
+      "git_blob_sha1": "be57f120822bfe2bfe04be295118e7ebd00f8b1a",
+      "size_bytes": 42365,
+      "category": "api-metadata",
+      "package_version": "1.9.12",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.visualscripting_1.9.12__Unity.VisualScripting.IonicZip.jsonl",
+      "git_blob_sha1": "3f784c5eb7119120f62a864a25963ab167f32ca5",
+      "size_bytes": 53393,
+      "category": "api-metadata",
+      "package_version": "1.9.12",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.visualscripting_1.9.12__Unity.VisualScripting.TextureAssets.jsonl",
+      "git_blob_sha1": "6511a3684e9d99c3e1cf5562b301e6f3d6cfffaf",
+      "size_bytes": 764,
+      "category": "api-metadata",
+      "package_version": "1.9.12",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.visualscripting_1.9.12__Unity.VisualScripting.YamlDotNet.jsonl",
+      "git_blob_sha1": "5c1481a0f9664663d16298c44916cc146328f5b7",
+      "size_bytes": 138938,
+      "category": "api-metadata",
+      "package_version": "1.9.12",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.visualscripting_1.9.12.jsonl",
+      "git_blob_sha1": "0a77fa2d9073f50cf7377de4395fd6159d048818",
+      "size_bytes": 235460,
+      "category": "api-metadata",
+      "package_version": "1.9.12",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.visualscripting/1.9.12/ANALYSIS.md",
+      "git_blob_sha1": "78d5e810489564266133acd1d47f752b5f2c8dfb",
+      "size_bytes": 7058,
+      "category": "implementation-reference",
+      "package_version": null,
+      "provenance": "implementation reference records",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.visualscripting@1.9.12#cache/ANALYSIS.md",
+      "git_blob_sha1": "34e6283f9329602e66fdef66a08afd29af08780b",
+      "size_bytes": 15972,
+      "category": "package-dossier",
+      "package_version": "1.9.12",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.visualscripting@1.9.12#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.visualscripting@1.9.12#cache/DEEPENING.md",
+      "git_blob_sha1": "f91ece7a0844f20a25a6b2fee4d72076907d236a",
+      "size_bytes": 1757,
+      "category": "package-dossier",
+      "package_version": "1.9.12",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.visualscripting@1.9.12#cache/DEEPENING.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.visualscripting@1.9.12#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "e43eb2c386c84f8d57d155879dd54949bfb9fa9d",
+      "size_bytes": 30865,
+      "category": "package-dossier",
+      "package_version": "1.9.12",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.visualscripting@1.9.12#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

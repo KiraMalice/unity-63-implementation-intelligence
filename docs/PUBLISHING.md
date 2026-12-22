@@ -1,39 +1,44 @@
-# Publishing a future release (without modifying previous releases)
+# Publishing a future GitHub knowledge-base release
 
-Every release lives under its own immutable prefix `releases/<version>/` in the
-public bucket `unity-63-ii-public`. Publishing a new version never touches older
-prefixes.
+GitHub is the canonical storage and retrieval surface. Do not publish new evidence to an external object store as part of the standard release process.
 
-## Pipeline (the one used for v1.1.0)
+## Release layout
 
-1. Stage the evidence. Extract or collect the files under a staging directory,
-   preserving relative paths. Record an inventory (path, size, SHA-256, category,
-   package, provenance, rights). `scripts/build_release_manifest.py` consumes the
-   inventory plus the upload log and generates `manifest.json`,
-   `catalog/master-index.json`, `catalog/packages/index.json`,
-   `catalog/evidence-types.json`, per-package catalogues, `LLM_ENTRY_POINT.md`
-   and `SHA256SUMS`.
-2. Upload every evidence file individually:
-   `scripts/publish_individual_files.ps1 -EvidenceDir <dir> -Prefix releases/<version>/evidence`
-   (one R2 object per file; Content-Type per extension; immutable cache headers)
-3. Upload the generated metadata objects (manifest, catalogues, entry point,
-   SHA256SUMS) under `releases/<version>/`.
-4. Verify remotely (mandatory):
-   `python scripts/verify_remote_objects.py --manifest <local manifest.json> --out report.json --metadata-dir <release dir> --previous-manifest <previous manifest URL>`
-   Unauthenticated HEAD+GET for every object, streamed SHA-256, retries on
-   429/5xx. Exit code 0 only when everything passes.
-5. Small-class validation:
-   `python scripts/five_clients_test.py --manifest <manifest.json> --out five_clients_report.json`
-   `python scripts/discovery_test.py --manifest <manifest.json>`
-6. Only after full verification, repoint the mutable channel pointer:
-   `wrangler r2 object put unity-63-ii-public/channels/stable.json --remote --file <new stable.json> --content-type application/json --cache-control no-cache`
-7. Update `docs/RELEASE_HISTORY.md` and the Notion Final Release page.
+Each release is immutable:
 
-## Rules
+```text
+knowledgebase/
+  channels/stable.json
+  releases/<version>/
+    LLM_ENTRY_POINT.md
+    manifest.json
+    catalog/
+      master-index.json
+      evidence-types.json
+      packages/
+        index.json
+        <package-id>.json
+    evidence/
+      ...
+```
 
-- Never overwrite or delete objects under an older `releases/<version>/` prefix.
-- Never run destructive mirroring (rclone sync/purge) against these buckets.
-- Keep the private bucket non-public; publish copies only.
-- URL-unsafe characters in keys (notably `#`) must be normalized before upload
-  and the original path preserved in the manifest `source_path` field.
-- Every URL written into Notion or documentation must be tested before publication.
+## Release procedure
+
+1. Prepare the release directory locally. Preserve package-relative layout and all provenance and rights metadata.
+2. Generate one package catalogue per package ID, a package index, category/master index, evidence-type index, and the GitHub-native file manifest.
+3. Record each checked-in file's exact repository path, byte size, and Git blob object ID. Do not label a Git blob SHA-1 as a SHA-256 hash.
+4. Validate that every manifest path exists in the staged tree and that the blob ID and byte size match the file content.
+5. Run `python tools/verify_knowledgebase.py` after the files are committed or staged in a full local repository.
+6. Run the local search tests against representative package, API, construction, workflow, and rights queries.
+7. Commit the new immutable `knowledgebase/releases/<version>/` tree.
+8. Update `knowledgebase/channels/stable.json` and `manifest/latest.json` only after verification.
+9. Update `docs/RELEASE_HISTORY.md` and the root README if release scope or instructions changed.
+
+## Non-negotiable rules
+
+- Do not overwrite prior release directories.
+- Do not use Git LFS for the current metadata/evidence corpus unless a future asset genuinely exceeds ordinary Git suitability and the operator explicitly approves it.
+- Do not commit secrets or private tokens.
+- Do not remove or weaken record-level rights metadata.
+- Never claim a release is verified until the verifier passes.
+- Preserve an old release so prior citations and builds remain reproducible.

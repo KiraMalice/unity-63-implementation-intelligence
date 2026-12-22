@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.ide.visualstudio",
+  "versions": [
+    "2.0.26"
+  ],
+  "file_count": 2,
+  "total_bytes": 7013,
+  "categories": {
+    "package-dossier": 2
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.visualstudio@2.0.26#cache/ANALYSIS.md",
+      "git_blob_sha1": "d2c6d4f53120f58b83f360b7cc109d469b2647dc",
+      "size_bytes": 4627,
+      "category": "package-dossier",
+      "package_version": "2.0.26",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Attribution required",
+      "rights_note": "publication_decision=include-with-notices; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ide.visualstudio@2.0.26#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ide.visualstudio@2.0.26#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "f7b759d32fc1348e1bc25726c68a6f9957b92243",
+      "size_bytes": 2386,
+      "category": "package-dossier",
+      "package_version": "2.0.26",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Attribution required",
+      "rights_note": "publication_decision=include-with-notices; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ide.visualstudio@2.0.26#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}

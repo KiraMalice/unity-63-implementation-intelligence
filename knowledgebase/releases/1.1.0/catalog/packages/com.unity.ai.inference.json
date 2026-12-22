@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "release": "1.1.0",
+  "unity_version": "6000.3.28f1",
+  "package_id": "com.unity.ai.inference",
+  "versions": [
+    "2.6.1"
+  ],
+  "file_count": 7,
+  "total_bytes": 409238,
+  "categories": {
+    "api-metadata": 3,
+    "implementation-reference": 1,
+    "package-dossier": 3
+  },
+  "files": [
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.inference_2.6.1__Google.Protobuf_Packed.jsonl",
+      "git_blob_sha1": "f912faa9a107b9545bf42526b1a0ec3cce623e65",
+      "size_bytes": 185029,
+      "category": "api-metadata",
+      "package_version": "2.6.1",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/com.unity.ai.inference_2.6.1__SourceGenerators.jsonl",
+      "git_blob_sha1": "cae7716a1daf6eee717fa8bf3f26876d2eccb467",
+      "size_bytes": 7101,
+      "category": "api-metadata",
+      "package_version": "2.6.1",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/com.unity.ai.inference_2.6.1.jsonl",
+      "git_blob_sha1": "e4d14780a35ad3b53ed7df2a379729e4c15b71ae",
+      "size_bytes": 192130,
+      "category": "api-metadata",
+      "package_version": "2.6.1",
+      "provenance": "generated index over Unity 6.3 registry/package-cache extraction (extraction-tools)",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/baseline/IMPLEMENTATION_REFERENCE/com.unity.ai.inference/2.6.1/ANALYSIS.md",
+      "git_blob_sha1": "b51dced5d390efdedb841069d3e730ac8e574f00",
+      "size_bytes": 5707,
+      "category": "implementation-reference",
+      "package_version": null,
+      "provenance": "implementation reference records",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": null
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.inference@2.6.1#cache/ANALYSIS.md",
+      "git_blob_sha1": "cf191313aded64eac077570561d4a7f55ecda200",
+      "size_bytes": 8835,
+      "category": "package-dossier",
+      "package_version": "2.6.1",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ai.inference@2.6.1#cache/ANALYSIS.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.inference@2.6.1#cache/DEEPENING.md",
+      "git_blob_sha1": "efab9334d1bbbefab31fd7b7af36a24f07a02847",
+      "size_bytes": 2562,
+      "category": "package-dossier",
+      "package_version": "2.6.1",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ai.inference@2.6.1#cache/DEEPENING.md"
+    },
+    {
+      "path": "knowledgebase/releases/1.1.0/evidence/final_run/OUTPUTS/DOSSIERS/com.unity.ai.inference@2.6.1#cache/SOURCE_SCAN_EVIDENCE.jsonl",
+      "git_blob_sha1": "b6ef3b824ad4efc48eb5e18156a49a1b68a74079",
+      "size_bytes": 7874,
+      "category": "package-dossier",
+      "package_version": "2.6.1",
+      "provenance": "generated analysis, run final-impl-intel-20261222-034528",
+      "rights_classification": "Restricted",
+      "rights_note": "publication_decision=metadata-and-link-only; hold_for_human_review=YES",
+      "source_path": "final_run/OUTPUTS/DOSSIERS/com.unity.ai.inference@2.6.1#cache/SOURCE_SCAN_EVIDENCE.jsonl"
+    }
+  ]
+}
