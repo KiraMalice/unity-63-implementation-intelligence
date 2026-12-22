@@ -1,30 +1,30 @@
-# START_HERE
+# START HERE
 
-This repository bootstraps a receiving computer for the Unity 6.3 Implementation
-Intelligence evidence system. The knowledgebase itself lives in Notion; this
-repository and the Cloudflare R2 buckets carry the versioned, verifiable data.
+This repository distributes the Unity 6.3 Implementation Intelligence corpus for Unity Editor **6000.3.28f1**. Current release: **1.1.0**.
 
-## What you get
+## For an LLM
 
-| Component | Where | Notes |
-|---|---|---|
-| Evidence bundle (metadata + original docs) | R2 public bucket, versioned paths | download via tools/download_bundle.py |
-| Controlled datasets (analysis, dossiers, API index) | R2 private bucket | requires authenticated retrieval |
-| Retrieval tools | tools/ in this repo | Python 3.8+, standard library only |
-| Canonical documentation | Notion | linked from docs/PORTABLE_HANDOFF.md |
+Read AGENTS.md, llms.txt, docs/LLM_USAGE.md, 01_R2_PUBLIC/releases/1.1.0/LLM_ENTRY_POINT.md, and 01_R2_PUBLIC/releases/1.1.0/evidence/final_run/OUTPUTS/RETRIEVAL_SYSTEM/AGENT_ENTRY_POINT.md. Then route through catalog/packages/index.json, open one package catalogue, and retrieve only the relevant evidence files.
 
-## Receiving workflow
+The corpus is already checked in under 01_R2_PUBLIC/releases/1.1.0/. A separate download is not needed for ordinary reading.
 
-1. Clone this repository.
-2. Read docs/PORTABLE_HANDOFF.md.
-3. Run scripts/setup.ps1 or scripts/setup.sh.
-4. Verify: python tools/verify_bundle.py --manifest manifest/bundle-manifest.json --dest <dir>
-5. Search: python tools/search_evidence.py --root <dir> --query "<terms>"
+## For a local coding agent
 
-## Honest limits
+    git clone https://github.com/KiraMalice/unity-63-implementation-intelligence.git
+    cd unity-63-implementation-intelligence
+    python tools/search_knowledgebase.py --query "your Unity topic"
 
-- Public bundle contains metadata and original summaries only. Package source
-  is not redistributable while the legal review queue is open.
-- API metadata is not implementation source. Dossiers describe boundaries for
-  engine-backed packages; none claims recovered engine source.
-- See docs/RIGHTS_AND_PROVENANCE.md and the release notes for current status.
+Add --include-api for exact API metadata, or --package com.unity.inputsystem to narrow by package.
+
+## Exact download and verification
+
+The GitHub mirror is convenient for reading but is not byte-identical to every upstream R2 object. For SHA-256 verification, download and verify the upstream release:
+
+    python tools/download_bundle.py --manifest https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/manifest.json --dest evidence
+    python tools/verify_bundle.py --manifest https://pub-40db5db20a7848a4a92eb3b886be1349.r2.dev/releases/1.1.0/manifest.json --dest evidence
+
+## Scope and exclusions
+
+The release contains 1,065 evidence files and 92 package catalogues: dossiers, API metadata, provenance, implementation references, recipes, workflows, experiments, validation, and rights records. The verbatim Unity source archive (~3.95 GiB), working Unity projects, source-discovery tree, and Assembly Intelligence binaries are not included. API metadata is not full implementation source.
+
+The repository is private; connected agents need permission. Public R2 access does not grant a licence. Read docs/RIGHTS_AND_PROVENANCE.md before reuse or redistribution.

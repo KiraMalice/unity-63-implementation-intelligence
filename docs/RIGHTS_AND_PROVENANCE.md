@@ -1,32 +1,43 @@
-# RIGHTS_AND_PROVENANCE
+# RIGHTS AND PROVENANCE
 
-Summary of the rights framework. The authoritative sources are
-RIGHTS_REVALIDATION_FINAL.csv (138 scope records), LEGAL_REVIEW_QUEUE.csv (LRQ-001..018)
-and PUBLICATION_BOUNDARIES.md, all carried in this repo and in the evidence bundle.
+This is an operational summary, not a legal opinion. Inspect per-record rights metadata and current publication boundaries before reuse.
 
-## Classification (2026-12-22 re-inspection)
+## Scope and status (2026-12-22)
 
-- Restricted: 43 scope records ∫w^~)ﬁt metadata-and-link-only publication permitted
-- Unclear: 93 scope records ∫w^~)ﬁt hold-for-review beyond metadata; analysis stays local
-- Attribution required: 2 scope records ∫w^~)ﬁt include-with-notices only after human confirmation
-- Human legal review queue: 18 items, all OPEN (LRQ-001..LRQ-018)
+- Wider scope: 93 package IDs / 138 scope records.
+- Restricted: 43 scope records.
+- Unclear: 93 scope records.
+- Attribution required: 2 scope records.
+- Human legal review queue: LRQ-001 through LRQ-018; all 18 items remain OPEN in the release records.
 
-## Standing rules
+These are scope-record counts, not published package-catalogue counts. The v1.1.0 release contains 92 package catalogues.
 
-1. A matching version string is not byte-identity proof.
+## Core rules
+
+1. A matching version string is not proof of byte identity.
 2. Public availability is not a licence grant.
-3. A declared revision is not an independently verified upstream commit.
-4. Nothing derived from Unity package source or binaries is published publicly while
-   the legal review queue is open.
-5. Publishable anywhere: original explanations, safe metadata (package IDs, versions,
-   assembly names, type names), permitted links, non-infringing summaries.
-6. UnityCsReference is reference-only; no engine implementation source is claimed recovered.
+3. A declared upstream revision is not independently verified merely because it appears in metadata.
+4. Preserve rights_classification and rights_note from the manifest and linked rights matrices.
+5. Restricted or unclear records must not be treated as unrestricted source or implementation material. Follow the record's metadata-and-link-only or hold-for-review boundary.
+6. Any rights reclassification requires a human decision recorded in the authoritative rights records.
+7. UnityCsReference is reference material only; do not claim Unity engine implementation source was recovered from it.
 
-## What this means for distribution
+## Distribution boundaries
 
-- Public R2 bucket: metadata, original explanations, indexes of records+ßuÁ‚ùÁT the v1.0.0 bundle.
-- Private R2 bucket: controlled analysis material for credentialed retrieval.
-- Local-only: verbatim sources, archives, working trees.
-- Any change to a classification requires a human decision recorded in the rights CSVs.
+- The v1.1.0 public-read release is an operator-approved educational distribution. That decision does not reclassify restricted or unclear records, close the legal review queue, or grant downstream redistribution rights.
+- The GitHub repository contains a reading mirror. Its presence does not override record-level rights metadata.
+- The verbatim Unity package-source archive (~3.95 GiB), working Unity projects, source-discovery tree, and Assembly Intelligence binaries are not included in the public evidence release.
+- Do not publish or redistribute material beyond its recorded publication boundary.
 
-Classifications are workflow controls, not legal opinions.
+## Authoritative records
+
+Consult the current release under 01_R2_PUBLIC/releases/1.1.0/evidence/:
+
+- baseline/LICENSING_AND_PUBLICATION/COMPONENT_RIGHTS_MATRIX.csv
+- baseline/LICENSING_AND_PUBLICATION/PUBLICATION_ELIGIBILITY_MATRIX.csv
+- final_run/OUTPUTS/LICENSING_AND_PROVENANCE/RIGHTS_REVALIDATION_FINAL.csv
+- final_run/OUTPUTS/LICENSING_AND_PROVENANCE/RIGHTS_STATUS_SUMMARY.csv
+- final_run/OUTPUTS/LICENSING_AND_PROVENANCE/LEGAL_REVIEW_QUEUE.csv
+- final_run/OUTPUTS/LICENSING_AND_PROVENANCE/PUBLICATION_BOUNDARIES.md
+
+Classifications are workflow controls and provenance metadata, not legal conclusions.

@@ -1,27 +1,21 @@
-# RELEASE_NOTES"ιέyψ§yΤ v1.0.0 (2026-12-22)
+# RELEASE NOTES β€” Unity 6.3 Implementation Intelligence
 
-First distribution release of the Unity 6.3 Implementation Intelligence evidence bundle.
+## v1.1.0 β€” 2026-12-22 (current)
 
-## Contents
+Expanded the initial bundle into an individually addressable evidence release.
 
-- 36 files, ~2 MiB, all hashed with SHA-256 in manifest/bundle-manifest.json and SHA256SUMS
-- documentation/: FINAL_MASTER_REFERENCE, publication boundaries, validation report,
-  agent entry point, maintenance guide, decompilation limitations
-- datasets/: rights matrices and revalidation records (138 scope records), legal review queue
-  (18 open items), applicability/implementation indexes, workflow + extension-point catalogues,
-  behavioural evidence ledger, lifecycle map, namespace map, dependency graph, sequence diagrams
-- retrieval/: search_evidence.py, DOCUMENT_INDEX.csv, RETRIEVAL_VALIDATION.json
+- 1,065 evidence objects across 16 categories.
+- 92 package catalogues, a package index, and a master evidence catalogue.
+- Package dossiers, per-package and per-assembly API metadata, provenance, implementation references, construction recipes, cross-package workflows, experiments, sample/test evidence, validation, rights, and retrieval records.
+- Per-file upstream size and SHA-256 metadata in the release manifest.
+- LLM entry point with retrieval sequence, evidence distinctions, known omissions, and access guidance.
 
-## Download and verify
+Primary entry point: 01_R2_PUBLIC/releases/1.1.0/LLM_ENTRY_POINT.md.
 
-    python tools/download_bundle.py --manifest <manifest-url> --dest evidence
-    python tools/verify_bundle.py --manifest <manifest-url> --dest evidence
+## v1.0.0 β€” 2026-12-22 (historical)
 
-## Known limitations
+Initial 36-file bundle (~2.1 MiB) containing original documentation, rights and applicability datasets, workflow and extension-point catalogues, evidence ledgers, architecture maps, sequence diagrams, and a lexical retrieval index.
 
-- Package source is NOT included (rights-gated; human legal review open).
-- API signature partitions are NOT in the public bundle (private-bucket candidates).
-- Retrieval is lexical; paraphrase-only queries can miss (router table compensates).
-- Dossiers and recipes remain on the originating machine / private bucket.
+## Target and limitations
 
-Target Unity version: 6000.3.28f1. Answer for this version only.
+Target Unity Editor: 6000.3.28f1. The verbatim Unity package-source archive, working Unity projects, source-discovery tree, and Assembly Intelligence binaries are not included. API metadata is not complete implementation source. Preserve per-file rights and provenance metadata.

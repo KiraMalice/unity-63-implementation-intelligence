@@ -1,43 +1,61 @@
-# DATASET_CATALOG
+# DATASET CATALOG
 
-Actual inventory of the Unity 6.3 Implementation Intelligence corpus as of 2026-12-22.
-All counts below were re-inspected from the real directories, not copied from older reports.
+Inventory snapshot: **2026-12-22**.
 
 ## Corpus identity
 
-- Target: Unity Editor 6000.3.28f1 (rev 8f082d2fe476)
-- Scope: 93 package IDs / 138 scope records (63 PackageCache + 75 BuiltInPackages)
-- Dossiers: 138 (43 deep scans, 95 contract-level)
+- Target Editor: Unity 6000.3.28f1.
+- Wider analysis scope: 93 package IDs / 138 scope records.
+- Published v1.1.0 package catalogues: 92.
+- Published v1.1.0 evidence files: 1,065.
+- Upstream evidence bytes: 55,157,642.
 
-## Local dataset directories (originating machine)
+The 93-package/138-scope inventory and 92 published catalogues are different counts; not every scope record necessarily has a v1.1.0 catalogue.
 
-Root: C:\Users\Jeanne\Documents\Unity Projects\Package Extraction Project\
+## v1.1.0 evidence categories
 
-| Directory | Files | Size | What it is | Distribution |
-|---|---|---|---|---|
-| Unity_6_3_Final_Implementation_Intelligence | ~316 | small | canonical final deliverable: dossiers, ledgers, recipes, experiments, retrieval, licensing | private bucket / local |
-| Unity_6_3_Implementation_Intelligence | ~864 | ~85 MiB | baseline: API_INDEX (774 files, 48 MiB), provenance, samples, triage | private bucket / local |
-| Unity_6_3_Assembly_Intelligence | 164 | ~140 MiB | assembly inventories and analysis | local |
-| Unity_6_3_Source_Archive | ~136k | ~3.95 GiB | byte-for-byte copies of in-scope package files + integrity manifests | LOCAL ONLY (restricted) |
-| Unity_6_3_Upstream_Source_Reconciliation_v2 | ~3.4k | ~90 MiB | upstream reconciliation records | local |
-| Unity_6_3_Validation_Project | ~44k | ~2 GiB | isolated Unity validation project | local |
-| UNITY_SOURCE_DISCOVERY_WORKING | ~29k | ~2.4 GiB | source discovery working tree | local |
-| Package Extraction Project (Universal 3D) | ~53k | ~2.8 GiB | the Unity project used for extraction | local |
-| extraction-tools | 53 | ~70 MiB | deterministic extraction scripts | repo-eligible (scripts) |
+| Category | Files | Bytes |
+|---|---:|---:|
+| API metadata | 773 | 43,714,145 |
+| Type index | 1 | 6,918,502 |
+| Baseline documentation | 2 | 62,874 |
+| Implementation reference | 22 | 74,817 |
+| Licensing | 7 | 146,855 |
+| Provenance | 6 | 376,028 |
+| Samples and tests | 8 | 797,890 |
+| Run documentation | 7 | 32,839 |
+| Experimental evidence | 4 | 29,011 |
+| Architecture map | 7 | 280,678 |
+| Analysis ledger | 14 | 1,608,993 |
+| Construction recipe | 10 | 12,303 |
+| Cross-package reference | 5 | 9,618 |
+| Package dossier | 194 | 1,026,956 |
+| Retrieval index | 3 | 59,544 |
+| Validation | 2 | 6,589 |
+| **Total** | **1,065** | **55,157,642** |
 
-## v1.0.0 public evidence bundle (staged, 36 files, ~2 MiB)
+## Main paths below 01_R2_PUBLIC/releases/1.1.0/
 
-- documentation/: original explanations, master reference, publication boundaries, validation report
-- datasets/: rights matrices, applicability and implementation indexes, workflow and extension-point
-  catalogues, evidence ledgers, namespace map, architecture graphs, sequence diagrams, decompilation-gate records
-- retrieval/: search tool, document index, retrieval validation record
+| Path | Content |
+|---|---|
+| catalog/packages/index.json | Maps package IDs to per-package catalogues |
+| catalog/packages/<package-id>.json | File list, versions, categories, checksums for a package |
+| catalog/master-index.json | Master evidence inventory |
+| evidence/final_run/OUTPUTS/DOSSIERS/ | Package analysis, deepening notes, source-scan evidence |
+| evidence/baseline/API_INDEX/PACKAGE_PARTITIONS/ | API records by package |
+| evidence/baseline/API_INDEX/ASSEMBLY_PARTITIONS/ | API records by assembly |
+| evidence/final_run/OUTPUTS/CONSTRUCTION_RECIPES/ | Implementation procedures |
+| evidence/final_run/OUTPUTS/CROSS_PACKAGE_WORKFLOWS/ | Cross-package workflows |
+| evidence/final_run/OUTPUTS/LIVE_EDITOR_EXPERIMENTS/ | Recorded editor experiments |
+| evidence/final_run/OUTPUTS/BEHAVIOUR_EVIDENCE_INDEX.jsonl | Claim-to-evidence ledger |
+| evidence/final_run/OUTPUTS/UNKNOWN_AND_GAPS_REGISTER.csv | Explicit evidence gaps |
+| evidence/baseline/LICENSING_AND_PUBLICATION/ | Baseline rights and publication records |
+| manifest.json | Upstream release inventory and SHA-256 metadata |
 
-Excluded from public distribution (rights-gated, local or private only):
+## Not distributed here
 
-- Unity_6_3_Source_Archive (verbatim package sources)+ßuÁ‚ùÁT Restricted/Unclear; human legal review open
-- API_INDEX signature partitions ∫w^~)ﬁt contain derived API records; private-bucket candidates
-- dossiers, deepening docs, construction recipes, reference implementations"È›y¯ßy‘ analysis of restricted material
-- binary intelligence, decompiled output"È›y¯ßy‘ none exists (0 eligible), records stay local
+The originating environment also contains a verbatim Unity package-source archive (~3.95 GiB), working Unity projects, a source-discovery working tree, upstream reconciliation records, and Assembly Intelligence binaries (~140 MiB). These are not part of the v1.1.0 GitHub/R2 evidence release. Their absence here does not imply that the corresponding source does not exist.
 
-The authoritative per-file rights state lives in RIGHTS_REVALIDATION_FINAL.csv and
-RIGHTS_STATUS_SUMMARY.csv inside the bundle datasets/ folder.
+## Historical v1.0.0
+
+v1.0.0 is retained as the earlier 36-file evidence bundle (~2.1 MiB). Use v1.1.0 for current retrieval.
