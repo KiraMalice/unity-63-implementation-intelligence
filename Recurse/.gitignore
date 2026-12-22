@@ -1,0 +1,20 @@
+# Secrets and local config
+storage.json
+config/storage.json
+*.env
+.credentials
+
+# Local caches and build products
+__pycache__/
+*.pyc
+*.part
+Thumbs.db
+
+# Large local datasets never belong in Git
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.unitypackage
+*.dll
+*.exe

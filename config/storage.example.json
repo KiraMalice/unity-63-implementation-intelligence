@@ -1,0 +1,8 @@
+{
+  "note": "Copy to storage.json and fill in. Never commit the filled file. Prefer environment variables or the OS credential store for secrets; this file holds non-secret endpoints only.",
+  "r2_public_base_url": "PENDING - set after public bucket publication is approved",
+  "r2_public_bucket": "unity-63-ii-public",
+  "r2_private_bucket": "unity-63-ii-private",
+  "github_repo": "https://github.com/KiraMalice/unity-63-implementation-intelligence",
+  "rclone_remote_private": "r2private (configure with a narrowly scoped R2 API token)"
+}
