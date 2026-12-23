@@ -29,3 +29,7 @@ Retrieval: package index → one package catalogue → targeted evidence file �
 Local search: `python tools/search_knowledgebase.py --query "your query"`. Add `--include-api` for exact API metadata. Integrity check: `python tools/verify_knowledgebase.py`.
 
 The GitHub repository is private; connected agents need repository permission. The source archive and working projects described in the dataset inventory are not included. Preserve per-record rights metadata.
+
+Implementation-quality standards:
+- [API Evidence Card Standard](docs/API_EVIDENCE_CARD_STANDARD.md)
+- [Implementation Evidence & Verification Protocol](docs/IMPLEMENTATION_EVIDENCE_VERIFICATION_PROTOCOL.md)

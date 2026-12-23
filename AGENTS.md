@@ -64,3 +64,9 @@ Preserve each record's `rights_classification` and `rights_note`. Repository vis
 - State when evidence is missing, ambiguous, truncated, or metadata-only.
 - Do not invent implementation details from type names or signatures.
 - Fetch the minimum evidence set needed for a reliable answer.
+
+## Additional mandatory evidence contracts
+
+For consequential or unfamiliar API claims, apply [docs/API_EVIDENCE_CARD_STANDARD.md](docs/API_EVIDENCE_CARD_STANDARD.md). Record exact Unity/package version, symbol, assembly, primary source, source locator, evidence level, scope, what the evidence does not prove, validation artifacts and rights.
+
+For substantial implementation tasks, apply [docs/IMPLEMENTATION_EVIDENCE_VERIFICATION_PROTOCOL.md](docs/IMPLEMENTATION_EVIDENCE_VERIFICATION_PROTOCOL.md). Build a requirement-to-evidence matrix, select verification profiles VP-01–VP-08, retain native test/build artifacts and report NOT_RUN/BLOCKED gaps honestly. Do not claim a fixture is TESTED without an actual run record. Do not claim performance improvement without a paired pre-change baseline and repeated comparable runs.

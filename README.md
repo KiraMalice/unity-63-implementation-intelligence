@@ -72,3 +72,10 @@ There is no separate bundle download or storage credential step. The repository 
 | `scripts/` | Local setup and validation |
 
 Future releases are immutable. Publish a new `knowledgebase/releases/<version>/` directory and update the stable pointers only after validation.
+
+## Implementation evidence standards
+
+- [API Evidence Card Standard](docs/API_EVIDENCE_CARD_STANDARD.md) — exact symbols, version, source locator, evidence level, negative scope and rights.
+- [Implementation Evidence & Verification Protocol](docs/IMPLEMENTATION_EVIDENCE_VERIFICATION_PROTOCOL.md) — requirement traceability, executable fixtures, verification profiles VP-01–VP-08 and standardized run records.
+
+These standards complement the v1.1.0 evidence corpus. Do not treat an index or metadata-only dossier as proof of an exact signature or behavior.

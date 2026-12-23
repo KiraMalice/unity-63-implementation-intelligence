@@ -65,3 +65,9 @@ Use `--package com.unity.inputsystem` to narrow a search to a package and `--roo
 ## Limitations
 
 The verbatim Unity package-source archive (~3.95 GiB), Unity working projects, source-discovery working tree, and Assembly Intelligence binaries are not included in this release. Do not infer their contents from indexes or analysis notes. The 92 package catalogues are a published subset of the wider 93-package / 138-scope analysis inventory.
+
+## Evidence-first implementation standards
+
+Use [API_EVIDENCE_CARD_STANDARD.md](API_EVIDENCE_CARD_STANDARD.md) to record exact API claims, their version and source locator, evidence level, limitations and rights. Use [IMPLEMENTATION_EVIDENCE_VERIFICATION_PROTOCOL.md](IMPLEMENTATION_EVIDENCE_VERIFICATION_PROTOCOL.md) to map requirements to evidence, qualify executable fixtures, choose verification profiles and retain standardized run artifacts.
+
+The protocol distinguishes EditMode, PlayMode, manual Editor interaction, clean consumer install, Player build, migration, performance and cross-package integration. A successful compile or build is not proof of all requirements. Performance claims require an untouched baseline and at least three comparable runs; otherwise report NOT ESTABLISHED.
